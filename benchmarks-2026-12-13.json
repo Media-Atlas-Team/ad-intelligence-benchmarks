@@ -1,0 +1,166 @@
+{
+  "source": "SwipeHarbor Live Ad Intelligence Index by Media Atlas",
+  "canonical_url": "https://swipeharbor.com/benchmarks",
+  "brand_lookup_url": "https://swipeharbor.com/brand-ad-lookup",
+  "video_tools_url": "https://mirvio.ai/tools",
+  "license": "CC-BY-4.0",
+  "verified_at_utc": "2026-12-14T00:18:43.696Z",
+  "totals": {
+    "indexed_networks": 9,
+    "total_indexed_ads": 724716,
+    "new_ads_7d": 165224,
+    "total_video_ads": 88672,
+    "total_image_ads": 597071
+  },
+  "rumble_spoken_vsl_corpus": {
+    "total_transcripts": 12212,
+    "median_duration_sec": 78,
+    "p75_duration_sec": 151,
+    "avg_duration_sec": 87
+  },
+  "network_catalog": [
+    {
+      "network": "taboola",
+      "total_count": 228153,
+      "video_count": 130,
+      "image_count": 228023,
+      "updated_at": "2026-12-14 00:11:06.05863+00",
+      "new_ads_7d": 44984,
+      "video_share_pct": 0.06
+    },
+    {
+      "network": "mgid",
+      "total_count": 183358,
+      "video_count": 0,
+      "image_count": 183358,
+      "updated_at": "2026-12-14 00:09:09.311749+00",
+      "new_ads_7d": 45812,
+      "video_share_pct": 0.0
+    },
+    {
+      "network": "youtube",
+      "total_count": 110257,
+      "video_count": 71298,
+      "image_count": 0,
+      "updated_at": "2026-12-14 00:18:27.663248+00",
+      "new_ads_7d": 28201,
+      "video_share_pct": 64.67
+    },
+    {
+      "network": "outbrain",
+      "total_count": 74352,
+      "video_count": 0,
+      "image_count": 74352,
+      "updated_at": "2026-12-13 23:43:36.231686+00",
+      "new_ads_7d": 26866,
+      "video_share_pct": 0.0
+    },
+    {
+      "network": "revcontent",
+      "total_count": 52738,
+      "video_count": 0,
+      "image_count": 52738,
+      "updated_at": "2026-12-14 00:14:40.961028+00",
+      "new_ads_7d": 12417,
+      "video_share_pct": 0.0
+    },
+    {
+      "network": "dianomi",
+      "total_count": 35709,
+      "video_count": 0,
+      "image_count": 35709,
+      "updated_at": "2026-12-14 00:11:17.183966+00",
+      "new_ads_7d": 4504,
+      "video_share_pct": 0.0
+    },
+    {
+      "network": "newsbreak",
+      "total_count": 27810,
+      "video_count": 13714,
+      "image_count": 14082,
+      "updated_at": "2026-12-14 00:18:12.333585+00",
+      "new_ads_7d": 1952,
+      "video_share_pct": 49.31
+    },
+    {
+      "network": "smartnews",
+      "total_count": 8165,
+      "video_count": 0,
+      "image_count": 8165,
+      "updated_at": "2026-12-13 22:10:16.69677+00",
+      "new_ads_7d": 423,
+      "video_share_pct": 0.0
+    },
+    {
+      "network": "rumble",
+      "total_count": 4174,
+      "video_count": 3530,
+      "image_count": 644,
+      "updated_at": "2026-12-14 00:00:19.411077+00",
+      "new_ads_7d": 65,
+      "video_share_pct": 84.57
+    }
+  ],
+  "newsbreak_top_categories_7d": [
+    {
+      "category": "health",
+      "ads_7d": 715,
+      "advertisers_7d": 223,
+      "avg_seen": 139.7
+    },
+    {
+      "category": "ecommerce",
+      "ads_7d": 171,
+      "advertisers_7d": 111,
+      "avg_seen": 59.4
+    },
+    {
+      "category": "wealth",
+      "ads_7d": 124,
+      "advertisers_7d": 60,
+      "avg_seen": 94.7
+    },
+    {
+      "category": "apps",
+      "ads_7d": 105,
+      "advertisers_7d": 72,
+      "avg_seen": 612.9
+    },
+    {
+      "category": "relationships",
+      "ads_7d": 75,
+      "advertisers_7d": 55,
+      "avg_seen": 28.8
+    },
+    {
+      "category": "insurance",
+      "ads_7d": 36,
+      "advertisers_7d": 19,
+      "avg_seen": 58.4
+    },
+    {
+      "category": "make_money_online",
+      "ads_7d": 26,
+      "advertisers_7d": 11,
+      "avg_seen": 87.5
+    },
+    {
+      "category": "survival",
+      "ads_7d": 17,
+      "advertisers_7d": 8,
+      "avg_seen": 21.2
+    },
+    {
+      "category": "lead_generation",
+      "ads_7d": 16,
+      "advertisers_7d": 2,
+      "avg_seen": 29.4
+    },
+    {
+      "category": "benefits",
+      "ads_7d": 4,
+      "advertisers_7d": 4,
+      "avg_seen": 3298.5
+    }
+  ]
+}

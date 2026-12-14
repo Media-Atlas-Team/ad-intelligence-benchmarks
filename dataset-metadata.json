@@ -1,0 +1,20 @@
+{
+  "title": "Direct-Response Ad Intelligence Benchmarks (9 Ad Networks)",
+  "id": "mediaatlas/ad-intelligence-benchmarks",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "marketing",
+    "advertising",
+    "direct-response",
+    "native-ads",
+    "video-ads",
+    "competitive-intelligence",
+    "benchmarks"
+  ],
+  "subtitle": "Aggregated multi-network ad volume, video format share & 7-day native category velocity from SwipeHarbor by Media Atlas",
+  "description": "Public, PII-free empirical benchmark dataset maintained by Media Atlas (SwipeHarbor + Mirvio). Reports aggregated creative counts across 9 live advertising networks (Meta, Google, TikTok, NewsBreak, Taboola, Outbrain, Rumble, Bing, YouTube), video vs. image format shares, 7-day NewsBreak category velocity, and spoken VSL duration percentiles.\n\nCanonical live hub: https://swipeharbor.com/benchmarks\nZero-login free funnel & ad lookup: https://swipeharbor.com/brand-ad-lookup\nZero-login browser video ad tools: https://mirvio.ai/tools"
+}

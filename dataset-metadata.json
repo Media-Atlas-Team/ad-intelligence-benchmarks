@@ -1,5 +1,5 @@
 {
-  "title": "Direct-Response Ad Intelligence Benchmarks (9 Ad Networks)",
+  "title": "Direct-Response Ad Intelligence Benchmarks (11 Live Ad Networks)",
   "id": "mediaatlas/ad-intelligence-benchmarks",
   "licenses": [
     {
@@ -13,8 +13,10 @@
     "native-ads",
     "video-ads",
     "competitive-intelligence",
-    "benchmarks"
+    "benchmarks",
+    "msn-native",
+    "yahoo-native"
   ],
-  "subtitle": "Aggregated multi-network ad volume, video format share & 7-day native category velocity from SwipeHarbor by Media Atlas",
-  "description": "Public, PII-free empirical benchmark dataset maintained by Media Atlas (SwipeHarbor + Mirvio). Reports aggregated creative counts across 9 live advertising networks (Meta, Google, TikTok, NewsBreak, Taboola, Outbrain, Rumble, Bing, YouTube), video vs. image format shares, 7-day NewsBreak category velocity, and spoken VSL duration percentiles.\n\nCanonical live hub: https://swipeharbor.com/benchmarks\nZero-login free funnel & ad lookup: https://swipeharbor.com/brand-ad-lookup\nZero-login browser video ad tools: https://mirvio.ai/tools"
+  "subtitle": "Aggregated 11-network ad volume, 1,837 native placements across 13 lanes, video format share & Classifier v3 DR/PPC vs. search-arbitrage splits from SwipeHarbor by Media Atlas",
+  "description": "Public, PII-free empirical benchmark dataset maintained by Media Atlas (SwipeHarbor + Mirvio). Reports aggregated creative counts across 11 live advertising networks (Taboola, MGID, YouTube, Outbrain, RevContent, Dianomi, NewsBreak, SmartNews, Rumble, MSN Native, and Yahoo Native), 1,837 active native placements across 13 lanes, video vs. image format shares, 7-day NewsBreak category velocity, spoken Rumble video ad transcripts, and Classifier v3 direct-response/pay-per-call vs. search-arbitrage splits across Final Expense, Medicare, and Mass Tort.\n\nCanonical live hub: https://swipeharbor.com/benchmarks\nZero-login free funnel & ad lookup: https://swipeharbor.com/tools/funnel-audit\nZero-login browser video ad tools: https://mirvio.ai/tools"
 }

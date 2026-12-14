@@ -1,214 +1,70 @@
 {
-  "source": "SwipeHarbor Live Ad Intelligence Index by Media Atlas",
-  "canonical_url": "https://swipeharbor.com/benchmarks",
-  "trending_url": "https://swipeharbor.com/trending",
-  "funnel_audit_url": "https://swipeharbor.com/tools/funnel-audit",
-  "compare_url": "https://swipeharbor.com/compare/trendtrack-alternative",
-  "brand_lookup_url": "https://swipeharbor.com/brand-ad-lookup",
-  "mirvio_specs_url": "https://mirvio.ai/specs",
-  "mirvio_video_audit_url": "https://mirvio.ai/tools/video-ad-audit",
+  "verified_date": "2026-12-14",
+  "updated_at": "2026-12-14T19:55:02.752Z",
+  "publisher": "Media Atlas",
+  "product": "SwipeHarbor",
   "license": "CC-BY-4.0",
-  "verified_at_utc": "2026-12-14T04:30:47.586Z",
+  "source_url": "https://swipeharbor.com/benchmarks",
+  "mirror_url": "https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks",
+  "citation": "Source: SwipeHarbor Live Ad Intelligence Index by Media Atlas (https://swipeharbor.com/benchmarks, verified 2026-12-14).",
   "totals": {
-    "indexed_networks": 9,
-    "total_indexed_ads": 727724,
-    "new_ads_7d": 168231,
-    "new_ads_14d": 619970,
-    "new_ads_30d": 658100,
-    "total_video_ads": 89203,
-    "total_image_ads": 599525
+    "indexed_networks": 11,
+    "total_count": 742767,
+    "image_count": 612221,
+    "video_count": 91479,
+    "unknown_count": 39067,
+    "image_share_pct": 82.4,
+    "video_share_pct": 12.3,
+    "unknown_share_pct": 5.3,
+    "ingest_7d_total": 180632,
+    "enabled_native_placements": 1837,
+    "active_placement_lanes": 13
   },
-  "rumble_spoken_vsl_corpus": {
-    "total_transcripts": 12212,
-    "median_duration_sec": 78,
-    "p75_duration_sec": 151,
-    "avg_duration_sec": 87
-  },
-  "network_catalog": [
-    {
-      "network": "taboola",
-      "total_count": 228904,
-      "video_count": 131,
-      "image_count": 228773,
-      "new_ads_7d": 45735,
-      "new_ads_14d": 228976,
-      "new_ads_30d": 228976,
-      "wow_pct": -75,
-      "video_share_pct": 0.06
-    },
-    {
-      "network": "mgid",
-      "total_count": 184202,
-      "video_count": 0,
-      "image_count": 184202,
-      "new_ads_7d": 46655,
-      "new_ads_14d": 184201,
-      "new_ads_30d": 184201,
-      "wow_pct": -66.1,
-      "video_share_pct": 0
-    },
-    {
-      "network": "youtube",
-      "total_count": 110793,
-      "video_count": 71811,
-      "image_count": 0,
-      "new_ads_7d": 28737,
-      "new_ads_14d": 31686,
-      "new_ads_30d": 65239,
-      "wow_pct": 874.5,
-      "video_share_pct": 64.82
-    },
-    {
-      "network": "outbrain",
-      "total_count": 74975,
-      "video_count": 0,
-      "image_count": 74975,
-      "new_ads_7d": 27489,
-      "new_ads_14d": 74975,
-      "new_ads_30d": 74975,
-      "wow_pct": -42.1,
-      "video_share_pct": 0
-    },
-    {
-      "network": "revcontent",
-      "total_count": 52904,
-      "video_count": 0,
-      "image_count": 52904,
-      "new_ads_7d": 12583,
-      "new_ads_14d": 52904,
-      "new_ads_30d": 52904,
-      "wow_pct": -68.8,
-      "video_share_pct": 0
-    },
-    {
-      "network": "dianomi",
-      "total_count": 35733,
-      "video_count": 0,
-      "image_count": 35733,
-      "new_ads_7d": 4528,
-      "new_ads_14d": 35733,
-      "new_ads_30d": 35733,
-      "wow_pct": -85.5,
-      "video_share_pct": 0
-    },
-    {
-      "network": "newsbreak",
-      "total_count": 27832,
-      "video_count": 13731,
-      "image_count": 14087,
-      "new_ads_7d": 1974,
-      "new_ads_14d": 3179,
-      "new_ads_30d": 6519,
-      "wow_pct": 63.8,
-      "video_share_pct": 49.34
-    },
-    {
-      "network": "smartnews",
-      "total_count": 8207,
-      "video_count": 0,
-      "image_count": 8207,
-      "new_ads_7d": 465,
-      "new_ads_14d": 8207,
-      "new_ads_30d": 8207,
-      "wow_pct": -94,
-      "video_share_pct": 0
-    },
-    {
-      "network": "rumble",
-      "total_count": 4174,
-      "video_count": 3530,
-      "image_count": 644,
-      "new_ads_7d": 65,
-      "new_ads_14d": 109,
-      "new_ads_30d": 1346,
-      "wow_pct": 47.7,
-      "video_share_pct": 84.57
-    }
+  "networks": [
+    { "network": "taboola", "label": "Taboola", "channel": "native", "total_count": 231861, "ingest_7d_count": 48692, "video_count": 131, "image_count": 231730, "unknown_count": 0, "video_share_pct": 0.1, "image_share_pct": 99.9 },
+    { "network": "mgid", "label": "MGID", "channel": "native", "total_count": 187957, "ingest_7d_count": 50411, "video_count": 0, "image_count": 187957, "unknown_count": 0, "video_share_pct": 0, "image_share_pct": 100 },
+    { "network": "youtube", "label": "YouTube", "channel": "video", "total_count": 113077, "ingest_7d_count": 31021, "video_count": 74024, "image_count": 0, "unknown_count": 39053, "video_share_pct": 65.5, "image_share_pct": 0 },
+    { "network": "outbrain", "label": "Outbrain", "channel": "native", "total_count": 77256, "ingest_7d_count": 29770, "video_count": 0, "image_count": 77256, "unknown_count": 0, "video_share_pct": 0, "image_share_pct": 100 },
+    { "network": "revcontent", "label": "RevContent", "channel": "native", "total_count": 53792, "ingest_7d_count": 13471, "video_count": 0, "image_count": 53792, "unknown_count": 0, "video_share_pct": 0, "image_share_pct": 100 },
+    { "network": "dianomi", "label": "Dianomi", "channel": "native", "total_count": 35815, "ingest_7d_count": 4610, "video_count": 0, "image_count": 35815, "unknown_count": 0, "video_share_pct": 0, "image_share_pct": 100 },
+    { "network": "newsbreak", "label": "NewsBreak", "channel": "native", "total_count": 27937, "ingest_7d_count": 2079, "video_count": 13787, "image_count": 14136, "unknown_count": 14, "video_share_pct": 49.4, "image_share_pct": 50.6 },
+    { "network": "smartnews", "label": "SmartNews", "channel": "native", "total_count": 8248, "ingest_7d_count": 506, "video_count": 0, "image_count": 8248, "unknown_count": 0, "video_share_pct": 0, "image_share_pct": 100 },
+    { "network": "rumble", "label": "Rumble", "channel": "video", "total_count": 4181, "ingest_7d_count": 72, "video_count": 3537, "image_count": 644, "unknown_count": 0, "video_share_pct": 84.6, "image_share_pct": 15.4 },
+    { "network": "msn_native", "label": "MSN Native", "channel": "native", "total_count": 2060, "ingest_7d_count": 0, "video_count": 0, "image_count": 2060, "unknown_count": 0, "video_share_pct": 0, "image_share_pct": 100 },
+    { "network": "yahoo_native", "label": "Yahoo Native", "channel": "native", "total_count": 583, "ingest_7d_count": 0, "video_count": 0, "image_count": 583, "unknown_count": 0, "video_share_pct": 0, "image_share_pct": 100 }
   ],
-  "newsbreak_categories_7d": [
-    {
-      "category": "unknown",
-      "total_ads": 10433,
-      "ads_7d": 938,
-      "ads_30d": 2990
-    },
-    {
-      "category": "health",
-      "total_ads": 6863,
-      "ads_7d": 544,
-      "ads_30d": 1597
-    },
-    {
-      "category": "other",
-      "total_ads": 3130,
-      "ads_7d": 214,
-      "ads_30d": 556
-    },
-    {
-      "category": "ecommerce",
-      "total_ads": 2619,
-      "ads_7d": 123,
-      "ads_30d": 600
-    },
-    {
-      "category": "wealth",
-      "total_ads": 1287,
-      "ads_7d": 83,
-      "ads_30d": 207
-    },
-    {
-      "category": "apps",
-      "total_ads": 1055,
-      "ads_7d": 89,
-      "ads_30d": 267
-    },
-    {
-      "category": "make_money_online",
-      "total_ads": 777,
-      "ads_7d": 19,
-      "ads_30d": 61
-    },
-    {
-      "category": "relationships",
-      "total_ads": 639,
-      "ads_7d": 65,
-      "ads_30d": 152
-    },
-    {
-      "category": "insurance",
-      "total_ads": 545,
-      "ads_7d": 28,
-      "ads_30d": 106
-    },
-    {
-      "category": "benefits",
-      "total_ads": 326,
-      "ads_7d": 2,
-      "ads_30d": 28
-    },
-    {
-      "category": "survival",
-      "total_ads": 63,
-      "ads_7d": 19,
-      "ads_30d": 28
-    },
-    {
-      "category": "mass_tort",
-      "total_ads": 35,
-      "ads_7d": 3,
-      "ads_30d": 4
-    },
-    {
-      "category": "bizopp",
-      "total_ads": 22,
-      "ads_7d": 3,
-      "ads_30d": 9
-    },
-    {
-      "category": "lead_generation",
-      "total_ads": 20,
-      "ads_7d": 15,
-      "ads_30d": 16
+  "native_placement_registry": {
+    "total_enabled": 1837,
+    "lanes": {
+      "mgid": 351,
+      "taboola": 322,
+      "outbrain": 293,
+      "revcontent": 279,
+      "dianomi": 123,
+      "yahoo_native": 117,
+      "msn_native": 115,
+      "newsbreak": 84,
+      "smartnews": 73,
+      "nativo": 20,
+      "teads": 20,
+      "triplelift": 20,
+      "newsletter_ads": 20
     }
-  ]
+  },
+  "classifier_v3_offer_style": {
+    "final_expense": { "direct_response_ppc": 214, "search_arbitrage": 27, "total": 241 },
+    "medicare": { "direct_response_ppc": 1051, "search_arbitrage": 1199, "total": 2250 },
+    "mass_tort": { "direct_response_ppc": 887, "search_arbitrage": 439, "total": 1326 }
+  },
+  "rumble_video_ad_transcripts": {
+    "network": "rumble",
+    "ready_transcript_count": 13281,
+    "avg_duration_seconds": 82.7
+  },
+  "bizopp_funnel_corpus": {
+    "total_bizopp_assets": 2644,
+    "newsbreak_classified_creatives": 2105,
+    "distinct_newsbreak_advertisers": 1014,
+    "rumble_video_ad_transcripts": 539
+  }
 }

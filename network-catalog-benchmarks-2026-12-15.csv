@@ -1,0 +1,12 @@
+network,channel,total_indexed_ads,new_ads_7d,video_creatives,image_creatives,unknown_format,video_share_pct,image_share_pct,enabled_native_placements
+taboola,native,232476,42668,131,232345,0,0.1,99.9,322
+mgid,native,188943,47102,0,188943,0,0.0,100.0,351
+youtube,video,113213,30920,74160,0,39053,65.5,0.0,0
+outbrain,native,77636,28939,0,77636,0,0.0,100.0,293
+revcontent,native,53982,12640,0,53982,0,0.0,100.0,279
+dianomi,native,35819,4210,0,35819,0,0.0,100.0,123
+newsbreak,native,27960,1419,13794,14152,14,49.3,50.6,84
+smartnews,native,8248,410,0,8248,0,0.0,100.0,73
+rumble,video,4182,70,3538,644,0,84.6,15.4,0
+msn_native,native,2632,0,0,2632,0,0.0,100.0,115
+yahoo_native,native,831,0,0,831,0,0.0,100.0,117

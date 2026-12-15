@@ -1,5 +1,5 @@
 {
-  "title": "Direct-Response Ad Intelligence Benchmarks (11 Live Ad Networks)",
+  "title": "Direct-Response Ad Intelligence Benchmarks (11+ Live Ad Networks & 12-Network Video Ad Specs)",
   "id": "mediaatlas/ad-intelligence-benchmarks",
   "licenses": [
     {
@@ -17,8 +17,10 @@
     "competitive-intelligence",
     "benchmarks",
     "msn-native",
-    "yahoo-native"
+    "yahoo-native",
+    "ad-specs",
+    "safe-zones"
   ],
-  "subtitle": "Aggregated 11-network ad volume (740,610+ ads, 1,837 native placements across 13 lanes), format shares & Classifier v3/v4 DR/PPC vs. search-arbitrage splits from SwipeHarbor by Media Atlas",
-  "description": "Public, PII-free empirical benchmark dataset maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Reports fail-closed aggregated creative counts across 11 live advertising networks (Taboola, MGID, YouTube, Outbrain, RevContent, Dianomi, NewsBreak, SmartNews, Rumble, MSN Native, and Yahoo Native) spanning 743,740+ indexed creatives and 1,837 active native placements across 13 lanes, video vs. image format shares, 7-day NewsBreak category velocity, spoken Rumble VSL transcripts, and Classifier v3/v4 direct-response/pay-per-call vs. search-arbitrage splits across Final Expense, Medicare, and Mass Tort.\n\nCanonical live hub: https://swipeharbor.com/benchmarks\nLive JSON API: https://swipeharbor.com/api/public/benchmarks.json\nLive CSV API: https://swipeharbor.com/api/public/benchmarks.csv\nAI / LLM reference: https://swipeharbor.com/llms.txt\nZero-login 5-check Funnel Performance Audit: https://swipeharbor.com/tools/funnel-audit\nZero-login browser video ad tools & specs: https://mirvio.ai/tools/video-ad-audit · https://mirvio.ai/specs"
+  "subtitle": "Aggregated 11+-network ad volume (745,922+ ads, 1,837 enabled native placements across 13 lanes), Classifier v4 primary-offer & Video Ad vs. Destination VSL taxonomy, and Mirvio 12-network paid video/native ad specs by Media Atlas",
+  "description": "Public, PII-free empirical benchmark and ad-spec dataset maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Reports fail-closed aggregated creative counts across 11+ indexed ad networks (NewsBreak, YouTube, Rumble, Taboola, Outbrain, MGID, RevContent, MSN Native, Yahoo Native, SmartNews, Dianomi, plus Meta Social + Native tracking) spanning 745,922 indexed creatives and 1,837 enabled native publisher placements across 13 lanes, video vs. image format shares, 7-day NewsBreak category velocity, 13,313 spoken Rumble video ad transcripts, Classifier v4 Primary Offer vs. Target Audience disambiguation (GLP-1 vs. Medicare, corporate carriers vs. Final Expense DR, Rx discount cards & AFD/RSOC search arbitrage quarantined from direct_response_ppc, local PI vs. national Mass Tort), strict Video Ad vs. Destination VSL taxonomy with Wave 8 destination VSL/payment-processor fingerprinting, and Mirvio's 12-network canonical paid video & native ad specs (/ad-specs.json).\n\nCanonical live hub: https://swipeharbor.com/benchmarks\nLive JSON API: https://swipeharbor.com/api/public/benchmarks.json\nLive CSV API: https://swipeharbor.com/api/public/benchmarks.csv\nZero-login Funnel Audit: https://swipeharbor.com/tools/funnel-audit\nMirvio 12-Network Ad Specs: https://mirvio.ai/specs · https://mirvio.ai/ad-specs.json\nWave 11 Browser Tools: https://mirvio.ai/tools/meta-ad-preview-and-safe-zone · https://mirvio.ai/tools/social-to-native-ad-adapter"
 }

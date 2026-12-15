@@ -1,0 +1,1161 @@
+{
+  "schemaVersion": "2026-12-14.v2",
+  "updatedAt": "2026-12-13",
+  "source": "Mirvio by Media Atlas",
+  "canonicalUrl": "https://mirvio.ai/specs",
+  "citation": "Source: Mirvio Canonical Paid Video Ad Specs Reference by Media Atlas (https://mirvio.ai/specs, verified 2026-12-13).",
+  "placements": [
+    {
+      "id": "tiktok-9x16",
+      "platform": "TikTok (9:16)",
+      "shortLabel": "TikTok 9:16",
+      "aspectRatios": [
+        "9:16"
+      ],
+      "primaryAspectRatio": "9:16",
+      "recommendedWidth": 1080,
+      "recommendedHeight": 1920,
+      "minDurationSeconds": 5,
+      "recommendedMaxDurationSeconds": 60,
+      "maxDurationSeconds": 600,
+      "durationSummary": "5–60s ideal (up to 10 min)",
+      "maxFileSizeMb": 500,
+      "maxFileSizeLabel": "500 MB",
+      "fastScrollTargetMb": 30,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "6–10 Mbps (30 fps) · 10–12 Mbps (60 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 130,
+        "bottom": 380,
+        "left": 44,
+        "right": 120
+      },
+      "safeBoxPx": {
+        "x": 44,
+        "y": 130,
+        "width": 916,
+        "height": 1410
+      },
+      "safeAreaPct": 62.3,
+      "uiChromeNotes": {
+        "top": "Status bar, Following / For You tabs & search icon (130 px)",
+        "bottom": "@handle, ad copy, Sponsored CTA pill & audio ticker (380 px)",
+        "left": "Left curved-screen caption margin (44 px)",
+        "right": "Creator avatar, Like, Comment, Save & Share stack (120 px)"
+      },
+      "overlayAssetPath": "/safe-zones/tiktok-reels-shorts-9x16-1080x1920.png",
+      "auditPlacementId": "tiktok-9x16",
+      "dedicatedSpecPath": "/specs/tiktok-9x16",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/ad-spy-tool",
+      "swipeHarborSpyLabel": "Spy Winning DR & Video Ads (SwipeHarbor)",
+      "copyLimits": {
+        "titleOptimalRange": "80 chars visible fold (100 max)",
+        "longHeadlineMax": 100,
+        "descriptionMax": 100,
+        "brandNameMax": 40,
+        "optimalHeadlineSummary": "Ad caption <= 80 chars visible fold (100 max) · Display name <= 40 chars"
+      },
+      "complianceChecklist": [
+        "Export even-pixel 1080×1920 (9:16) MP4 H.264 (yuv420p, +faststart) >= 516 kbps (6–10 Mbps ideal at 30 fps) with mandatory stereo AAC audio.",
+        "Keep hooks, captions, and CTAs inside the 916×1410 px safe box (top 130 px, bottom 380 px, left 44 px, right 120 px clear).",
+        "Front-load your ad caption within the first 80 characters (100-char ceiling) above the bottom Sponsored CTA pill.",
+        "Normalize 48 kHz AAC audio to -14 LUFS / <= -1.0 dBTP and hook viewers in the opening 0–2 seconds.",
+        "Strip CapCut/Lavf/EXIF container tags and pair new 0–3s hook cuts with fresh SHA-256 digests when refreshing fatigued ad groups."
+      ]
+    },
+    {
+      "id": "instagram-reels-9x16",
+      "platform": "Instagram Reels (9:16)",
+      "shortLabel": "IG Reels 9:16",
+      "aspectRatios": [
+        "9:16"
+      ],
+      "primaryAspectRatio": "9:16",
+      "recommendedWidth": 1080,
+      "recommendedHeight": 1920,
+      "minDurationSeconds": 6,
+      "recommendedMaxDurationSeconds": 90,
+      "maxDurationSeconds": 90,
+      "durationSummary": "6–90s (90s Reels cap)",
+      "maxFileSizeMb": 4096,
+      "maxFileSizeLabel": "4 GB",
+      "fastScrollTargetMb": 30,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "6–10 Mbps (30 fps) · 10–12 Mbps (60 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 268,
+        "bottom": 672,
+        "left": 65,
+        "right": 175
+      },
+      "safeBoxPx": {
+        "x": 65,
+        "y": 268,
+        "width": 840,
+        "height": 980
+      },
+      "safeAreaPct": 39.7,
+      "uiChromeNotes": {
+        "top": "Reels header, camera icon & Meta 14% top safe buffer (268 px)",
+        "bottom": "Meta 35% bottom handle, expanded caption, CTA bar & audio (672 px)",
+        "left": "Meta 6% left margin (65 px)",
+        "right": "Like, Comment, Share & overflow action rail (175 px)"
+      },
+      "overlayAssetPath": "/safe-zones/tiktok-reels-shorts-9x16-1080x1920.png",
+      "auditPlacementId": "instagram-reels-9x16",
+      "dedicatedSpecPath": "/specs/instagram-reels-9x16",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/ad-spy-tool",
+      "swipeHarborSpyLabel": "Spy Live Social & Video Ads (SwipeHarbor)",
+      "copyLimits": {
+        "shortHeadlineMax": 40,
+        "titleOptimalRange": "125 chars visible fold (Primary Text)",
+        "longHeadlineMax": 125,
+        "descriptionMax": 30,
+        "brandNameMax": 40,
+        "optimalHeadlineSummary": "Primary Text <= 125 chars fold · Headline <= 40 chars · Description <= 30 chars"
+      },
+      "complianceChecklist": [
+        "Export 1080×1920 (9:16) MP4 H.264 High Profile (yuv420p, +faststart) <= 90s and keep mobile fast-scroll renders <= 30 MB (4 GB Meta ceiling).",
+        "Respect Meta's strict 14% top (268 px), 35% bottom (672 px), 6% left (65 px), and 175 px right safe-zone margins (840×980 px universal safe box).",
+        "Front-load Primary Text within 125 characters before '...See more' truncation and keep Headlines <= 40 chars.",
+        "Normalize 48 kHz AAC stereo audio to -14 LUFS / <= -1.0 dBTP and burn readable high-contrast captions for sound-off autoplay.",
+        "Strip EXIF/XMP/C2PA and editor metadata before upload and verify compliant non-personal-attribute offer claims."
+      ]
+    },
+    {
+      "id": "youtube-shorts-9x16",
+      "platform": "YouTube Shorts (9:16)",
+      "shortLabel": "YT Shorts 9:16",
+      "aspectRatios": [
+        "9:16"
+      ],
+      "primaryAspectRatio": "9:16",
+      "recommendedWidth": 1080,
+      "recommendedHeight": 1920,
+      "minDurationSeconds": 6,
+      "recommendedMaxDurationSeconds": 60,
+      "maxDurationSeconds": 180,
+      "durationSummary": "6–60s ideal (up to 3 min)",
+      "maxFileSizeMb": 256000,
+      "maxFileSizeLabel": "256 GB",
+      "fastScrollTargetMb": 30,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–384 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "8 Mbps (30 fps) · 12 Mbps (60 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 150,
+        "bottom": 360,
+        "left": 44,
+        "right": 140
+      },
+      "safeBoxPx": {
+        "x": 44,
+        "y": 150,
+        "width": 896,
+        "height": 1410
+      },
+      "safeAreaPct": 60.9,
+      "uiChromeNotes": {
+        "top": "Shorts top bar, search & overflow menu (150 px)",
+        "bottom": "Channel handle, Subscribe pill, Ad CTA card & nav bar (360 px)",
+        "left": "Left edge caption margin (44 px)",
+        "right": "Wider Like, Dislike, Comment, Share & Remix rail (140 px)"
+      },
+      "overlayAssetPath": "/safe-zones/tiktok-reels-shorts-9x16-1080x1920.png",
+      "auditPlacementId": "youtube-shorts-9x16",
+      "dedicatedSpecPath": "/specs/youtube-shorts-9x16",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/youtube-ad-spy",
+      "swipeHarborSpyLabel": "Spy Live YouTube Ads (SwipeHarbor)",
+      "copyLimits": {
+        "shortHeadlineMax": 30,
+        "longHeadlineMax": 90,
+        "descriptionMax": 90,
+        "brandNameMax": 30,
+        "ctaMax": 15,
+        "optimalHeadlineSummary": "Headline <= 30 chars · Long headline <= 90 chars · Description <= 90 chars · CTA <= 15 chars"
+      },
+      "complianceChecklist": [
+        "Export 1080×1920 (9:16) MP4 H.264 (yuv420p, +faststart) at 8 Mbps (30 fps) or 12 Mbps (60 fps) with 48 kHz AAC stereo audio.",
+        "Keep captions and focal visuals inside the 896×1410 px safe box (top 150 px, bottom 360 px, left 44 px, right 140 px clear of the Shorts action rail).",
+        "Deliver your visual pattern interrupt and spoken hook within 0–3 seconds before viewers swipe to the next Short.",
+        "Keep Google Ads Headlines <= 30 chars, Long Headlines <= 90 chars, Descriptions <= 90 chars, and CTAs <= 15 chars with unencoded ValueTrack UTMs.",
+        "Normalize integrated audio to -14 LUFS / <= -1.0 dBTP (Mirvio prepares your own source files and never downloads YouTube URLs)."
+      ]
+    },
+    {
+      "id": "meta-feed-4x5-1x1",
+      "platform": "Meta Feed (4:5 & 1:1)",
+      "shortLabel": "Meta Feed 4:5",
+      "aspectRatios": [
+        "4:5",
+        "1:1"
+      ],
+      "primaryAspectRatio": "4:5",
+      "recommendedWidth": 1080,
+      "recommendedHeight": 1350,
+      "alternateDimensions": "1080×1080 (1:1 Square)",
+      "minDurationSeconds": 6,
+      "recommendedMaxDurationSeconds": 60,
+      "maxDurationSeconds": 14400,
+      "durationSummary": "6–60s ideal (up to 240 min)",
+      "maxFileSizeMb": 4096,
+      "maxFileSizeLabel": "4 GB",
+      "fastScrollTargetMb": 30,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "5–8 Mbps (30 fps) · 8–12 Mbps (60 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 54,
+        "bottom": 135,
+        "left": 44,
+        "right": 44
+      },
+      "safeBoxPx": {
+        "x": 44,
+        "y": 54,
+        "width": 992,
+        "height": 1161
+      },
+      "safeAreaPct": 79,
+      "uiChromeNotes": {
+        "top": "Feed card top corner radius & badge inset (54 px)",
+        "bottom": "Bottom mute toggle, caption bar & CTA strip transition (135 px)",
+        "left": "Left card margin (44 px)",
+        "right": "Right card margin & audio mute pill clearance (44 px)"
+      },
+      "overlayAssetPath": "/safe-zones/meta-feed-4x5-1080x1350.png",
+      "auditPlacementId": "meta-feed-4x5",
+      "dedicatedSpecPath": "/specs/meta-feed-4x5-1x1",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/ad-spy-tool",
+      "swipeHarborSpyLabel": "Spy Live Social & DR Ads (SwipeHarbor)",
+      "nativeImageSpecs": {
+        "aspectRatios": [
+          {
+            "ratio": "4:5",
+            "width": 1080,
+            "height": 1350,
+            "label": "Mobile Feed Portrait Primary (Facebook & Instagram)",
+            "maxFileSizeKb": 30720,
+            "recommendedTargetKb": 800
+          },
+          {
+            "ratio": "1:1",
+            "width": 1080,
+            "height": 1080,
+            "label": "Universal Square Feed, Carousel & Marketplace",
+            "maxFileSizeKb": 30720,
+            "recommendedTargetKb": 800
+          }
+        ],
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "safeZoneNote": "Keep primary headlines, pricing, and lower-third captions inside the 992×1161 px safe box (top 54 px, bottom 135 px, sides 44 px clear) so mobile feed mute toggles and card rounding never clip copy."
+      },
+      "copyLimits": {
+        "shortHeadlineMax": 40,
+        "titleOptimalRange": "125 chars visible fold (Primary Text)",
+        "longHeadlineMax": 125,
+        "descriptionMax": 30,
+        "brandNameMax": 40,
+        "optimalHeadlineSummary": "Primary Text <= 125 chars fold · Headline <= 40 chars · Link description <= 30 chars"
+      },
+      "complianceChecklist": [
+        "Export 1080×1350 (4:5) for maximum mobile feed height plus 1080×1080 (1:1) for carousels, right column, and Advantage+ placements.",
+        "Encode H.264 High Profile (yuv420p, +faststart) MP4 <= 30 MB fast-scroll target (4 GB Meta ceiling) with 48 kHz AAC at -14 LUFS.",
+        "Keep Primary Text hook within 125 characters before '...See more', Headlines <= 40 chars, and Link Descriptions <= 30 chars.",
+        "Keep text density clean and unobstructed in the 992×1161 px safe box with zero fake play icons or personal-attribute policy violations.",
+        "Strip EXIF/XMP/IPTC/C2PA metadata and verify distinct SHA-256 + 64-bit dHash digests when rotating fatigued feed winners."
+      ]
+    },
+    {
+      "id": "youtube-rumble-vsl-16x9",
+      "platform": "YouTube / Rumble VSL (16:9)",
+      "shortLabel": "YT / Rumble 16:9",
+      "aspectRatios": [
+        "16:9"
+      ],
+      "primaryAspectRatio": "16:9",
+      "recommendedWidth": 1920,
+      "recommendedHeight": 1080,
+      "alternateDimensions": "3840×2160 (4K UHD SDR)",
+      "minDurationSeconds": 15,
+      "recommendedMaxDurationSeconds": 1800,
+      "maxDurationSeconds": 43200,
+      "durationSummary": "15s–30m VSL (up to 12 hr)",
+      "maxFileSizeMb": 15360,
+      "maxFileSizeLabel": "15 GB (Rumble) · 256 GB (YouTube)",
+      "fastScrollTargetMb": 30,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (192–384 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "8 Mbps (1080p30) · 12 Mbps (1080p60) · 35–45 Mbps (4K)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 64,
+        "bottom": 162,
+        "left": 64,
+        "right": 220
+      },
+      "safeBoxPx": {
+        "x": 64,
+        "y": 64,
+        "width": 1636,
+        "height": 854
+      },
+      "safeAreaPct": 67.4,
+      "uiChromeNotes": {
+        "top": "Top video title & info bar overlay on player hover (64 px)",
+        "bottom": "Player timeline scrubber, ad countdown & companion CTA (162 px)",
+        "left": "Left player margin & Sponsored ad badge zone (64 px)",
+        "right": "Skip Ad button & right companion CTA zone (220 px)"
+      },
+      "overlayAssetPath": "/safe-zones/youtube-rumble-vsl-16x9-1920x1080.png",
+      "auditPlacementId": "rumble-youtube-vsl-16x9",
+      "dedicatedSpecPath": "/specs/youtube-rumble-vsl-16x9",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/youtube-ad-spy",
+      "swipeHarborSpyLabel": "Spy Live YouTube & Rumble VSL Ads (SwipeHarbor)",
+      "nativeImageSpecs": {
+        "aspectRatios": [
+          {
+            "ratio": "16:9",
+            "width": 1920,
+            "height": 1080,
+            "label": "Full HD In-Stream Companion / VSL Poster Frame",
+            "maxFileSizeKb": 2048,
+            "recommendedTargetKb": 400
+          },
+          {
+            "ratio": "16:9",
+            "width": 1280,
+            "height": 720,
+            "label": "Standard YouTube & Rumble Thumbnail (1280×720)",
+            "maxFileSizeKb": 2048,
+            "recommendedTargetKb": 300
+          }
+        ],
+        "formats": [
+          "JPG",
+          "PNG"
+        ],
+        "safeZoneNote": "Keep VSL slides, lower-third disclaimers, and CTA graphics inside the 1636×854 px safe box so the 220 px right Skip Ad overlay and 162 px bottom timeline scrubber never obscure text."
+      },
+      "copyLimits": {
+        "shortHeadlineMax": 30,
+        "longHeadlineMax": 90,
+        "descriptionMax": 90,
+        "brandNameMax": 30,
+        "ctaMax": 15,
+        "optimalHeadlineSummary": "Headline <= 30 chars · Long headline <= 90 chars · Description <= 90 chars · CTA <= 15 chars"
+      },
+      "complianceChecklist": [
+        "Export 1920×1080 (16:9) MP4 H.264 High Profile (yuv420p, +faststart) at 8 Mbps (30 fps) or 12 Mbps (60 fps), or 3840×2160 at 35–45 Mbps.",
+        "Keep lower-third VSL captions and legal disclaimers clear of the 220 px right Skip Ad zone and 162 px bottom player scrubber.",
+        "Deliver a crisp 0–5 second pre-skip hook (~10–14 words at 150 WPM) before the Skip Ad button activates.",
+        "Normalize 48 kHz AAC stereo voiceover (192–384 kbps) to -14 LUFS / <= -1.0 dBTP and attach validated SRT/WebVTT sidecar captions.",
+        "Verify unencoded tracking macros and compliant substantiation on financial, health, and BizOpp claims (Mirvio never downloads YouTube URLs)."
+      ]
+    },
+    {
+      "id": "newsbreak-native-video",
+      "platform": "NewsBreak Native Video",
+      "shortLabel": "NewsBreak Video",
+      "aspectRatios": [
+        "9:16",
+        "16:9",
+        "1:1"
+      ],
+      "primaryAspectRatio": "9:16",
+      "recommendedWidth": 1080,
+      "recommendedHeight": 1920,
+      "alternateDimensions": "1920×1080 (16:9) · 1080×1080 (1:1) · 1200×628 (1.91:1 image)",
+      "minDurationSeconds": 6,
+      "recommendedMaxDurationSeconds": 60,
+      "maxDurationSeconds": 300,
+      "durationSummary": "6–60s ideal (up to 5 min)",
+      "maxFileSizeMb": 500,
+      "maxFileSizeLabel": "500 MB (video) · 1 MB (image)",
+      "fastScrollTargetMb": 30,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "5–8 Mbps (30 fps) · 8–10 Mbps (60 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 170,
+        "bottom": 380,
+        "left": 44,
+        "right": 110
+      },
+      "safeBoxPx": {
+        "x": 44,
+        "y": 170,
+        "width": 926,
+        "height": 1370
+      },
+      "safeAreaPct": 61.2,
+      "uiChromeNotes": {
+        "top": "NewsBreak local feed header & Sponsored disclosure pill (170 px)",
+        "bottom": "Native headline strip, advertiser handle & Learn More CTA (380 px)",
+        "left": "Left card edge safety margin (44 px)",
+        "right": "Mute toggle, like & overflow icon rail (110 px)"
+      },
+      "overlayAssetPath": "/safe-zones/tiktok-reels-shorts-9x16-1080x1920.png",
+      "auditPlacementId": "tiktok-9x16",
+      "dedicatedSpecPath": "/specs/newsbreak-native-video",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/newsbreak-ad-spy",
+      "swipeHarborSpyLabel": "Spy Live NewsBreak Ads (SwipeHarbor)",
+      "nativeImageSpecs": {
+        "aspectRatios": [
+          {
+            "ratio": "1.91:1",
+            "width": 1200,
+            "height": 628,
+            "label": "NewsBreak Local Feed Primary Landscape Card",
+            "maxFileSizeKb": 1024,
+            "recommendedTargetKb": 450
+          },
+          {
+            "ratio": "1:1",
+            "width": 1080,
+            "height": 1080,
+            "label": "Square In-Feed Native Card",
+            "maxFileSizeKb": 1024,
+            "recommendedTargetKb": 450
+          },
+          {
+            "ratio": "9:16",
+            "width": 1080,
+            "height": 1920,
+            "label": "Vertical Native Video Poster / Cover",
+            "maxFileSizeKb": 1024,
+            "recommendedTargetKb": 450
+          }
+        ],
+        "formats": [
+          "JPG",
+          "PNG",
+          "WebP"
+        ],
+        "safeZoneNote": "Use candid local-editorial photography with zero baked-in button overlays or cluttered borders; keep faces inside the inner 80% safe box on 1200×628 cards and 926×1370 px on 9:16 video."
+      },
+      "copyLimits": {
+        "titleOptimalRange": "65 chars safe fold (90 max)",
+        "longHeadlineMax": 90,
+        "descriptionMax": 90,
+        "brandNameMax": 30,
+        "optimalHeadlineSummary": "Headline <= 65 chars safe (90 max) · Description <= 90 chars · Brand name <= 30 chars"
+      },
+      "complianceChecklist": [
+        "Export 9:16 (1080×1920), 16:9 (1920×1080), or 1:1 (1080×1080) MP4 H.264 (+faststart, yuv420p) <= 500 MB with 48 kHz AAC at -14 LUFS.",
+        "Keep 9:16 vertical hooks and captions inside the 926×1370 px safe box (top 170 px, bottom 380 px, left 44 px, right 110 px clear).",
+        "Pair video tests with clean 1200×628 (1.91:1) static feed images <= 1,000 KB with zero overlaid text banners or fake alerts.",
+        "Keep Headlines within the 65-character safe fold (90 max), Descriptions <= 90 chars, and Brand Names <= 30 chars.",
+        "Strip EXIF/XMP/IPTC/C2PA metadata and rotate fresh SHA-256 / 64-bit dHash creative packs when 7-day frequency crosses 2.8×."
+      ]
+    },
+    {
+      "id": "msn-native",
+      "platform": "MSN Native (Microsoft Audience Network)",
+      "shortLabel": "MSN Native",
+      "aspectRatios": [
+        "1.91:1",
+        "1:1",
+        "4:5",
+        "16:9"
+      ],
+      "primaryAspectRatio": "16:9",
+      "recommendedWidth": 1920,
+      "recommendedHeight": 1080,
+      "alternateDimensions": "1200×628 (1.91:1) · 1200×1200 (1:1) · 960×1200 (4:5)",
+      "minDurationSeconds": 6,
+      "recommendedMaxDurationSeconds": 30,
+      "maxDurationSeconds": 120,
+      "durationSummary": "6–30s ideal (up to 120s native video)",
+      "maxFileSizeMb": 500,
+      "maxFileSizeLabel": "500 MB (video) · 5 MB (image)",
+      "fastScrollTargetMb": 25,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "5–8 Mbps (1080p30) · 8–10 Mbps (1080p60)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 84,
+        "bottom": 170,
+        "left": 64,
+        "right": 160
+      },
+      "safeBoxPx": {
+        "x": 64,
+        "y": 84,
+        "width": 1696,
+        "height": 826
+      },
+      "safeAreaPct": 67.6,
+      "uiChromeNotes": {
+        "top": "MSN / Microsoft Start Ad badge & top responsive card crop buffer (84 px)",
+        "bottom": "Native feed headline strip, brand attribution & CTA overlay (170 px)",
+        "left": "Left responsive card crop & Edge feed gutter (64 px)",
+        "right": "Mute toggle, AdChoices icon & feed overflow menu (160 px)"
+      },
+      "overlayAssetPath": "/safe-zones/youtube-rumble-vsl-16x9-1920x1080.png",
+      "auditPlacementId": "rumble-youtube-vsl-16x9",
+      "dedicatedSpecPath": "/specs/msn-native",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/ad-spy-tool",
+      "swipeHarborSpyLabel": "Spy Live Native Creatives (SwipeHarbor)",
+      "nativeImageSpecs": {
+        "aspectRatios": [
+          {
+            "ratio": "1.91:1",
+            "width": 1200,
+            "height": 628,
+            "label": "Landscape Feed Primary (MSN / Edge / Outlook)",
+            "maxFileSizeKb": 5120,
+            "recommendedTargetKb": 800
+          },
+          {
+            "ratio": "1:1",
+            "width": 1200,
+            "height": 1200,
+            "label": "Square Audience Network Card",
+            "maxFileSizeKb": 5120,
+            "recommendedTargetKb": 800
+          },
+          {
+            "ratio": "4:5",
+            "width": 960,
+            "height": 1200,
+            "label": "Portrait Mobile Feed Placement",
+            "maxFileSizeKb": 5120,
+            "recommendedTargetKb": 800
+          }
+        ],
+        "formats": [
+          "JPG",
+          "PNG",
+          "WebP"
+        ],
+        "safeZoneNote": "Center primary faces and focal subjects inside the inner 80% safe frame with zero baked-in button overlays so Microsoft Audience Network responsive cropping across 1.91:1, 1:1, and 4:5 never clips subjects."
+      },
+      "copyLimits": {
+        "shortHeadlineMax": 30,
+        "longHeadlineMax": 90,
+        "descriptionMax": 90,
+        "brandNameMax": 25,
+        "optimalHeadlineSummary": "Short headline <= 30 chars · Long headline <= 90 chars · Description <= 90 chars · Brand name <= 25 chars"
+      },
+      "complianceChecklist": [
+        "Supply all 3 clean image ratios (1200×628 1.91:1, 1200×1200 1:1, 960×1200 4:5) to prevent automatic focal-point cropping defects.",
+        "Keep Short Headline <= 30 chars, Long Headline <= 90 chars, Description <= 90 chars, and Brand Name <= 25 chars matching the destination site.",
+        "Remove fake play buttons, misleading UI alerts, excessive exclamation marks, and ALL-CAPS clickbait phrasing.",
+        "Export native video at 16:9 (1920×1080) or 1:1 (1080×1080) MP4 H.264/AAC <= 120s with +faststart and -14 LUFS loudness.",
+        "Strip EXIF, XMP, IPTC, and C2PA metadata before upload and verify click-through landing-page message match and clear commercial disclosures."
+      ]
+    },
+    {
+      "id": "yahoo-native",
+      "platform": "Yahoo Native (AOL / Yahoo Stream via Taboola)",
+      "shortLabel": "Yahoo Native",
+      "aspectRatios": [
+        "1.91:1",
+        "1:1",
+        "16:9"
+      ],
+      "primaryAspectRatio": "16:9",
+      "recommendedWidth": 1280,
+      "recommendedHeight": 720,
+      "alternateDimensions": "1200×627 (1.91:1) · 1200×1200 (1:1) · 1280×720 (16:9)",
+      "minDurationSeconds": 6,
+      "recommendedMaxDurationSeconds": 30,
+      "maxDurationSeconds": 60,
+      "durationSummary": "6–60s native video (6–30s optimal)",
+      "maxFileSizeMb": 100,
+      "maxFileSizeLabel": "100 MB (video) · 2 MB (image)",
+      "fastScrollTargetMb": 20,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "3–6 Mbps (720p/1080p 30 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 56,
+        "bottom": 116,
+        "left": 48,
+        "right": 112
+      },
+      "safeBoxPx": {
+        "x": 48,
+        "y": 56,
+        "width": 1120,
+        "height": 548
+      },
+      "safeAreaPct": 66.6,
+      "uiChromeNotes": {
+        "top": "Yahoo / AOL Stream Sponsored badge & top card edge inset (56 px)",
+        "bottom": "Stream title bleed, Taboola attribution & CTA bar (116 px)",
+        "left": "Left thumbnail margin on Yahoo Finance / Mail cards (48 px)",
+        "right": "Mute icon, AdChoices disclosure & overflow icon (112 px)"
+      },
+      "overlayAssetPath": "/safe-zones/youtube-rumble-vsl-16x9-1920x1080.png",
+      "auditPlacementId": "rumble-youtube-vsl-16x9",
+      "dedicatedSpecPath": "/specs/yahoo-native",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/ad-spy-tool",
+      "swipeHarborSpyLabel": "Spy Live Native Creatives (SwipeHarbor)",
+      "nativeImageSpecs": {
+        "aspectRatios": [
+          {
+            "ratio": "1.91:1",
+            "width": 1200,
+            "height": 627,
+            "label": "Yahoo / AOL Stream Landscape Primary",
+            "maxFileSizeKb": 2048,
+            "recommendedTargetKb": 600
+          },
+          {
+            "ratio": "1:1",
+            "width": 1200,
+            "height": 1200,
+            "label": "Square Yahoo Mail & Finance Tile",
+            "maxFileSizeKb": 2048,
+            "recommendedTargetKb": 600
+          },
+          {
+            "ratio": "16:9",
+            "width": 1280,
+            "height": 720,
+            "label": "Widescreen Native Video / Poster Frame",
+            "maxFileSizeKb": 2048,
+            "recommendedTargetKb": 600
+          }
+        ],
+        "formats": [
+          "JPG",
+          "PNG",
+          "WebP"
+        ],
+        "safeZoneNote": "Keep faces, eyes, and focal proof elements inside the inner 75% safe box with zero embedded text banners so Yahoo / AOL Stream and Yahoo Mail thumbnail crops stay editorial and readable."
+      },
+      "copyLimits": {
+        "titleOptimalRange": "50–65 chars optimal",
+        "longHeadlineMax": 65,
+        "descriptionMax": 150,
+        "brandNameMax": 35,
+        "optimalHeadlineSummary": "Title 50–65 chars optimal · Description <= 150 chars · Brand name <= 35 chars"
+      },
+      "complianceChecklist": [
+        "Deliver 1200×627 (1.91:1), 1200×1200 (1:1), and 1280×720 (16:9) editorial images under 600 KB (2 MB max) with zero baked-in text overlays or fake UI badges.",
+        "Keep native titles in the 50–65 character optimal fold (avoid mobile ellipsis truncation), Description <= 150 chars, and Brand Name <= 35 chars.",
+        "Export native video as MP4 H.264 (+faststart, yuv420p) between 6–60s (<= 100 MB) with visible motion in the first 1.5s for muted Yahoo/AOL stream autoplay.",
+        "Normalize AAC 48 kHz stereo audio to -14 LUFS / <= -1.0 dBTP and verify clear Taboola/Yahoo editorial policy compliance (no shock imagery or unsubstantiated claims).",
+        "Scrub EXIF/XMP/IPTC/C2PA metadata and verify distinct SHA-256 + 64-bit dHash digests when rotating fatigued native thumbnails."
+      ]
+    },
+    {
+      "id": "taboola-native",
+      "platform": "Taboola Native",
+      "shortLabel": "Taboola Native",
+      "aspectRatios": [
+        "16:9",
+        "1:1",
+        "4:3"
+      ],
+      "primaryAspectRatio": "16:9",
+      "recommendedWidth": 1280,
+      "recommendedHeight": 720,
+      "alternateDimensions": "1200×675 (16:9) · 1000×1000 (1:1) · 1000×750 (4:3)",
+      "minDurationSeconds": 6,
+      "recommendedMaxDurationSeconds": 15,
+      "maxDurationSeconds": 15,
+      "durationSummary": "6–15s motion ads (MP4 or GIF)",
+      "maxFileSizeMb": 100,
+      "maxFileSizeLabel": "100 MB (MP4) · 2.5 MB (image / GIF)",
+      "fastScrollTargetMb": 15,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart) or GIF",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "3–6 Mbps (720p/1080p 30 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 56,
+        "bottom": 112,
+        "left": 48,
+        "right": 96
+      },
+      "safeBoxPx": {
+        "x": 48,
+        "y": 56,
+        "width": 1136,
+        "height": 552
+      },
+      "safeAreaPct": 68,
+      "uiChromeNotes": {
+        "top": "Taboola Sponsored badge & publisher widget top crop margin (56 px)",
+        "bottom": "Feed headline strip, brand attribution & AdChoices bar (112 px)",
+        "left": "Left publisher widget gutter & focal-point crop inset (48 px)",
+        "right": "Mute icon, info disclosure & right card margin (96 px)"
+      },
+      "overlayAssetPath": "/safe-zones/youtube-rumble-vsl-16x9-1920x1080.png",
+      "auditPlacementId": "rumble-youtube-vsl-16x9",
+      "dedicatedSpecPath": "/specs/taboola-native",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/taboola-ad-spy",
+      "swipeHarborSpyLabel": "Spy Live Taboola Ads (SwipeHarbor)",
+      "nativeImageSpecs": {
+        "aspectRatios": [
+          {
+            "ratio": "16:9",
+            "width": 1200,
+            "height": 675,
+            "label": "Taboola Feed Widescreen Primary (16:9)",
+            "maxFileSizeKb": 2560,
+            "recommendedTargetKb": 600
+          },
+          {
+            "ratio": "1:1",
+            "width": 1000,
+            "height": 1000,
+            "label": "Square Publisher Card & Mobile Tile (1:1)",
+            "maxFileSizeKb": 2560,
+            "recommendedTargetKb": 600
+          },
+          {
+            "ratio": "4:3",
+            "width": 1000,
+            "height": 750,
+            "label": "Classic Editorial Widget Placement (4:3)",
+            "maxFileSizeKb": 2560,
+            "recommendedTargetKb": 600
+          }
+        ],
+        "formats": [
+          "JPG",
+          "PNG",
+          "WebP",
+          "GIF"
+        ],
+        "safeZoneNote": "Zero text overlay on thumbnails: keep clean editorial subjects centered inside the inner 80% safe frame so Taboola smart cropping across 16:9, 1:1, and 4:3 publisher widgets never clips faces or focal cues."
+      },
+      "copyLimits": {
+        "titleOptimalRange": "<= 60 chars optimal (100 max)",
+        "longHeadlineMax": 100,
+        "descriptionMax": 150,
+        "brandNameMax": 30,
+        "optimalHeadlineSummary": "Title <= 60 chars optimal (100 max) · Description <= 150 chars · Brand name <= 30 chars"
+      },
+      "complianceChecklist": [
+        "Upload clean 1200×675 (16:9), 1000×1000 (1:1), and 1000×750 (4:3) thumbnails with zero text overlay, watermarks, or fake UI buttons.",
+        "Keep Titles <= 60 characters optimal (100-char hard limit) to avoid publisher widget truncation, Brand Name <= 30 chars, and Description <= 150 chars.",
+        "Export Taboola Motion Ads as MP4 (H.264 High Profile, yuv420p, +faststart) or GIF <= 15 seconds with immediate frame-1 visual movement.",
+        "Normalize video audio to 48 kHz AAC at -14 LUFS / <= -1.0 dBTP and keep mobile motion payloads <= 15 MB for fast feed playback.",
+        "Scrub EXIF/XMP/IPTC/C2PA metadata and verify fresh SHA-256 + 64-bit dHash digests when refreshing fatigued native image sets."
+      ]
+    },
+    {
+      "id": "outbrain-native",
+      "platform": "Outbrain Native",
+      "shortLabel": "Outbrain Native",
+      "aspectRatios": [
+        "16:9",
+        "4:3",
+        "1:1"
+      ],
+      "primaryAspectRatio": "16:9",
+      "recommendedWidth": 1280,
+      "recommendedHeight": 720,
+      "alternateDimensions": "1200×675 (16:9) · 1200×900 (4:3) · 1200×1200 (1:1)",
+      "minDurationSeconds": 6,
+      "recommendedMaxDurationSeconds": 15,
+      "maxDurationSeconds": 30,
+      "durationSummary": "6–30s native video (6–15s optimal)",
+      "maxFileSizeMb": 50,
+      "maxFileSizeLabel": "50 MB (video) · 5 MB (image)",
+      "fastScrollTargetMb": 15,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "3–6 Mbps (720p/1080p 30 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 56,
+        "bottom": 118,
+        "left": 48,
+        "right": 100
+      },
+      "safeBoxPx": {
+        "x": 48,
+        "y": 56,
+        "width": 1132,
+        "height": 546
+      },
+      "safeAreaPct": 67.1,
+      "uiChromeNotes": {
+        "top": "Outbrain Smartfeed disclosure badge & top crop buffer (56 px)",
+        "bottom": "Headline wrap area, publisher domain & CTA strip (118 px)",
+        "left": "Left editorial card margin across publisher feeds (48 px)",
+        "right": "Mute toggle, AdChoices badge & right card margin (100 px)"
+      },
+      "overlayAssetPath": "/safe-zones/youtube-rumble-vsl-16x9-1920x1080.png",
+      "auditPlacementId": "rumble-youtube-vsl-16x9",
+      "dedicatedSpecPath": "/specs/outbrain-native",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/outbrain-ad-spy",
+      "swipeHarborSpyLabel": "Spy Live Outbrain Ads (SwipeHarbor)",
+      "nativeImageSpecs": {
+        "aspectRatios": [
+          {
+            "ratio": "16:9",
+            "width": 1200,
+            "height": 675,
+            "label": "Outbrain Smartfeed Widescreen Primary (16:9)",
+            "maxFileSizeKb": 5120,
+            "recommendedTargetKb": 600
+          },
+          {
+            "ratio": "4:3",
+            "width": 1200,
+            "height": 900,
+            "label": "Standard Editorial Discovery Card (4:3)",
+            "maxFileSizeKb": 5120,
+            "recommendedTargetKb": 600
+          },
+          {
+            "ratio": "1:1",
+            "width": 1200,
+            "height": 1200,
+            "label": "Square Carousel & Mobile Feed Card (1:1)",
+            "maxFileSizeKb": 5120,
+            "recommendedTargetKb": 600
+          }
+        ],
+        "formats": [
+          "JPG",
+          "PNG",
+          "WebP"
+        ],
+        "safeZoneNote": "Frame editorial subjects cleanly inside the inner 80% safe box with zero overlaid text, fake borders, or logos so Outbrain Smartfeed auto-crops across 16:9, 4:3, and 1:1 slots stay clean."
+      },
+      "copyLimits": {
+        "titleOptimalRange": "60–80 chars optimal (100 max)",
+        "longHeadlineMax": 100,
+        "descriptionMax": 150,
+        "brandNameMax": 30,
+        "optimalHeadlineSummary": "Headline 60–80 chars optimal (100 max) · Description <= 150 chars · Brand name <= 30 chars"
+      },
+      "complianceChecklist": [
+        "Supply 1200×675 (16:9), 1200×900 (4:3), and 1200×1200 (1:1) clean editorial images (<= 600 KB target, 5 MB max) with zero baked-in text overlays.",
+        "Write Headlines in the 60–80 character optimal range (100-char ceiling) and keep Descriptions <= 150 chars without excessive punctuation or ALL-CAPS.",
+        "Export native video as MP4 H.264 (High Profile, yuv420p, +faststart) <= 30 seconds and <= 50 MB (<= 15 MB mobile fast-scroll target).",
+        "Normalize 48 kHz AAC stereo audio to -14 LUFS / <= -1.0 dBTP and design opening 2 seconds for muted autoplay comprehension.",
+        "Strip EXIF/XMP/IPTC/C2PA metadata before upload and match landing-page advertorial claims cleanly to Outbrain content guidelines."
+      ]
+    },
+    {
+      "id": "revcontent-native",
+      "platform": "Revcontent Native",
+      "shortLabel": "Revcontent Native",
+      "aspectRatios": [
+        "4:3",
+        "16:9",
+        "1:1"
+      ],
+      "primaryAspectRatio": "16:9",
+      "recommendedWidth": 1280,
+      "recommendedHeight": 720,
+      "alternateDimensions": "1000×750 (4:3) · 1200×675 (16:9) · 1000×1000 (1:1)",
+      "minDurationSeconds": 6,
+      "recommendedMaxDurationSeconds": 15,
+      "maxDurationSeconds": 30,
+      "durationSummary": "6–30s native video / motion (clean 4:3 & 16:9)",
+      "maxFileSizeMb": 50,
+      "maxFileSizeLabel": "50 MB (video) · 2 MB (image, <=500 KB ideal)",
+      "fastScrollTargetMb": 15,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "3–6 Mbps (720p/1080p 30 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 52,
+        "bottom": 110,
+        "left": 48,
+        "right": 92
+      },
+      "safeBoxPx": {
+        "x": 48,
+        "y": 52,
+        "width": 1140,
+        "height": 558
+      },
+      "safeAreaPct": 69,
+      "uiChromeNotes": {
+        "top": "Revcontent widget top edge & Sponsored disclosure margin (52 px)",
+        "bottom": "Native headline text zone & publisher attribution bar (110 px)",
+        "left": "Left editorial tile margin on multi-column widgets (48 px)",
+        "right": "AdChoices icon & right tile crop margin (92 px)"
+      },
+      "overlayAssetPath": "/safe-zones/youtube-rumble-vsl-16x9-1920x1080.png",
+      "auditPlacementId": "rumble-youtube-vsl-16x9",
+      "dedicatedSpecPath": "/specs/revcontent-native",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/revcontent-ad-spy",
+      "swipeHarborSpyLabel": "Spy Live Revcontent Ads (SwipeHarbor)",
+      "nativeImageSpecs": {
+        "aspectRatios": [
+          {
+            "ratio": "4:3",
+            "width": 1000,
+            "height": 750,
+            "label": "Revcontent Primary Editorial Widget Tile (4:3)",
+            "maxFileSizeKb": 2048,
+            "recommendedTargetKb": 500
+          },
+          {
+            "ratio": "16:9",
+            "width": 1200,
+            "height": 675,
+            "label": "Widescreen Publisher Feed Card (16:9)",
+            "maxFileSizeKb": 2048,
+            "recommendedTargetKb": 500
+          },
+          {
+            "ratio": "1:1",
+            "width": 1000,
+            "height": 1000,
+            "label": "Square Mobile & Sidebar Module (1:1)",
+            "maxFileSizeKb": 2048,
+            "recommendedTargetKb": 500
+          }
+        ],
+        "formats": [
+          "JPG",
+          "PNG",
+          "WebP"
+        ],
+        "safeZoneNote": "Use clean, high-contrast editorial thumbnails with zero text clutter, fake arrows, or borders; center focal subjects inside the inner 80% frame so 4:3, 16:9, and 1:1 publisher widgets stay sharp."
+      },
+      "copyLimits": {
+        "titleOptimalRange": "<= 80 chars",
+        "longHeadlineMax": 80,
+        "descriptionMax": 120,
+        "brandNameMax": 30,
+        "optimalHeadlineSummary": "Headline <= 80 chars · Brand name <= 30 chars · Optional subheadline <= 120 chars"
+      },
+      "complianceChecklist": [
+        "Export clean, high-contrast editorial thumbnails at 1000×750 (4:3 primary), 1200×675 (16:9), and 1000×1000 (1:1) compressed <= 500 KB (2 MB max).",
+        "Keep Headlines <= 80 characters and Brand Names <= 30 characters with zero ALL-CAPS spam or deceptive punctuation.",
+        "Avoid graphic shock imagery, unsubstantiated medical/financial guarantees, or fake UI play buttons on static thumbnails.",
+        "Encode optional native motion/video assets as H.264 MP4 (yuv420p, +faststart) <= 30s with 48 kHz AAC at -14 LUFS.",
+        "Strip EXIF/XMP/IPTC/C2PA metadata and verify distinct SHA-256 + 64-bit dHash hashes across multi-widget creative rotations."
+      ]
+    },
+    {
+      "id": "mgid-native",
+      "platform": "MGID Native",
+      "shortLabel": "MGID Native",
+      "aspectRatios": [
+        "16:9",
+        "4:3",
+        "1:1"
+      ],
+      "primaryAspectRatio": "16:9",
+      "recommendedWidth": 1280,
+      "recommendedHeight": 720,
+      "alternateDimensions": "1200×675 (16:9) · 1200×900 (4:3) · 1200×1200 (1:1)",
+      "minDurationSeconds": 3,
+      "recommendedMaxDurationSeconds": 15,
+      "maxDurationSeconds": 15,
+      "durationSummary": "3–15s motion video (MP4 H.264)",
+      "maxFileSizeMb": 50,
+      "maxFileSizeLabel": "50 MB (motion MP4) · 5 MB (image, <=500 KB ideal)",
+      "fastScrollTargetMb": 12,
+      "videoCodec": "H.264 (High Profile, yuv420p, +faststart)",
+      "audioCodec": "AAC-LC stereo (128–192 kbps)",
+      "audioSampleRateHz": 48000,
+      "recommendedBitrateMbps": "3–5 Mbps (720p/1080p 30 fps)",
+      "loudnessTargetLufs": -14,
+      "maxTruePeakDbtp": -1,
+      "safeZoneInsetsPx": {
+        "top": 52,
+        "bottom": 114,
+        "left": 48,
+        "right": 96
+      },
+      "safeBoxPx": {
+        "x": 48,
+        "y": 52,
+        "width": 1136,
+        "height": 554
+      },
+      "safeAreaPct": 68.3,
+      "uiChromeNotes": {
+        "top": "MGID Sponsored tag & widget top crop clearance (52 px)",
+        "bottom": "Native title, 75-char description & 15-char CTA pill zone (114 px)",
+        "left": "Left editorial widget margin (48 px)",
+        "right": "AdChoices badge, mute toggle & right crop inset (96 px)"
+      },
+      "overlayAssetPath": "/safe-zones/youtube-rumble-vsl-16x9-1920x1080.png",
+      "auditPlacementId": "rumble-youtube-vsl-16x9",
+      "dedicatedSpecPath": "/specs/mgid-native",
+      "swipeHarborSpyUrl": "https://swipeharbor.com/mgid-ad-spy",
+      "swipeHarborSpyLabel": "Spy Live MGID Ads (SwipeHarbor)",
+      "nativeImageSpecs": {
+        "aspectRatios": [
+          {
+            "ratio": "16:9",
+            "width": 1200,
+            "height": 675,
+            "label": "MGID Primary Widescreen Widget (16:9)",
+            "maxFileSizeKb": 5120,
+            "recommendedTargetKb": 500
+          },
+          {
+            "ratio": "4:3",
+            "width": 1200,
+            "height": 900,
+            "label": "Editorial Article Under-Fold Card (4:3)",
+            "maxFileSizeKb": 5120,
+            "recommendedTargetKb": 500
+          },
+          {
+            "ratio": "1:1",
+            "width": 1200,
+            "height": 1200,
+            "label": "Square Mobile & In-Article Placement (1:1)",
+            "maxFileSizeKb": 5120,
+            "recommendedTargetKb": 500
+          }
+        ],
+        "formats": [
+          "JPG",
+          "PNG",
+          "WebP"
+        ],
+        "safeZoneNote": "Keep faces, hands, and focal proof elements centered inside the inner 80% safe box with zero embedded text, clickbait circles, or artificial borders across 16:9, 4:3, and 1:1 MGID widgets."
+      },
+      "copyLimits": {
+        "titleOptimalRange": "<= 65 chars",
+        "longHeadlineMax": 65,
+        "descriptionMax": 75,
+        "brandNameMax": 30,
+        "ctaMax": 15,
+        "optimalHeadlineSummary": "Title <= 65 chars · Description <= 75 chars · CTA <= 15 chars · Brand name <= 30 chars"
+      },
+      "complianceChecklist": [
+        "Supply 1200×675 (16:9), 1200×900 (4:3), and 1200×1200 (1:1) clean editorial images compressed <= 500 KB (5 MB max) with zero baked-in text overlays.",
+        "Keep Titles <= 65 chars, Descriptions <= 75 chars, CTAs <= 15 chars, and Brand Names <= 30 chars without clickbait capitalization.",
+        "Export MGID Motion Ads as MP4 H.264 (High Profile, yuv420p, +faststart) <= 15 seconds and <= 12 MB fast-scroll target (50 MB max).",
+        "Normalize optional video audio to 48 kHz AAC at -14 LUFS / <= -1.0 dBTP and verify clear motion within the first 1.5 seconds for silent autoplay.",
+        "Strip EXIF/XMP/IPTC/C2PA metadata and verify distinct SHA-256 + 64-bit dHash hashes across international GEO creative rotations."
+      ]
+    }
+  ],
+  "safeZoneOverlays": [
+    {
+      "id": "universal-9x16",
+      "title": "TikTok / IG Reels / YT Shorts / NewsBreak 9:16 Safe-Zone Guide",
+      "fileName": "tiktok-reels-shorts-9x16-1080x1920.png",
+      "path": "/safe-zones/tiktok-reels-shorts-9x16-1080x1920.png",
+      "width": 1080,
+      "height": 1920,
+      "aspectRatio": "9:16",
+      "format": "PNG (RGBA transparent)",
+      "safeZoneInsetsPx": {
+        "top": 268,
+        "bottom": 672,
+        "left": 65,
+        "right": 175
+      },
+      "safeBoxPx": {
+        "x": 65,
+        "y": 268,
+        "width": 840,
+        "height": 980
+      },
+      "placementsCovered": [
+        "TikTok (9:16)",
+        "Instagram Reels (9:16)",
+        "YouTube Shorts (9:16)",
+        "NewsBreak Vertical (9:16)"
+      ],
+      "nleUsageNote": "Drop onto track V2 in Premiere Pro, CapCut, or DaVinci Resolve at 100% scale; outer dashed amber marks TikTok/Shorts clearance and inner green marks universal 840×980 Reels/TikTok/Shorts safe box. Mute/hide track before final export.",
+      "url": "https://mirvio.ai/safe-zones/tiktok-reels-shorts-9x16-1080x1920.png"
+    },
+    {
+      "id": "meta-feed-4x5",
+      "title": "Meta Feed 4:5 Portrait Safe-Zone Guide",
+      "fileName": "meta-feed-4x5-1080x1350.png",
+      "path": "/safe-zones/meta-feed-4x5-1080x1350.png",
+      "width": 1080,
+      "height": 1350,
+      "aspectRatio": "4:5",
+      "format": "PNG (RGBA transparent)",
+      "safeZoneInsetsPx": {
+        "top": 54,
+        "bottom": 135,
+        "left": 44,
+        "right": 44
+      },
+      "safeBoxPx": {
+        "x": 44,
+        "y": 54,
+        "width": 992,
+        "height": 1161
+      },
+      "placementsCovered": [
+        "Facebook Feed (4:5)",
+        "Instagram Feed (4:5)"
+      ],
+      "nleUsageNote": "Drop onto track V2 in a 1080×1350 sequence to keep headlines, prices, and lower-third captions clear of corner mute icons and bottom CTA crowding. Disable track before final render.",
+      "url": "https://mirvio.ai/safe-zones/meta-feed-4x5-1080x1350.png"
+    },
+    {
+      "id": "youtube-rumble-vsl-16x9",
+      "title": "YouTube / Rumble VSL 16:9 Safe-Zone Guide",
+      "fileName": "youtube-rumble-vsl-16x9-1920x1080.png",
+      "path": "/safe-zones/youtube-rumble-vsl-16x9-1920x1080.png",
+      "width": 1920,
+      "height": 1080,
+      "aspectRatio": "16:9",
+      "format": "PNG (RGBA transparent)",
+      "safeZoneInsetsPx": {
+        "top": 64,
+        "bottom": 162,
+        "left": 64,
+        "right": 220
+      },
+      "safeBoxPx": {
+        "x": 64,
+        "y": 64,
+        "width": 1636,
+        "height": 854
+      },
+      "placementsCovered": [
+        "YouTube In-Stream & VSL (16:9)",
+        "Rumble Pre-Roll & VSL (16:9)",
+        "MSN / Yahoo / Taboola / Outbrain / Revcontent / MGID Native Video (16:9)"
+      ],
+      "nleUsageNote": "Drop onto track V2 in a 1920×1080 sequence to keep VSL subtitles and CTA callouts clear of the 220 px right Skip Ad zone and 162 px bottom player scrubber. Disable track before final render.",
+      "url": "https://mirvio.ai/safe-zones/youtube-rumble-vsl-16x9-1920x1080.png"
+    }
+  ]
+}

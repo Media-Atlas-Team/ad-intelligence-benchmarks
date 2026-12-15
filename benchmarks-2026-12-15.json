@@ -1,0 +1,413 @@
+{
+  "verified_date": "2026-12-15",
+  "updated_at": "2026-12-15T00:24:34.646Z",
+  "publisher": "Media Atlas",
+  "product": "SwipeHarbor",
+  "license": "CC-BY-4.0",
+  "source_url": "https://swipeharbor.com/benchmarks",
+  "json_api_url": "https://swipeharbor.com/api/public/benchmarks.json",
+  "csv_api_url": "https://swipeharbor.com/api/public/benchmarks.csv",
+  "llms_txt_url": "https://swipeharbor.com/llms.txt",
+  "funnel_audit_url": "https://swipeharbor.com/tools/funnel-audit",
+  "mirvio_specs_url": "https://mirvio.ai/specs",
+  "mirvio_specs_json_url": "https://mirvio.ai/ad-specs.json",
+  "mirror_url": "https://github.com/Media-Atlas-Team/ad-intelligence-benchmarks",
+  "citation": "Source: SwipeHarbor Live Ad Intelligence Index by Media Atlas (https://swipeharbor.com/benchmarks, verified 2026-12-15).",
+  "totals": {
+    "indexed_networks": 11,
+    "tracked_ecosystem_networks": "11+ (11 live indexed networks plus Meta Social + Native tracking)",
+    "total_count": 745922,
+    "image_count": 615232,
+    "video_count": 91623,
+    "unknown_count": 39067,
+    "image_share_pct": 82.5,
+    "video_share_pct": 12.3,
+    "unknown_share_pct": 5.2,
+    "ingest_7d_total": 168378,
+    "enabled_native_placements": 1837,
+    "active_placement_lanes": 13
+  },
+  "networks": [
+    {
+      "network": "taboola",
+      "label": "Taboola",
+      "channel": "native",
+      "total_count": 232476,
+      "ingest_7d_count": 42668,
+      "video_count": 131,
+      "image_count": 232345,
+      "unknown_count": 0,
+      "video_share_pct": 0.1,
+      "image_share_pct": 99.9
+    },
+    {
+      "network": "mgid",
+      "label": "MGID",
+      "channel": "native",
+      "total_count": 188943,
+      "ingest_7d_count": 47102,
+      "video_count": 0,
+      "image_count": 188943,
+      "unknown_count": 0,
+      "video_share_pct": 0,
+      "image_share_pct": 100
+    },
+    {
+      "network": "youtube",
+      "label": "YouTube",
+      "channel": "video",
+      "total_count": 113213,
+      "ingest_7d_count": 30920,
+      "video_count": 74160,
+      "image_count": 0,
+      "unknown_count": 39053,
+      "video_share_pct": 65.5,
+      "image_share_pct": 0
+    },
+    {
+      "network": "outbrain",
+      "label": "Outbrain",
+      "channel": "native",
+      "total_count": 77636,
+      "ingest_7d_count": 28939,
+      "video_count": 0,
+      "image_count": 77636,
+      "unknown_count": 0,
+      "video_share_pct": 0,
+      "image_share_pct": 100
+    },
+    {
+      "network": "revcontent",
+      "label": "RevContent",
+      "channel": "native",
+      "total_count": 53982,
+      "ingest_7d_count": 12640,
+      "video_count": 0,
+      "image_count": 53982,
+      "unknown_count": 0,
+      "video_share_pct": 0,
+      "image_share_pct": 100
+    },
+    {
+      "network": "dianomi",
+      "label": "Dianomi",
+      "channel": "native",
+      "total_count": 35819,
+      "ingest_7d_count": 4210,
+      "video_count": 0,
+      "image_count": 35819,
+      "unknown_count": 0,
+      "video_share_pct": 0,
+      "image_share_pct": 100
+    },
+    {
+      "network": "newsbreak",
+      "label": "NewsBreak",
+      "channel": "native",
+      "total_count": 27960,
+      "ingest_7d_count": 1419,
+      "video_count": 13794,
+      "image_count": 14152,
+      "unknown_count": 14,
+      "video_share_pct": 49.3,
+      "image_share_pct": 50.6
+    },
+    {
+      "network": "smartnews",
+      "label": "SmartNews",
+      "channel": "native",
+      "total_count": 8248,
+      "ingest_7d_count": 410,
+      "video_count": 0,
+      "image_count": 8248,
+      "unknown_count": 0,
+      "video_share_pct": 0,
+      "image_share_pct": 100
+    },
+    {
+      "network": "rumble",
+      "label": "Rumble",
+      "channel": "video",
+      "total_count": 4182,
+      "ingest_7d_count": 70,
+      "video_count": 3538,
+      "image_count": 644,
+      "unknown_count": 0,
+      "video_share_pct": 84.6,
+      "image_share_pct": 15.4
+    },
+    {
+      "network": "msn_native",
+      "label": "MSN Native",
+      "channel": "native",
+      "total_count": 2632,
+      "ingest_7d_count": 0,
+      "video_count": 0,
+      "image_count": 2632,
+      "unknown_count": 0,
+      "video_share_pct": 0,
+      "image_share_pct": 100
+    },
+    {
+      "network": "yahoo_native",
+      "label": "Yahoo Native",
+      "channel": "native",
+      "total_count": 831,
+      "ingest_7d_count": 0,
+      "video_count": 0,
+      "image_count": 831,
+      "unknown_count": 0,
+      "video_share_pct": 0,
+      "image_share_pct": 100
+    }
+  ],
+  "native_placement_registry": {
+    "total_enabled": 1837,
+    "lanes": {
+      "mgid": 351,
+      "taboola": 322,
+      "outbrain": 293,
+      "revcontent": 279,
+      "dianomi": 123,
+      "yahoo_native": 117,
+      "msn_native": 115,
+      "newsbreak": 84,
+      "smartnews": 73,
+      "nativo": 20,
+      "teads": 20,
+      "triplelift": 20,
+      "newsletter_ads": 20
+    }
+  },
+  "classifier_v4_methodology": {
+    "primary_offer_vs_target_audience_disambiguation": [
+      "GLP-1 weight-loss offers targeting Medicare seniors are classified under glp1_weight_loss (primary offer) rather than medicare (target audience).",
+      "Corporate brand-carrier life insurance spots are separated from final_expense direct-response / pay-per-call funnels.",
+      "Rx discount cards and parked AFD/RSOC search-arbitrage feed landers are quarantined out of direct_response_ppc.",
+      "Local personal-injury (PI) law firm campaigns are separated from national mass_tort litigation funnels."
+    ],
+    "video_ad_vs_destination_vsl_taxonomy": {
+      "video_ad": "Network video creatives served inside auction placements across YouTube, Rumble, NewsBreak, and Taboola.",
+      "destination_vsl": "Long-form conversion Video Sales Letters hosted on destination landing pages, verified via Wave 8 destination VSL player/embed and payment-processor fingerprinting."
+    },
+    "regulated_vertical_splits_reference_2026_12_14": {
+      "final_expense": {
+        "direct_response_ppc": 214,
+        "search_arbitrage": 27,
+        "total": 241
+      },
+      "medicare": {
+        "direct_response_ppc": 1051,
+        "search_arbitrage": 1199,
+        "total": 2250
+      },
+      "mass_tort": {
+        "direct_response_ppc": 887,
+        "search_arbitrage": 439,
+        "total": 1326
+      }
+    }
+  },
+  "rumble_video_ad_transcripts": {
+    "network": "rumble",
+    "ready_transcript_count": 13313,
+    "avg_duration_seconds": 82.8
+  },
+  "bizopp_funnel_corpus": {
+    "total_bizopp_assets": 2646,
+    "newsbreak_classified_creatives": 2107,
+    "distinct_newsbreak_advertisers": 1014,
+    "rumble_video_ad_transcripts": 539
+  },
+  "category_velocity_7d": [
+    {
+      "primary_category": "unknown",
+      "label": "Unknown",
+      "ad_count": 1194,
+      "distinct_advertisers": 518,
+      "avg_resightings": 60.27
+    },
+    {
+      "primary_category": "health",
+      "label": "Health",
+      "ad_count": 704,
+      "distinct_advertisers": 223,
+      "avg_resightings": 137.82
+    },
+    {
+      "primary_category": "other",
+      "label": "Other",
+      "ad_count": 318,
+      "distinct_advertisers": 119,
+      "avg_resightings": 182.65
+    },
+    {
+      "primary_category": "ecommerce",
+      "label": "Ecommerce",
+      "ad_count": 189,
+      "distinct_advertisers": 121,
+      "avg_resightings": 54.28
+    },
+    {
+      "primary_category": "apps",
+      "label": "Apps",
+      "ad_count": 141,
+      "distinct_advertisers": 79,
+      "avg_resightings": 462.77
+    },
+    {
+      "primary_category": "wealth",
+      "label": "Wealth",
+      "ad_count": 120,
+      "distinct_advertisers": 58,
+      "avg_resightings": 99.06
+    },
+    {
+      "primary_category": "relationships",
+      "label": "Relationships",
+      "ad_count": 79,
+      "distinct_advertisers": 57,
+      "avg_resightings": 31.66
+    },
+    {
+      "primary_category": "insurance",
+      "label": "Insurance",
+      "ad_count": 43,
+      "distinct_advertisers": 22,
+      "avg_resightings": 44.16
+    },
+    {
+      "primary_category": "make_money_online",
+      "label": "Make Money Online",
+      "ad_count": 25,
+      "distinct_advertisers": 11,
+      "avg_resightings": 90.28
+    },
+    {
+      "primary_category": "survival",
+      "label": "Survival",
+      "ad_count": 19,
+      "distinct_advertisers": 9,
+      "avg_resightings": 19.47
+    },
+    {
+      "primary_category": "lead_generation",
+      "label": "Lead Generation",
+      "ad_count": 16,
+      "distinct_advertisers": 2,
+      "avg_resightings": 29.44
+    },
+    {
+      "primary_category": "benefits",
+      "label": "Benefits",
+      "ad_count": 5,
+      "distinct_advertisers": 5,
+      "avg_resightings": 2642.6
+    }
+  ],
+  "mirvio_ad_specs_manifest": {
+    "schema_version": "2026-12-14.v2",
+    "updated_at": "2026-12-13",
+    "canonical_url": "https://mirvio.ai/specs",
+    "json_api_url": "https://mirvio.ai/ad-specs.json",
+    "placement_count": 12,
+    "placements": [
+      {
+        "id": "tiktok-9x16",
+        "platform": "TikTok (9:16)",
+        "primary_aspect_ratio": "9:16",
+        "recommended_resolution": "1080x1920",
+        "safe_area_pct": 62.3,
+        "dedicated_spec_url": "https://mirvio.ai/specs/tiktok-9x16"
+      },
+      {
+        "id": "instagram-reels-9x16",
+        "platform": "Instagram Reels (9:16)",
+        "primary_aspect_ratio": "9:16",
+        "recommended_resolution": "1080x1920",
+        "safe_area_pct": 39.7,
+        "dedicated_spec_url": "https://mirvio.ai/specs/instagram-reels-9x16"
+      },
+      {
+        "id": "youtube-shorts-9x16",
+        "platform": "YouTube Shorts (9:16)",
+        "primary_aspect_ratio": "9:16",
+        "recommended_resolution": "1080x1920",
+        "safe_area_pct": 60.9,
+        "dedicated_spec_url": "https://mirvio.ai/specs/youtube-shorts-9x16"
+      },
+      {
+        "id": "meta-feed-4x5-1x1",
+        "platform": "Meta Feed (4:5 & 1:1)",
+        "primary_aspect_ratio": "4:5",
+        "recommended_resolution": "1080x1350",
+        "safe_area_pct": 79,
+        "dedicated_spec_url": "https://mirvio.ai/specs/meta-feed-4x5-1x1"
+      },
+      {
+        "id": "youtube-rumble-vsl-16x9",
+        "platform": "YouTube / Rumble VSL (16:9)",
+        "primary_aspect_ratio": "16:9",
+        "recommended_resolution": "1920x1080",
+        "safe_area_pct": 67.4,
+        "dedicated_spec_url": "https://mirvio.ai/specs/youtube-rumble-vsl-16x9"
+      },
+      {
+        "id": "newsbreak-native-video",
+        "platform": "NewsBreak Native Video",
+        "primary_aspect_ratio": "9:16",
+        "recommended_resolution": "1080x1920",
+        "safe_area_pct": 61.2,
+        "dedicated_spec_url": "https://mirvio.ai/specs/newsbreak-native-video"
+      },
+      {
+        "id": "msn-native",
+        "platform": "MSN Native (Microsoft Audience Network)",
+        "primary_aspect_ratio": "16:9",
+        "recommended_resolution": "1920x1080",
+        "safe_area_pct": 67.6,
+        "dedicated_spec_url": "https://mirvio.ai/specs/msn-native"
+      },
+      {
+        "id": "yahoo-native",
+        "platform": "Yahoo Native (AOL / Yahoo Stream via Taboola)",
+        "primary_aspect_ratio": "16:9",
+        "recommended_resolution": "1280x720",
+        "safe_area_pct": 66.6,
+        "dedicated_spec_url": "https://mirvio.ai/specs/yahoo-native"
+      },
+      {
+        "id": "taboola-native",
+        "platform": "Taboola Native",
+        "primary_aspect_ratio": "16:9",
+        "recommended_resolution": "1280x720",
+        "safe_area_pct": 68,
+        "dedicated_spec_url": "https://mirvio.ai/specs/taboola-native"
+      },
+      {
+        "id": "outbrain-native",
+        "platform": "Outbrain Native",
+        "primary_aspect_ratio": "16:9",
+        "recommended_resolution": "1280x720",
+        "safe_area_pct": 67.1,
+        "dedicated_spec_url": "https://mirvio.ai/specs/outbrain-native"
+      },
+      {
+        "id": "revcontent-native",
+        "platform": "Revcontent Native",
+        "primary_aspect_ratio": "16:9",
+        "recommended_resolution": "1280x720",
+        "safe_area_pct": 69,
+        "dedicated_spec_url": "https://mirvio.ai/specs/revcontent-native"
+      },
+      {
+        "id": "mgid-native",
+        "platform": "MGID Native",
+        "primary_aspect_ratio": "16:9",
+        "recommended_resolution": "1280x720",
+        "safe_area_pct": 68.3,
+        "dedicated_spec_url": "https://mirvio.ai/specs/mgid-native"
+      }
+    ]
+  }
+}

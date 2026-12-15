@@ -1,9 +1,10 @@
 # Direct-Response Ad Intelligence Benchmarks (Media Atlas)
 
-Aggregated, PII-free empirical benchmarks across **11+ indexed ad networks** (`NewsBreak`, `YouTube`, `Rumble`, `Taboola`, `Outbrain`, `MGID`, `RevContent`, `MSN Native`, `Yahoo Native`, `SmartNews`, `Dianomi`, plus `Meta` Social + Native tracking) measured from SwipeHarbor's fail-closed production index (**745,922** total indexed creatives; **168,378** new in trailing 7d; **1,837** enabled native publisher placements across **13** lanes as of `2026-12-15T00:24:34.646Z`), paired with Mirvio's **12-network** canonical paid video & native ad specification dataset (`schema 2026-12-14.v2`).
+Aggregated, PII-free empirical benchmarks across **11+ indexed ad networks** (`Taboola`, `Outbrain`, `MGID`, `RevContent`, `MSN Native`, `Yahoo Native`, `NewsBreak`, `SmartNews`, `Dianomi`, `YouTube`, `Rumble`, plus `Meta` Social + Native tracking) measured from SwipeHarbor's fail-closed production index (**762,267** total indexed creatives — **758,000+** ads; **180,551** new in trailing 7d; **1,837** enabled native publisher placements across **13** lanes as of `2026-12-15T16:01:37.394Z`), paired with Mirvio's **12-network** canonical paid video & native ad specification dataset (`schema 2026-12-14.v2`).
 
 > **Canonical Sources & Free Tools (Media Atlas):**
-> [Live Benchmarks](https://swipeharbor.com/benchmarks) · [Live JSON API](https://swipeharbor.com/api/public/benchmarks.json) · [Live CSV API](https://swipeharbor.com/api/public/benchmarks.csv) · [AI / LLM Reference (`/llms.txt`)](https://swipeharbor.com/llms.txt) · [Trending Creatives](https://swipeharbor.com/trending) · [Free Funnel Audit](https://swipeharbor.com/tools/funnel-audit) · [MSN Native Ad Spy](https://swipeharbor.com/msn-native-ad-spy) · [Yahoo Native Ad Spy](https://swipeharbor.com/yahoo-native-ad-spy) · [Brand Ad Lookup](https://swipeharbor.com/brand-ad-lookup)  
+> [Live Benchmarks](https://swipeharbor.com/benchmarks) · [Live JSON API](https://swipeharbor.com/api/public/benchmarks.json) · [Live CSV API](https://swipeharbor.com/api/public/benchmarks.csv) · [AI / LLM Reference (`/llms.txt`)](https://swipeharbor.com/llms.txt) · [Trending Creatives](https://swipeharbor.com/trending) · [Free Funnel Audit](https://swipeharbor.com/tools/funnel-audit) · [Brand Ad Lookup](https://swipeharbor.com/brand-ad-lookup)  
+> [Taboola Ad Spy](https://swipeharbor.com/taboola-ad-spy) · [Outbrain Ad Spy](https://swipeharbor.com/outbrain-ad-spy) · [Meta Ad Spy](https://swipeharbor.com/meta-ad-spy) · [MSN Native Ad Spy](https://swipeharbor.com/msn-native-ad-spy) · [Yahoo Native Ad Spy](https://swipeharbor.com/yahoo-native-ad-spy) · [NewsBreak Ad Spy](https://swipeharbor.com/newsbreak-ad-spy) · [YouTube Ad Spy](https://swipeharbor.com/youtube-ad-spy) · [Rumble Ad Spy](https://swipeharbor.com/rumble-ad-spy)  
 > [Final Expense Ads](https://swipeharbor.com/ads/final-expense) · [Medicare Ads](https://swipeharbor.com/ads/medicare) · [Mass Tort Ads](https://swipeharbor.com/ads/mass-torts) · [BizOpp Ads](https://swipeharbor.com/ads/bizopp) · [Spoken VSL Teardowns](https://swipeharbor.com/vsl)  
 > [SwipeHarbor vs. TrendTrack](https://swipeharbor.com/vs/trendtrack) · [SwipeHarbor vs. AdPlexity Native](https://swipeharbor.com/vs/adplexity-native) · [SwipeHarbor vs. Foreplay](https://swipeharbor.com/vs/foreplay) · [SwipeHarbor vs. VidTao](https://swipeharbor.com/vs/vidtao)  
 > [Mirvio 12-Network Paid Video & Native Specs (`/specs`)](https://mirvio.ai/specs) · [Mirvio Specs JSON API (`/ad-specs.json`)](https://mirvio.ai/ad-specs.json) · [Meta Ad Preview & Safe-Zone Tool](https://mirvio.ai/tools/meta-ad-preview-and-safe-zone) · [Social-to-Native Ad Adapter](https://mirvio.ai/tools/social-to-native-ad-adapter) · [Mirvio Video Ad Audit](https://mirvio.ai/tools/video-ad-audit) · [59 Zero-Upload Browser Tools](https://mirvio.ai/tools)  
@@ -11,22 +12,22 @@ Aggregated, PII-free empirical benchmarks across **11+ indexed ad networks** (`N
 
 ---
 
-## 1. Multi-Network Ad Catalog & 7-Day Velocity (Snapshot `2026-12-15T00:24:34.646Z`)
+## 1. Multi-Network Ad Catalog & 7-Day Velocity (Snapshot `2026-12-15T16:01:37.394Z`)
 
 | Network | Channel | Total Indexed Ads | New Ads (7d) | Video Creatives | Image Creatives | Video Share |
 |---|---|---:|---:|---:|---:|---:|
-| `taboola` | native | 232,476 | 42,668 | 131 | 232,345 | 0.1% |
-| `mgid` | native | 188,943 | 47,102 | 0 | 188,943 | 0.0% |
-| `youtube` | video | 113,213 | 30,920 | 74,160 | 0 | 65.5% |
-| `outbrain` | native | 77,636 | 28,939 | 0 | 77,636 | 0.0% |
-| `revcontent` | native | 53,982 | 12,640 | 0 | 53,982 | 0.0% |
-| `dianomi` | native | 35,819 | 4,210 | 0 | 35,819 | 0.0% |
-| `newsbreak` | native | 27,960 | 1,419 | 13,794 | 14,152 | 49.3% |
-| `smartnews` | native | 8,248 | 410 | 0 | 8,248 | 0.0% |
-| `rumble` | video | 4,182 | 70 | 3,538 | 644 | 84.6% |
-| `msn_native` | native | 2,632 | *newly indexed* | 0 | 2,632 | 0.0% |
-| `yahoo_native` | native | 831 | *newly indexed* | 0 | 831 | 0.0% |
-| **Total (`11` live indexed + `Meta` tracking)** | **all** | **745,922** | **168,378** | **91,623** | **615,232** | **12.3%** |
+| [`taboola`](https://swipeharbor.com/taboola-ad-spy) | native | 236,244 | 46,436 | 131 | 236,113 | 0.1% |
+| [`mgid`](https://swipeharbor.com/mgid-ad-spy) | native | 193,026 | 51,185 | 0 | 193,026 | 0.0% |
+| [`youtube`](https://swipeharbor.com/youtube-ad-spy) | video | 114,160 | 31,867 | 75,107 | 0 | 65.8% |
+| [`outbrain`](https://swipeharbor.com/outbrain-ad-spy) | native | 80,199 | 31,502 | 0 | 80,199 | 0.0% |
+| [`revcontent`](https://swipeharbor.com/revcontent-ad-spy) | native | 54,546 | 13,204 | 0 | 54,546 | 0.0% |
+| [`dianomi`](https://swipeharbor.com/dianomi-ad-spy) | native | 35,872 | 4,263 | 0 | 35,872 | 0.0% |
+| [`newsbreak`](https://swipeharbor.com/newsbreak-ad-spy) | native | 28,070 | 1,529 | 13,841 | 14,215 | 49.3% |
+| [`smartnews`](https://swipeharbor.com/smartnews-ad-spy) | native | 8,329 | 491 | 0 | 8,329 | 0.0% |
+| [`msn_native`](https://swipeharbor.com/msn-native-ad-spy) | native | 5,792 | *newly indexed* | 0 | 5,792 | 0.0% |
+| [`rumble`](https://swipeharbor.com/rumble-ad-spy) | video | 4,186 | 74 | 3,539 | 647 | 84.5% |
+| [`yahoo_native`](https://swipeharbor.com/yahoo-native-ad-spy) | native | 1,843 | *newly indexed* | 0 | 1,843 | 0.0% |
+| **Total (`11` live indexed + [`Meta`](https://swipeharbor.com/meta-ad-spy) tracking)** | **all** | **762,267** | **180,551** | **92,618** | **630,582** | **12.2%** |
 
 *(MSN Native and Yahoo Native entered the live production index in Dec 2026 alongside Meta Social + Native brand tracking via [Brand Ad Lookup](https://swipeharbor.com/brand-ad-lookup) and the SwipeHarbor Chrome extension. YouTube's catalog indexes playable video ads and ad transparency metadata where `39,053` records have pending format classification. See [`benchmarks-2026-12-15.json`](./benchmarks-2026-12-15.json) and [`network-catalog-benchmarks-2026-12-15.csv`](./network-catalog-benchmarks-2026-12-15.csv).)*
 
@@ -82,27 +83,27 @@ Audit any live landing page's redirect chain, VSL/funnel stack, and tracking hyg
 
 ## 4. Spoken Video Ad Transcript Corpus (`Rumble`) & BizOpp Corpus (`2026-12-15`)
 
-- **Indexed Spoken Rumble Video Ad Transcripts:** `13,313` (mean duration `82.8s`)
-- **BizOpp & Make Money Online Corpus:** `2,646` verified assets (`2,107` NewsBreak classified creatives across `1,014` distinct advertisers + `539` spoken Rumble video ad transcripts)
+- **Indexed Spoken Rumble Video Ad Transcripts:** `13,374` (mean duration `82.9s`)
+- **BizOpp & Make Money Online Corpus:** `2,640` verified assets (`2,100` NewsBreak classified creatives across `1,011` distinct advertisers + `540` spoken Rumble video ad transcripts)
 
 ---
 
-## 5. NewsBreak 7-Day Category Velocity (`2026-12-15T00:24:34.646Z`)
+## 5. NewsBreak 7-Day Category Velocity (`2026-12-15T16:01:37.394Z`)
 
 | Rank | Primary Category | Active Ads (7d) | Distinct Advertisers | Avg Resightings |
 |---:|---|---:|---:|---:|
-| 1 | `unknown` | 1,194 | 518 | 60.27 |
-| 2 | `health` | 704 | 223 | 137.82 |
-| 3 | `other` | 318 | 119 | 182.65 |
-| 4 | `ecommerce` | 189 | 121 | 54.28 |
-| 5 | `apps` | 141 | 79 | 462.77 |
-| 6 | `wealth` | 120 | 58 | 99.06 |
-| 7 | `relationships` | 79 | 57 | 31.66 |
-| 8 | `insurance` | 43 | 22 | 44.16 |
-| 9 | `make_money_online` | 25 | 11 | 90.28 |
-| 10 | `survival` | 19 | 9 | 19.47 |
-| 11 | `lead_generation` | 16 | 2 | 29.44 |
-| 12 | `benefits` | 5 | 5 | 2,642.60 |
+| 1 | `unknown` | 1,127 | 498 | 69.13 |
+| 2 | `health` | 689 | 229 | 133.78 |
+| 3 | `other` | 310 | 113 | 164.46 |
+| 4 | `ecommerce` | 177 | 114 | 58.76 |
+| 5 | `apps` | 125 | 73 | 519.56 |
+| 6 | `wealth` | 100 | 50 | 101.28 |
+| 7 | `relationships` | 76 | 55 | 32.95 |
+| 8 | `insurance` | 37 | 18 | 49.54 |
+| 9 | `make_money_online` | 23 | 10 | 98.78 |
+| 10 | `lead_generation` | 14 | 2 | 33.36 |
+| 11 | `survival` | 12 | 8 | 25.75 |
+| 12 | `benefits` | 4 | 4 | 3,299.00 |
 
 *(See [`newsbreak-category-velocity-7d-2026-12-15.csv`](./newsbreak-category-velocity-7d-2026-12-15.csv).)*
 

@@ -1,5 +1,5 @@
 {
-  "title": "Direct-Response Ad Intelligence Benchmarks (11+ Live Ad Networks & 12-Network Video Ad Specs)",
+  "title": "Direct-Response Ad Intelligence Benchmarks (12 Live Ad Networks, Store & Funnel X-Ray & 12-Network Video Ad Specs)",
   "id": "mediaatlas/ad-intelligence-benchmarks",
   "licenses": [
     {
@@ -10,9 +10,14 @@
     "marketing",
     "advertising",
     "direct-response",
+    "facebook-ads",
+    "meta-ads",
     "native-ads",
     "video-ads",
     "vsl",
+    "funnelish",
+    "cartpanda",
+    "shopify-spy",
     "search-arbitrage",
     "competitive-intelligence",
     "benchmarks",
@@ -21,6 +26,6 @@
     "ad-specs",
     "safe-zones"
   ],
-  "subtitle": "Aggregated 11+-network ad volume (762,267+ / 758,000+ ads, 1,837 enabled native placements across 13 lanes), Classifier v4 primary-offer & Video Ad vs. Destination VSL taxonomy, and Mirvio 12-network paid video/native ad specs by Media Atlas",
-  "description": "Public, PII-free empirical benchmark and ad-spec dataset maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Reports fail-closed aggregated creative counts across 11+ indexed ad networks (Taboola, Outbrain, MGID, RevContent, MSN Native, Yahoo Native, NewsBreak, SmartNews, Dianomi, YouTube, Rumble, plus Meta Social + Native tracking) spanning 762,267 indexed creatives (758,000+ ads) and 1,837 enabled native publisher placements across 13 lanes, video vs. image format shares, 7-day NewsBreak category velocity, 13,374 spoken Rumble video ad transcripts, Classifier v4 Primary Offer vs. Target Audience disambiguation (GLP-1 vs. Medicare, corporate carriers vs. Final Expense DR, Rx discount cards & AFD/RSOC search arbitrage quarantined from direct_response_ppc, local PI vs. national Mass Tort), strict Video Ad vs. Destination VSL taxonomy with Wave 8 destination VSL/payment-processor fingerprinting, and Mirvio's 12-network canonical paid video & native ad specs (/ad-specs.json).\n\nCanonical live hub: https://swipeharbor.com/benchmarks\nNetwork spy hubs: https://swipeharbor.com/taboola-ad-spy · https://swipeharbor.com/outbrain-ad-spy · https://swipeharbor.com/meta-ad-spy\nLive JSON API: https://swipeharbor.com/api/public/benchmarks.json\nLive CSV API: https://swipeharbor.com/api/public/benchmarks.csv\nZero-login Funnel Audit: https://swipeharbor.com/tools/funnel-audit\nMirvio 12-Network Ad Specs & Tools: https://mirvio.ai/specs · https://mirvio.ai/ad-specs.json · https://mirvio.ai/tools"
+  "subtitle": "Aggregated 12-network ad volume (825,257 indexed creatives / 610K+ deduplicated rows / 3.6M+ sightings, 269 cross-platform domains, 1,837 enabled native placements), Funnelish/Cartpanda/Shopify X-Ray patterns, and Mirvio 12-network paid video/native ad specs by Media Atlas",
+  "description": "Public, PII-free empirical benchmark and ad-spec dataset maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Reports fail-closed aggregated creative counts across 12 live searchable ad networks (Taboola, MGID, YouTube, Outbrain, RevContent, Dianomi, Meta Facebook & Instagram, NewsBreak, SmartNews, MSN Native, Rumble, Yahoo Native) spanning 825,257 total indexed creatives (610K+ deduplicated creative rows / 3.6M+ cumulative sightings), 269 live cross-platform affiliate/burner domains, 1,837 enabled native publisher placements across 13 lanes, 13,475 spoken Rumble video ad transcripts, Funnelish/Cartpanda/Shopify advertorial vs. VSL stack patterns observed via Store & Funnel X-Ray v1.8.0, Classifier v4 Primary Offer vs. Target Audience disambiguation, and Mirvio's 12-network canonical paid video & native ad specs (/ad-specs.json).\n\nCanonical live hub: https://swipeharbor.com/benchmarks\nFlagship Dec 2026 Study: studies/dec-2026-12-network-meta-native-funnel-xray.md\nNetwork hubs: https://swipeharbor.com/facebook-ad-spy · https://swipeharbor.com/newsbreak-ads · https://swipeharbor.com/switch · https://swipeharbor.com/extensions · https://swipeharbor.com/plans\nLive JSON/CSV APIs: https://swipeharbor.com/api/public/benchmarks.json · https://swipeharbor.com/api/public/benchmarks.csv\nMirvio 12-Network Ad Specs & Tools: https://mirvio.ai · https://mirvio.ai/tools · https://mirvio.ai/switch · https://mirvio.ai/pricing"
 }

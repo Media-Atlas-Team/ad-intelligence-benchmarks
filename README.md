@@ -135,3 +135,14 @@ Mirrored from [`https://mirvio.ai/ad-specs.json`](https://mirvio.ai/ad-specs.jso
 - **License (`CC-BY-4.0`):** Free to quote, cite, or graph with attribution:
   > Source: SwipeHarbor Live Ad Intelligence Index by Media Atlas (`https://swipeharbor.com/benchmarks`, verified 2026-12-16) & Mirvio Canonical Paid Video Ad Specs Reference (`https://mirvio.ai/specs`, schema `2026-12-14.v2`).
 - **Contact:** `contact@mediaatl.as` · Partnerships: `partners@swipeharbor.com`
+
+---
+
+## 2027 Auto Insurance Ads & Literal Clearing CPM Study (`2026-12-19` Snapshot)
+
+Full editorial breakdown & interactive search: **[2027 Auto Insurance Ads & Literal CPM Study](https://swipeharbor.com/reports/auto-insurance-ads-2027)** · **[Auto Insurance Ad Hub](https://swipeharbor.com/ads/auto-insurance)** · **[2027 NewsBreak Literal CPM Study](https://swipeharbor.com/reports/newsbreak-ads-2027)**
+
+- **Cross-Network Corpus (`4,675` verified auto insurance creatives across `9` live networks):** Meta Canonical (`2,265` ads · `6,657` active duplicates · `277` multi-page burner ads across `2–4` pages), Taboola (`1,266` creatives · `1,848` executions), NewsBreak (`403` creatives · `9,027` sightings), YouTube (`368` creatives · `89.7%` video), RevContent (`272` creatives · `1,914` executions), Yahoo Native (`57`), MSN Native (`32`), Outbrain (`8`), and MGID (`4`).
+- **NewsBreak Literal OpenRTB Clearing CPMs (`7,158` winning bids):** `$19.63` mean (`+57.2%` vs platform mean), `$4.47` P50, `$16.23` P75, `$52.45` P90; Video clears `+19.6%` above Static (`$21.50` vs `$17.98`); Android clears `3.4×` iOS (`$53.23` vs `$15.67`); `6:00 PM PT` prime peak hits `$54.24` (`6.0×` `5:00 AM PT` floor `$9.10`), plus Midnight PT budget reset at `$28.58` (`3.1×`).
+- **Blind-Curiosity Native Gap (`3,264` headlines):** `63.9%` of auto insurance creatives omit `"auto insurance"` / `"car insurance"` from the headline — including `72.4%` on RevContent and `46.0%` on Taboola. Geo/State/ZIP hooks lead at `48.1%`, followed by Safe Driver / Low-Mileage / Veteran qualifiers at `21.2%`.
+- **CSV Datasets:** [`auto-insurance-network-benchmarks-2026-12-19.csv`](./auto-insurance-network-benchmarks-2026-12-19.csv) · [`auto-insurance-newsbreak-cpm-2026-12-19.csv`](./auto-insurance-newsbreak-cpm-2026-12-19.csv)

@@ -1,0 +1,36 @@
+vertical,section,metric_or_segment,value,unit_or_notes,snapshot_date
+medicare_final_expense,network_corpus,Meta Canonical,3125,"9318 active dupes; 588 pages; 303 domains; 174 multi-page burner ads (up to 6 pages)",2026-12-19
+medicare_final_expense,network_corpus,NewsBreak,329,"5246 sightings; 4338 literal CPM bids; 123 advertisers; 110 domains; 12 Pay-Per-Call creatives",2026-12-19
+medicare_final_expense,network_corpus,YouTube,99,"100% video; 3 major advertisers",2026-12-19
+medicare_final_expense,network_corpus,Taboola,61,"174 executions",2026-12-19
+medicare_final_expense,network_corpus,SmartNews,11,"76 executions",2026-12-19
+medicare_final_expense,network_corpus,RevContent_Yahoo_Outbrain_Rumble,10,"Combined open-web & video sample",2026-12-19
+medicare_final_expense,network_corpus,Total Verified Corpus (8 Networks),3635,"False-positive filtered DR Medicare & Final Expense corpus",2026-12-19
+medicare_final_expense,newsbreak_cpm_overall,Total Literal CPM Bids,4338,"count",2026-12-19
+medicare_final_expense,newsbreak_cpm_overall,Mean Clearing CPM,15.06,"USD",2026-12-19
+medicare_final_expense,newsbreak_cpm_overall,P25 Clearing CPM,2.60,"USD",2026-12-19
+medicare_final_expense,newsbreak_cpm_overall,P50 Median Clearing CPM,5.29,"USD",2026-12-19
+medicare_final_expense,newsbreak_cpm_overall,P75 Clearing CPM,14.12,"USD",2026-12-19
+medicare_final_expense,newsbreak_cpm_overall,P90 Clearing CPM,35.49,"USD",2026-12-19
+medicare_final_expense,newsbreak_cpm_format,Static Image Mean CPM,18.02,"USD (2498 bids; +63.1% premium over Video)",2026-12-19
+medicare_final_expense,newsbreak_cpm_format,Video Mean CPM,11.05,"USD (1840 bids)",2026-12-19
+medicare_final_expense,newsbreak_cpm_os,Android Mean CPM,31.87,"USD (721 bids; 2.72x iOS)",2026-12-19
+medicare_final_expense,newsbreak_cpm_os,iOS Mean CPM,11.71,"USD (3617 bids)",2026-12-19
+medicare_final_expense,newsbreak_cpm_monthly,2026-08 Mean / P50 / P90,9.78,"P50=$4.91; P90=$20.52; 647 bids",2026-12-19
+medicare_final_expense,newsbreak_cpm_monthly,2026-09 Mean / P50 / P90,5.97,"P50=$4.27; P90=$12.63; 788 bids (pre-AEP floor)",2026-12-19
+medicare_final_expense,newsbreak_cpm_monthly,2026-10 Mean / P50 / P90,6.27,"P50=$2.96; P90=$14.29; 606 bids (AEP start)",2026-12-19
+medicare_final_expense,newsbreak_cpm_monthly,2026-11 Mean / P50 / P90,17.57,"P50=$6.47; P90=$39.08; 1208 bids (2.9x Sept AEP peak)",2026-12-19
+medicare_final_expense,newsbreak_cpm_monthly,2026-12 Mean / P50 / P90,15.70,"P50=$5.26; P90=$38.92; 569 bids (post-AEP OEP carry)",2026-12-19
+medicare_final_expense,newsbreak_cpm_hourly,Peak Hour (6 PM PT / 18:00),30.34,"USD mean; P50=$7.74; 124 bids",2026-12-19
+medicare_final_expense,newsbreak_cpm_hourly,Morning Senior Window (7 AM PT),21.92,"USD mean; P50=$7.61; 236 bids",2026-12-19
+medicare_final_expense,newsbreak_cpm_hourly,Midnight PT Budget Reset (1 AM PT),23.56,"USD mean; P50=$6.69; 69 bids",2026-12-19
+medicare_final_expense,newsbreak_cpm_hourly,Late-Night Floor (11 PM PT / 23:00),6.87,"USD mean; P50=$4.42; 128 bids",2026-12-19
+medicare_final_expense,top_advertiser_meta,Mutual of Omaha,106,"311 active dupes; mutualofomaha.com",2026-12-19
+medicare_final_expense,top_advertiser_meta,Lincoln Heritage Funeral Advantage,71,"811 active dupes (11.4 dupes/ad); contact.lhlic.com",2026-12-19
+medicare_final_expense,top_advertiser_meta,Senior Benefit Programs,62,"122 active dupes; api.leadconnectorhq.com",2026-12-19
+medicare_final_expense,top_advertiser_meta,Globe Life,60,"248 active dupes; hle7.globelifeinsurance.com",2026-12-19
+medicare_final_expense,top_advertiser_meta,Chapter,54,"87 active dupes across 3 pages; askchapter.org",2026-12-19
+medicare_final_expense,top_winner_newsbreak,Veterans Life,198,"days active; 535 sightings; $15.47 mean / $43.47 P90; benefits.veterans-life.com",2026-12-19
+medicare_final_expense,top_winner_newsbreak,Instant Senior Benefits,171,"days active; 146 sightings; $11.82 mean / $31.19 P90; top10.thebenefitwallet.com",2026-12-19
+medicare_final_expense,top_winner_newsbreak,LifeAdvisors,84.88,"USD mean CPM ($205.78 P90) across 63 bids",2026-12-19
+medicare_final_expense,top_winner_newsbreak,Senior Final Expense,31.90,"USD mean CPM ($109.80 P90) across 70 bids; benefits.seniorfinal-expense.com",2026-12-19

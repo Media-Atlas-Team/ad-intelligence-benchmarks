@@ -146,3 +146,25 @@ Full editorial breakdown & interactive search: **[2027 Auto Insurance Ads & Lite
 - **NewsBreak Literal OpenRTB Clearing CPMs (`7,158` winning bids):** `$19.63` mean (`+57.2%` vs platform mean), `$4.47` P50, `$16.23` P75, `$52.45` P90; Video clears `+19.6%` above Static (`$21.50` vs `$17.98`); Android clears `3.4×` iOS (`$53.23` vs `$15.67`); `6:00 PM PT` prime peak hits `$54.24` (`6.0×` `5:00 AM PT` floor `$9.10`), plus Midnight PT budget reset at `$28.58` (`3.1×`).
 - **Blind-Curiosity Native Gap (`3,264` headlines):** `63.9%` of auto insurance creatives omit `"auto insurance"` / `"car insurance"` from the headline — including `72.4%` on RevContent and `46.0%` on Taboola. Geo/State/ZIP hooks lead at `48.1%`, followed by Safe Driver / Low-Mileage / Veteran qualifiers at `21.2%`.
 - **CSV Datasets:** [`auto-insurance-network-benchmarks-2026-12-19.csv`](./auto-insurance-network-benchmarks-2026-12-19.csv) · [`auto-insurance-newsbreak-cpm-2026-12-19.csv`](./auto-insurance-newsbreak-cpm-2026-12-19.csv)
+
+---
+
+## 2027 Medicare & Final Expense Ads & Literal Clearing CPM Study (`2026-12-19` Snapshot)
+
+Full editorial breakdown & interactive search: **[2027 Medicare & Final Expense Ads & Literal CPM Study](https://swipeharbor.com/reports/medicare-final-expense-ads-2027)** · **[Medicare Ad Hub](https://swipeharbor.com/ads/medicare)** · **[Final Expense Ad Hub](https://swipeharbor.com/ads/final-expense)**
+
+- **Cross-Network Corpus (`3,635` verified creatives across `8` live networks):** Meta Canonical (`3,125` ads · `9,318` active duplicates · `588` pages · `303` domains · `174` multi-page burner ads up to `6` pages), NewsBreak (`329` creatives · `5,246` sightings · `12` Pay-Per-Call creatives), YouTube (`99` creatives · `100%` video), Taboola (`61` creatives · `174` executions), SmartNews (`11` creatives · `76` executions), plus RevContent/Yahoo/Outbrain/Rumble (`10`).
+- **NewsBreak Literal OpenRTB Clearing CPMs (`4,338` winning bids):** `$15.06` mean, `$5.29` P50, `$35.49` P90; **Static beats Video by `+63.1%`** (`$18.02` vs `$11.05`); Android clears `2.72×` iOS (`$31.87` vs `$11.71`); AEP surged `2.9×` from `$5.97` (Sept) to `$17.57` (Nov) with `6:00 PM PT` peak at `$30.34`.
+- **Evergreen Longevity & Meta Scaling:** `Veterans Life` ran `198` continuous days (`535` sightings), `Instant Senior Benefits` ran `171` days, `Lincoln Heritage` scaled `71` canonical Meta ads into `811` active duplicates (`11.4` dupes/ad), and `LifeAdvisors` bid `$84.88` mean / `$205.78` P90.
+- **CSV Dataset:** [`medicare-final-expense-benchmarks-2026-12-19.csv`](./medicare-final-expense-benchmarks-2026-12-19.csv)
+
+---
+
+## 2027 Mass Tort & MVA Legal Ads & Literal Clearing CPM Study (`2026-12-19` Snapshot)
+
+Full editorial breakdown & interactive search: **[2027 Mass Tort & MVA Legal Ads & Literal CPM Study](https://swipeharbor.com/reports/mass-tort-mva-ads-2027)** · **[Mass Tort & Legal Lead Gen Hub](https://swipeharbor.com/ads/mass-torts)**
+
+- **Cross-Network Corpus (`2,681` verified creatives across `7` live networks):** Meta Canonical (`2,471` ads · `5,621` active duplicates · `254` pages · `235` domains · `111` multi-page burner ads up to `3` pages), YouTube (`107` creatives · `62.6%` video), NewsBreak (`56` creatives · `2,960` sightings = `52.9` sightings/creative), MSN Native (`33`), Outbrain (`8`), and Rumble/Taboola/RevContent (`6`).
+- **NewsBreak Literal OpenRTB Clearing CPMs (`2,791` winning bids):** `$13.12` mean, `$6.05` P50 (highest median of all Big-3 lead-gen verticals), `$26.03` P90 — with a **`5.3×` Oct→Dec surge** (`$4.23` → `$22.46` mean / `$45.52` P90), **`80.2%` video bid share** (`2,239/2,791`), and the tightest OS spread (`$15.39` Android vs `$12.81` iOS = `1.20×`).
+- **10-Docket Share (`3,558` classified creatives):** MVA `32.8%` (`1,168`), Pharma & Devices `22.1%` (`787`), Asbestos/Mesothelioma/Talc `13.3%` (`472`), Roundup/Paraquat/Dursban `12.2%` (`435`), Roblox/Social Media Harm `5.1%` (`180`), Rideshare Assault `4.4%` (`155`), Depo-Provera `3.0%` (`107`), Toxic Water `2.1%` (`75`), Institutional Abuse `1.9%` (`68`), Ozempic/GLP-1 `1.4%` (`49`).
+- **CSV Dataset:** [`mass-tort-mva-benchmarks-2026-12-19.csv`](./mass-tort-mva-benchmarks-2026-12-19.csv)

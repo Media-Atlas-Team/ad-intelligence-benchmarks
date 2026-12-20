@@ -1,0 +1,42 @@
+vertical,section,metric_or_segment,value,unit_or_notes,snapshot_date
+mass_tort_mva,network_corpus,Meta Canonical,2471,"5621 active dupes; 254 pages; 235 domains; 111 multi-page burner ads (up to 3 pages)",2026-12-19
+mass_tort_mva,network_corpus,YouTube,107,"62.6% video share",2026-12-19
+mass_tort_mva,network_corpus,NewsBreak,56,"2960 sightings (52.9 sightings/ad); 2791 literal CPM bids; 19 advertisers; 13 domains",2026-12-19
+mass_tort_mva,network_corpus,MSN Native,33,"Open-web legal lead-gen sample",2026-12-19
+mass_tort_mva,network_corpus,Outbrain,8,"Open-web legal lead-gen sample",2026-12-19
+mass_tort_mva,network_corpus,Rumble_Taboola_RevContent,6,"Combined native & video sample",2026-12-19
+mass_tort_mva,network_corpus,Total Verified Corpus (7 Networks),2681,"False-positive filtered Mass Tort & MVA legal corpus",2026-12-19
+mass_tort_mva,newsbreak_cpm_overall,Total Literal CPM Bids,2791,"count",2026-12-19
+mass_tort_mva,newsbreak_cpm_overall,Mean Clearing CPM,13.12,"USD",2026-12-19
+mass_tort_mva,newsbreak_cpm_overall,P25 Clearing CPM,3.21,"USD",2026-12-19
+mass_tort_mva,newsbreak_cpm_overall,P50 Median Clearing CPM,6.05,"USD (highest median across Big-3 lead-gen verticals)",2026-12-19
+mass_tort_mva,newsbreak_cpm_overall,P75 Clearing CPM,11.69,"USD",2026-12-19
+mass_tort_mva,newsbreak_cpm_overall,P90 Clearing CPM,26.03,"USD",2026-12-19
+mass_tort_mva,newsbreak_cpm_format,Video Bid Share,80.2,"percent (2239/2791 bids; mean $11.98)",2026-12-19
+mass_tort_mva,newsbreak_cpm_format,Static Image Mean CPM,17.74,"USD (552 bids; 19.8% bid share)",2026-12-19
+mass_tort_mva,newsbreak_cpm_os,Android Mean CPM,15.39,"USD (337 bids; 1.20x iOS — tightest OS gap of Big-3)",2026-12-19
+mass_tort_mva,newsbreak_cpm_os,iOS Mean CPM,12.81,"USD (2454 bids)",2026-12-19
+mass_tort_mva,newsbreak_cpm_monthly,2026-09 Mean / P50 / P90,6.83,"P50=$5.43; P90=$12.89; 915 bids",2026-12-19
+mass_tort_mva,newsbreak_cpm_monthly,2026-10 Mean / P50 / P90,4.23,"P50=$3.09; P90=$8.09; 78 bids (Q4 trough)",2026-12-19
+mass_tort_mva,newsbreak_cpm_monthly,2026-11 Mean / P50 / P90,14.07,"P50=$7.09; P90=$24.15; 415 bids",2026-12-19
+mass_tort_mva,newsbreak_cpm_monthly,2026-12 Mean / P50 / P90,22.46,"P50=$5.85; P90=$45.52; 706 bids (5.3x Oct surge)",2026-12-19
+mass_tort_mva,newsbreak_cpm_hourly,Peak Hour (6 PM PT / 18:00),35.49,"USD mean",2026-12-19
+mass_tort_mva,newsbreak_cpm_hourly,Midday Floor (10 AM PT),6.95,"USD mean; P50=$5.05; 145 bids",2026-12-19
+mass_tort_mva,docket_share,MVA / Personal Injury,1168,"32.8% of 3558 classified creatives",2026-12-19
+mass_tort_mva,docket_share,Pharma & Medical Devices,787,"22.1% of 3558 classified creatives",2026-12-19
+mass_tort_mva,docket_share,Asbestos / Mesothelioma / Talc,472,"13.3% of 3558 classified creatives",2026-12-19
+mass_tort_mva,docket_share,Roundup / Paraquat / Dursban,435,"12.2% of 3558 classified creatives",2026-12-19
+mass_tort_mva,docket_share,Roblox & Social Media Harm,180,"5.1% of 3558 classified creatives",2026-12-19
+mass_tort_mva,docket_share,Rideshare Sexual Assault,155,"4.4% of 3558 classified creatives",2026-12-19
+mass_tort_mva,docket_share,Depo-Provera Brain Tumor,107,"3.0% of 3558 classified creatives",2026-12-19
+mass_tort_mva,docket_share,Toxic Water / PFAS / Camp Lejeune,75,"2.1% of 3558 classified creatives",2026-12-19
+mass_tort_mva,docket_share,Institutional / Clergy Abuse,68,"1.9% of 3558 classified creatives",2026-12-19
+mass_tort_mva,docket_share,Ozempic / GLP-1 GI Injury,49,"1.4% of 3558 classified creatives",2026-12-19
+mass_tort_mva,top_advertiser_meta,Morgan & Morgan,80,"304 active dupes",2026-12-19
+mass_tort_mva,top_advertiser_meta,Injury Claims,68,"166 active dupes (93% video)",2026-12-19
+mass_tort_mva,top_advertiser_meta,Free Legal Reviews,65,"177 active dupes",2026-12-19
+mass_tort_mva,top_advertiser_meta,thecrashconnect.com,122,"208 active dupes across 3 burner pages",2026-12-19
+mass_tort_mva,top_advertiser_meta,Sweet James,61,"77 active dupes",2026-12-19
+mass_tort_mva,top_advertiser_meta,RHINO Lawyers,61,"100 active dupes",2026-12-19
+mass_tort_mva,top_winner_newsbreak,wewillfightforyourjustice.com,101,"days active; 804 sightings; Social Media Harm video",2026-12-19
+mass_tort_mva,top_winner_newsbreak,tx1.topinjuryclaims.com,45,"days active; $26.70 mean / $54.03 P90",2026-12-19

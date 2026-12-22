@@ -1,0 +1,50 @@
+{
+  "snapshot_date": "2026-12-22",
+  "license": "CC-BY-4.0",
+  "source": "https://swipeharbor.com/benchmarks",
+  "applovin_radar_api": "https://swipeharbor.com/api/public/applovin-axon",
+  "networks_live": 13,
+  "networks": [
+    "meta",
+    "applovin",
+    "newsbreak",
+    "smartnews",
+    "outbrain_teads",
+    "taboola",
+    "mgid",
+    "revcontent",
+    "msn_native",
+    "yahoo_native",
+    "dianomi",
+    "youtube",
+    "rumble"
+  ],
+  "totals": {
+    "tracked_creatives_raw": 1208242,
+    "meta_raw_exact_adsets": 559157,
+    "meta_canonical_concepts": 242567,
+    "applovin_max_creatives": 6692,
+    "applovin_web_dtc_funnels": 3815,
+    "applovin_distinct_domains": 350,
+    "axon_scanned_dtc_domains": 5284,
+    "axon_verified_pixel_brands": 1339,
+    "axon_gtm_brands": 369,
+    "axon_triplewhale_brands": 922,
+    "axon_blotout_edgetag_brands": 193,
+    "axon_affiliate_tracker_brands": 139,
+    "newsbreak_creatives": 29839,
+    "rumble_spoken_transcripts": 13475
+  },
+  "vertical_trends": [
+    { "vertical": "health", "meta_concepts": 57869, "meta_video_pct": 51.6, "meta_avg_scale": 2.4, "native_creatives": 126905, "newsbreak_creatives": 7248 },
+    { "vertical": "ecommerce", "meta_concepts": 41895, "meta_video_pct": 42.8, "meta_avg_scale": 2.1, "native_creatives": 47313, "newsbreak_creatives": 2795 },
+    { "vertical": "wealth", "meta_concepts": 23798, "meta_video_pct": 45.5, "meta_avg_scale": 2.6, "native_creatives": 21076, "newsbreak_creatives": 1394 },
+    { "vertical": "apps", "meta_concepts": 12043, "meta_video_pct": 56.6, "meta_avg_scale": 2.7, "native_creatives": 7932, "newsbreak_creatives": 1050 },
+    { "vertical": "insurance", "meta_concepts": 11819, "meta_video_pct": 44.9, "meta_avg_scale": 2.6, "native_creatives": 27450, "newsbreak_creatives": 580 },
+    { "vertical": "relationships", "meta_concepts": 9540, "meta_video_pct": 56.4, "meta_avg_scale": 2.2, "native_creatives": 17644, "newsbreak_creatives": 694 },
+    { "vertical": "make_money_online", "meta_concepts": 2509, "meta_video_pct": 53.1, "meta_avg_scale": 3.4, "native_creatives": 533, "newsbreak_creatives": 770 },
+    { "vertical": "benefits", "meta_concepts": 1343, "meta_video_pct": 47.4, "meta_avg_scale": 2.5, "native_creatives": 15644, "newsbreak_creatives": 335 },
+    { "vertical": "survival", "meta_concepts": 1193, "meta_video_pct": 44.4, "meta_avg_scale": 2.0, "native_creatives": 1261, "newsbreak_creatives": 68 },
+    { "vertical": "lead_generation", "meta_concepts": 1063, "meta_video_pct": 44.9, "meta_avg_scale": 1.9, "native_creatives": 1097, "newsbreak_creatives": 34 }
+  ]
+}

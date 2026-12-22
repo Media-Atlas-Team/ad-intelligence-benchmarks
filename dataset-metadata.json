@@ -1,5 +1,5 @@
 {
-  "title": "Direct-Response Ad Intelligence Benchmarks (12 Live Ad Networks, Store & Funnel X-Ray & 12-Network Video Ad Specs)",
+  "title": "Direct-Response Ad Intelligence & Market Trends Benchmarks (13 Live Ad Networks incl. AppLovin/Axon & Outbrain/Teads)",
   "id": "mediaatlas/ad-intelligence-benchmarks",
   "licenses": [
     {
@@ -10,22 +10,23 @@
     "marketing",
     "advertising",
     "direct-response",
+    "applovin-ads",
+    "axon-ads",
     "facebook-ads",
     "meta-ads",
     "native-ads",
+    "newsbreak-ads",
+    "teads-ads",
     "video-ads",
     "vsl",
     "funnelish",
     "cartpanda",
     "shopify-spy",
-    "search-arbitrage",
     "competitive-intelligence",
+    "market-trends",
     "benchmarks",
-    "msn-native",
-    "yahoo-native",
-    "ad-specs",
-    "safe-zones"
+    "ad-specs"
   ],
-  "subtitle": "Aggregated 12-network ad volume (825,257 indexed creatives / 610K+ deduplicated rows / 3.6M+ sightings, 269 cross-platform domains, 1,837 enabled native placements), Funnelish/Cartpanda/Shopify X-Ray patterns, and Mirvio 12-network paid video/native ad specs by Media Atlas",
-  "description": "Public, PII-free empirical benchmark and ad-spec dataset maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Reports fail-closed aggregated creative counts across 12 live searchable ad networks (Taboola, MGID, YouTube, Outbrain, RevContent, Dianomi, Meta Facebook & Instagram, NewsBreak, SmartNews, MSN Native, Rumble, Yahoo Native) spanning 825,257 total indexed creatives (610K+ deduplicated creative rows / 3.6M+ cumulative sightings), 269 live cross-platform affiliate/burner domains, 1,837 enabled native publisher placements across 13 lanes, 13,475 spoken Rumble video ad transcripts, Funnelish/Cartpanda/Shopify advertorial vs. VSL stack patterns observed via Store & Funnel X-Ray v1.8.0, Classifier v4 Primary Offer vs. Target Audience disambiguation, and Mirvio's 12-network canonical paid video & native ad specs (/ad-specs.json).\n\nCanonical live hub: https://swipeharbor.com/benchmarks\nFlagship Dec 2026 Study: studies/dec-2026-12-network-meta-native-funnel-xray.md\nNetwork hubs: https://swipeharbor.com/facebook-ad-spy · https://swipeharbor.com/newsbreak-ads · https://swipeharbor.com/switch · https://swipeharbor.com/extensions · https://swipeharbor.com/plans\nLive JSON/CSV APIs: https://swipeharbor.com/api/public/benchmarks.json · https://swipeharbor.com/api/public/benchmarks.csv\nMirvio 12-Network Ad Specs & Tools: https://mirvio.ai · https://mirvio.ai/tools · https://mirvio.ai/switch · https://mirvio.ai/pricing"
+  "subtitle": "Aggregated 13-network ad market & funnel trends (1.2M+ creatives across AppLovin/Axon, Meta, NewsBreak, Outbrain/Teads, Taboola, MGID, RevContent, SmartNews, MSN/Yahoo Native, Dianomi, YouTube & Rumble), 1,339 verified Axon DTC brands, and Mirvio ad specs by Media Atlas",
+  "description": "Public, PII-free empirical market trends, funnel intelligence, and ad-spec dataset maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Tracks 1.2M+ live creatives across 13 searchable ad networks (AppLovin / Axon MAX, Meta Facebook & Instagram, NewsBreak, SmartNews, Outbrain / Teads, Taboola, MGID, RevContent, MSN Native, Yahoo Native, Dianomi, YouTube, and Rumble), including 6,692+ AppLovin/Axon MAX creatives, 3,815 uncloaked Web DTC funnels, 1,339 verified Axon pixel brands (922 TripleWhale / 193 Blotout EdgeTag attribution stacks), 560K+ raw / 242K+ canonical Meta concepts, 13,475+ spoken Rumble video ad transcripts, and cross-platform vertical/funnel trend benchmarks.\n\nCanonical live hubs: https://swipeharbor.com/benchmarks · https://swipeharbor.com/applovin-ads · https://swipeharbor.com/funnels\nFlagship Study (Dec 22, 2026): studies/dec-2026-applovin-axon-and-13-network-market-trends.md\nLive APIs: https://swipeharbor.com/api/public/benchmarks.json · https://swipeharbor.com/api/public/applovin-axon"
 }

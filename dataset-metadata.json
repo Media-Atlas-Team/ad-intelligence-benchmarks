@@ -1,5 +1,5 @@
 {
-  "title": "Direct-Response Ad Intelligence & Market Trends Benchmarks (13 Live Ad Networks incl. AppLovin/Axon & Outbrain/Teads)",
+  "title": "Direct-Response Ad Intelligence & 2027 Benchmark Datasets (Media Atlas)",
   "id": "mediaatlas/ad-intelligence-benchmarks",
   "licenses": [
     {
@@ -10,6 +10,8 @@
     "marketing",
     "advertising",
     "direct-response",
+    "insurance-ads",
+    "auto-insurance-ads",
     "applovin-ads",
     "axon-ads",
     "facebook-ads",
@@ -19,14 +21,12 @@
     "teads-ads",
     "video-ads",
     "vsl",
-    "funnelish",
-    "cartpanda",
     "shopify-spy",
     "competitive-intelligence",
     "market-trends",
     "benchmarks",
     "ad-specs"
   ],
-  "subtitle": "Aggregated 13-network ad market & funnel trends (1.2M+ creatives across AppLovin/Axon, Meta, NewsBreak, Outbrain/Teads, Taboola, MGID, RevContent, SmartNews, MSN/Yahoo Native, Dianomi, YouTube & Rumble), 1,339 verified Axon DTC brands, and Mirvio ad specs by Media Atlas",
-  "description": "Public, PII-free empirical market trends, funnel intelligence, and ad-spec dataset maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Tracks 1.2M+ live creatives across 13 searchable ad networks (AppLovin / Axon MAX, Meta Facebook & Instagram, NewsBreak, SmartNews, Outbrain / Teads, Taboola, MGID, RevContent, MSN Native, Yahoo Native, Dianomi, YouTube, and Rumble), including 6,692+ AppLovin/Axon MAX creatives, 3,815 uncloaked Web DTC funnels, 1,339 verified Axon pixel brands (922 TripleWhale / 193 Blotout EdgeTag attribution stacks), 560K+ raw / 242K+ canonical Meta concepts, 13,475+ spoken Rumble video ad transcripts, and cross-platform vertical/funnel trend benchmarks.\n\nCanonical live hubs: https://swipeharbor.com/benchmarks · https://swipeharbor.com/applovin-ads · https://swipeharbor.com/funnels\nFlagship Study (Dec 22, 2026): studies/dec-2026-applovin-axon-and-13-network-market-trends.md\nLive APIs: https://swipeharbor.com/api/public/benchmarks.json · https://swipeharbor.com/api/public/applovin-axon"
+  "subtitle": "2027 Insurance Ads Benchmark (32,490 ads, 11 networks), 2027 AppLovin Axon DTC Benchmark (17,418 creatives, 582 store domains), 13-network ad catalog snapshots, and Mirvio 12-network ad specs by Media Atlas",
+  "description": "Public, PII-free empirical ad-intelligence benchmark datasets maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Includes the 2027 Insurance Ads Benchmark (32,490 observed auto, Medicare, life/final expense, and home insurance ads across 11 networks & 877 landing domains), the 2027 AppLovin Axon DTC Ads Benchmark (17,418 observed US mobile app creatives, 6,380 Web DTC creatives on 582 store domains, format splits, and 463 observed eCPM response hints), 13-network catalog snapshots, and Mirvio's 12-network /ad-specs.json reference. All counts are observed creatives, sightings, domains, formats, and run days; no spend or ROAS claims.\n\nCanonical live reports & hubs: https://swipeharbor.com/reports/insurance-ads-benchmark-2027 · https://swipeharbor.com/reports/applovin-axon-dtc-ads-2027 · https://swipeharbor.com/insurance-ads · https://swipeharbor.com/applovin-ads · https://swipeharbor.com/tools/funnel-audit · https://mirvio.ai/ad-specs.json"
 }

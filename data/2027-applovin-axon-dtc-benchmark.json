@@ -1,0 +1,172 @@
+{
+  "schema_version": "2026-12-23.v1",
+  "id": "2027-applovin-axon-dtc-benchmark",
+  "title": "AppLovin Axon DTC Ads Benchmark 2027: 17,418 Observed Creatives, 6,380 Web DTC Ads & 582 Store Domains",
+  "publisher": "Media Atlas (SwipeHarbor Research)",
+  "license": "CC-BY-4.0",
+  "snapshot_at": "2026-12-23T15:24:00Z",
+  "capture_window": {
+    "first_sighting_utc": "2026-12-21T00:49:00Z",
+    "last_sighting_utc": "2026-12-23T15:18:00Z",
+    "region": "US",
+    "inventory": "mobile_app_sdk"
+  },
+  "canonical_url": "https://swipeharbor.com/reports/applovin-axon-dtc-ads-2027",
+  "hub_url": "https://swipeharbor.com/applovin-ads",
+  "live_api_url": "https://swipeharbor.com/api/public/applovin-axon",
+  "related_tools": {
+    "funnel_audit": "https://swipeharbor.com/tools/funnel-audit",
+    "ad_specs_json": "https://mirvio.ai/ad-specs.json"
+  },
+  "evidence_boundary": "Counts reflect distinct creatives, sightings, click domains, host apps, format splits, and response-level eCPM hints observed during the December 21-23, 2026 US capture. Observed eCPM hints appeared on 463 of 17,418 creatives (2.7%) and are not advertiser spend, campaign CPMs, bids, conversions, or ROAS.",
+  "citation": "SwipeHarbor observed 17,418 AppLovin creatives on December 21-23, 2026; 6,380 (36.6%) were web DTC ads on 582 domains, and 61.8% of those were rewarded video. Source: AppLovin Axon DTC Ads 2027 (https://swipeharbor.com/reports/applovin-axon-dtc-ads-2027, SwipeHarbor Research, CC-BY-4.0).",
+  "summary": {
+    "total_creatives": 17418,
+    "total_sightings": 236802,
+    "host_apps": 477,
+    "advertiser_names": 1694,
+    "click_domains": 660,
+    "video_creatives": 14686,
+    "video_share_pct": 84.3,
+    "web_dtc_creatives": 6380,
+    "web_dtc_share_pct": 36.6,
+    "web_dtc_click_domains": 582,
+    "web_dtc_advertiser_names": 607,
+    "web_dtc_sightings": 54867,
+    "web_dtc_sightings_share_pct": 23.2,
+    "web_dtc_host_apps": 430,
+    "web_dtc_seen_once": 3233,
+    "web_dtc_seen_once_pct": 50.7,
+    "web_dtc_seen_10_plus_times": 925,
+    "web_dtc_seen_10_plus_times_pct": 14.5,
+    "app_install_creatives": 9241,
+    "app_install_share_pct": 53.1,
+    "app_install_sightings": 168680,
+    "app_install_sightings_share_pct": 71.2,
+    "unresolved_creatives": 1797,
+    "unresolved_share_pct": 10.3,
+    "unresolved_sightings": 13255,
+    "ecpm_hint_sample_creatives": 463,
+    "ecpm_hint_sample_pct": 2.7,
+    "ecpm_hint_all_p10_usd": 0.16,
+    "ecpm_hint_all_median_usd": 1.54,
+    "ecpm_hint_all_mean_usd": 3.05,
+    "ecpm_hint_all_p90_usd": 6.76
+  },
+  "by_destination_and_format": [
+    {
+      "destination_type": "mobile_app_install",
+      "label": "Mobile app install",
+      "creatives": 9241,
+      "share_pct": 53.1,
+      "rewarded_video": 5878,
+      "interstitial_video": 2474,
+      "display": 792,
+      "playable_end_card": 97,
+      "sightings": 168680
+    },
+    {
+      "destination_type": "web_dtc",
+      "label": "Web DTC stores & funnels",
+      "creatives": 6380,
+      "share_pct": 36.6,
+      "rewarded_video": 3943,
+      "interstitial_video": 2100,
+      "display": 332,
+      "playable_end_card": 5,
+      "sightings": 54867
+    },
+    {
+      "destination_type": "unresolved",
+      "label": "Unresolved destination",
+      "creatives": 1797,
+      "share_pct": 10.3,
+      "rewarded_video": 653,
+      "interstitial_video": 711,
+      "display": 432,
+      "playable_end_card": 1,
+      "sightings": 13255
+    }
+  ],
+  "web_dtc_format_split": [
+    {"format": "rewarded_video", "creatives": 3943, "share_pct": 61.8, "domains": 399},
+    {"format": "interstitial_video", "creatives": 2100, "share_pct": 32.9, "domains": 282},
+    {"format": "display", "creatives": 332, "share_pct": 5.2, "domains": 152},
+    {"format": "playable_end_card", "creatives": 5, "share_pct": 0.1, "domains": null}
+  ],
+  "web_dtc_verticals": [
+    {"vertical": "ecommerce", "creatives": 2180, "domains": 153, "top_subcategory": {"name": "home_goods", "creatives": 1462, "domains": 85}},
+    {"vertical": "health", "creatives": 1228, "domains": 85},
+    {"vertical": "app_and_streaming_web_subscriptions", "creatives": 1144, "domains": 58}
+  ],
+  "top_20_web_dtc_domains": [
+    {"domain": "musely.com", "creatives": 392, "sightings": 2632, "host_apps": 127, "formats": ["rewarded", "interstitial"]},
+    {"domain": "temu.com", "creatives": 354, "sightings": 3590, "host_apps": 151, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "daffodilnovel.com", "creatives": 276, "sightings": 625, "host_apps": 13, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "hellofresh.com", "creatives": 264, "sightings": 1007, "host_apps": 140, "formats": ["rewarded", "interstitial"]},
+    {"domain": "try.officialpurelia.com", "creatives": 159, "sightings": 373, "host_apps": 93, "formats": ["rewarded", "interstitial"]},
+    {"domain": "thuma.co", "creatives": 152, "sightings": 2114, "host_apps": 78, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "factor75.com", "creatives": 151, "sightings": 429, "host_apps": 94, "formats": ["rewarded", "interstitial"]},
+    {"domain": "guard.io", "creatives": 150, "sightings": 391, "host_apps": 63, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "amazon.com", "creatives": 133, "sightings": 640, "host_apps": 73, "formats": ["rewarded", "interstitial"]},
+    {"domain": "nectarsleep.com", "creatives": 124, "sightings": 1018, "host_apps": 66, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "wayfair.com", "creatives": 124, "sightings": 482, "host_apps": 75, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "find.my-drama.com", "creatives": 116, "sightings": 242, "host_apps": 5, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "find.my-muse.ai", "creatives": 114, "sightings": 643, "host_apps": 9, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "burneek.com", "creatives": 93, "sightings": 303, "host_apps": 56, "formats": ["rewarded", "interstitial"]},
+    {"domain": "h5.bingeable.cc", "creatives": 79, "sightings": 3023, "host_apps": 58, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "abcmouse.com", "creatives": 78, "sightings": 838, "host_apps": 56, "formats": ["rewarded", "interstitial", "display"]},
+    {"domain": "beyondbenefits.co", "creatives": 78, "sightings": 146, "host_apps": 37, "formats": ["rewarded", "interstitial"]},
+    {"domain": "truconnect.com", "creatives": 71, "sightings": 2578, "host_apps": 46, "formats": ["rewarded", "interstitial"]},
+    {"domain": "totaladblock.com", "creatives": 68, "sightings": 391, "host_apps": 43, "formats": ["rewarded", "interstitial"]},
+    {"domain": "foreversongs.com", "creatives": 66, "sightings": 187, "host_apps": 43, "formats": ["rewarded", "interstitial", "display"]}
+  ],
+  "observed_ecpm_hints_usd": [
+    {"segment": "All creatives with a hint", "creatives": 463, "p25": 0.45, "median": 1.54, "p75": 3.38, "p90": 6.76},
+    {"segment": "Mobile app install (all formats)", "creatives": 302, "p25": 1.10, "median": 2.54, "p75": 4.59, "p90": 8.47},
+    {"segment": "App install - rewarded video", "creatives": 152, "p25": 1.59, "median": 2.87, "p75": 5.20, "p90": 8.47},
+    {"segment": "App install - interstitial video", "creatives": 108, "p25": 1.11, "median": 2.51, "p75": 4.32, "p90": 7.20},
+    {"segment": "App install - display", "creatives": 42, "p25": 0.55, "median": 1.61, "p75": 4.25, "p90": 9.79},
+    {"segment": "Web DTC (all formats)", "creatives": 149, "p25": 0.22, "median": 0.44, "p75": 0.77, "p90": 1.73},
+    {"segment": "Web DTC - rewarded video", "creatives": 86, "p25": 0.19, "median": 0.36, "p75": 0.71, "p90": 1.72},
+    {"segment": "Web DTC - interstitial video", "creatives": 57, "p25": 0.26, "median": 0.47, "p75": 0.88, "p90": 1.46}
+  ],
+  "duplicate_and_variant_classes": {
+    "classified_all_creatives": 17277,
+    "classified_web_dtc_creatives": 6301,
+    "classes": [
+      {"class": "same_copy_different_media", "label": "Same copy, different media", "all_creatives": 12452, "all_share_pct": 72.1, "web_dtc": 4791, "web_dtc_share_pct": 76.0},
+      {"class": "exact_duplicate", "label": "Exact duplicate", "all_creatives": 2314, "all_share_pct": 13.4, "web_dtc": 707, "web_dtc_share_pct": 11.2},
+      {"class": "unique_creative", "label": "Unique creative", "all_creatives": 1653, "all_share_pct": 9.6, "web_dtc": 728, "web_dtc_share_pct": 11.6},
+      {"class": "same_creative_multi_identity", "label": "Same creative, more than one identity", "all_creatives": 623, "all_share_pct": 3.6, "web_dtc": 50, "web_dtc_share_pct": 0.8},
+      {"class": "same_media_different_copy", "label": "Same media, different copy", "all_creatives": 235, "all_share_pct": 1.4, "web_dtc": 25, "web_dtc_share_pct": 0.4}
+    ]
+  },
+  "web_dtc_domain_concentration": [
+    {"bucket": "50 or more", "domains": 29, "creatives": 3568, "share_of_web_dtc_pct": 55.9},
+    {"bucket": "20 to 49", "domains": 32, "creatives": 921, "share_of_web_dtc_pct": 14.4},
+    {"bucket": "10 to 19", "domains": 59, "creatives": 791, "share_of_web_dtc_pct": 12.4},
+    {"bucket": "5 to 9", "domains": 75, "creatives": 490, "share_of_web_dtc_pct": 7.7},
+    {"bucket": "2 to 4", "domains": 143, "creatives": 366, "share_of_web_dtc_pct": 5.7},
+    {"bucket": "1", "domains": 244, "creatives": 244, "share_of_web_dtc_pct": 3.8}
+  ],
+  "shopify_and_axon_pixel_stack": {
+    "scanned_web_dtc_click_domains": 149,
+    "shopify_domains_in_scan": 69,
+    "shopify_creatives_in_scan": 934,
+    "shopify_share_of_web_dtc_creatives_pct": 14.6,
+    "axon_pixel_domains_in_scan": 86,
+    "wider_pixel_registry_scanned_domains": 7976,
+    "wider_pixel_registry_axon_domains": 1679,
+    "wider_axon_shopify_domains": 1233,
+    "wider_axon_shopify_pct": 73.4,
+    "wider_axon_triple_whale_domains": 661,
+    "wider_axon_triple_whale_pct": 39.4,
+    "wider_axon_meta_pixel_domains": 619,
+    "wider_axon_meta_pixel_pct": 36.9,
+    "wider_axon_taboola_pixel_domains": 321,
+    "wider_axon_taboola_pixel_pct": 19.1,
+    "wider_axon_newsbreak_pixel_domains": 114,
+    "wider_axon_newsbreak_pixel_pct": 6.8
+  }
+}

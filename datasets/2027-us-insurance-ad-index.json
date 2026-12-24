@@ -1,0 +1,323 @@
+{
+  "schema_version": "2027.1",
+  "id": "2027-us-insurance-ad-index",
+  "title": "2027 US Insurance Ad Intelligence Index (13 Live Networks, 5 Core Pillars)",
+  "publisher": "SwipeHarbor / Media Atlas",
+  "license": "CC-BY-4.0",
+  "snapshot_date": "2026-12-24",
+  "snapshot_utc": "2026-12-24T05:22:00Z",
+  "canonical_url": "https://swipeharbor.com/insurance-ads",
+  "report_url": "https://swipeharbor.com/reports/insurance-ads-benchmark-2027",
+  "citation": "Source: SwipeHarbor / Media Atlas 2027 Open Ad Intelligence Benchmarks (https://swipeharbor.com)",
+  "evidence_boundary": "All figures are strictly observed creative counts, sightings, format splits, verified click-through/uncloaked destinations, host-app counts, transcript counts, and response-level eCPM hints from SwipeHarbor's live Neon Postgres database (verified 2026-12-24 UTC). SwipeHarbor never estimates or fabricates advertiser spend, impressions, CTR, CPC, CPL, conversions, or ROAS.",
+  "summary": {
+    "total_canonical_insurance_creatives": 54313,
+    "total_sighting_level_insurance_records": 88168,
+    "networks_covered": 13,
+    "auto_insurance_creatives": 32608,
+    "auto_insurance_share_pct": 60.0,
+    "health_medicare_creatives": 3831,
+    "health_medicare_share_pct": 7.1,
+    "life_final_expense_creatives": 3113,
+    "life_final_expense_share_pct": 5.7,
+    "home_insurance_creatives": 1173,
+    "home_insurance_share_pct": 2.2,
+    "warranty_business_creatives": 2247,
+    "warranty_business_share_pct": 4.1,
+    "general_other_insurance_creatives": 11341,
+    "general_other_share_pct": 20.9
+  },
+  "by_sub_vertical": [
+    {
+      "sub_vertical": "auto",
+      "label": "Auto Insurance",
+      "creatives": 32608,
+      "share_pct": 60.0
+    },
+    {
+      "sub_vertical": "health_medicare",
+      "label": "Health & Medicare",
+      "creatives": 3831,
+      "share_pct": 7.1
+    },
+    {
+      "sub_vertical": "life_final_expense",
+      "label": "Life & Final Expense",
+      "creatives": 3113,
+      "share_pct": 5.7
+    },
+    {
+      "sub_vertical": "warranty_business",
+      "label": "Auto Warranty & Commercial / Business",
+      "creatives": 2247,
+      "share_pct": 4.1
+    },
+    {
+      "sub_vertical": "home",
+      "label": "Home Insurance",
+      "creatives": 1173,
+      "share_pct": 2.2
+    },
+    {
+      "sub_vertical": "general_other",
+      "label": "General / Multi-Line & Travel Insurance",
+      "creatives": 11341,
+      "share_pct": 20.9
+    }
+  ],
+  "by_core_pillar": [
+    {
+      "core_pillar": "Native",
+      "networks_count": 8,
+      "total_insurance_creatives": 29904,
+      "share_pct": 55.1,
+      "auto": 25762,
+      "health_medicare": 648,
+      "life_final_expense": 375,
+      "home": 177,
+      "warranty_business": 1036,
+      "general_other": 1906
+    },
+    {
+      "core_pillar": "Facebook / Meta",
+      "networks_count": 1,
+      "total_insurance_creatives": 15343,
+      "share_pct": 28.2,
+      "auto": 4535,
+      "health_medicare": 2281,
+      "life_final_expense": 2266,
+      "home": 722,
+      "warranty_business": 949,
+      "general_other": 4590
+    },
+    {
+      "core_pillar": "Google / YouTube",
+      "networks_count": 1,
+      "total_insurance_creatives": 8082,
+      "share_pct": 14.9,
+      "auto": 1928,
+      "health_medicare": 776,
+      "life_final_expense": 386,
+      "home": 207,
+      "warranty_business": 254,
+      "general_other": 4531
+    },
+    {
+      "core_pillar": "NewsBreak",
+      "networks_count": 1,
+      "total_insurance_creatives": 777,
+      "share_pct": 1.4,
+      "auto": 378,
+      "health_medicare": 124,
+      "life_final_expense": 70,
+      "home": 67,
+      "warranty_business": 8,
+      "general_other": 130
+    },
+    {
+      "core_pillar": "Spoken Video / VSL (Rumble)",
+      "networks_count": 1,
+      "total_insurance_creatives": 116,
+      "share_pct": 0.2,
+      "auto": 5,
+      "health_medicare": 2,
+      "life_final_expense": 7,
+      "home": 0,
+      "warranty_business": 0,
+      "general_other": 102
+    },
+    {
+      "core_pillar": "AppLovin / Axon",
+      "networks_count": 1,
+      "total_insurance_creatives": 91,
+      "share_pct": 0.2,
+      "auto": 0,
+      "health_medicare": 0,
+      "life_final_expense": 9,
+      "home": 0,
+      "warranty_business": 0,
+      "general_other": 82
+    }
+  ],
+  "by_network": [
+    {
+      "network": "mgid",
+      "label": "MGID",
+      "core_pillar": "Native",
+      "auto": 16094,
+      "health_medicare": 28,
+      "life_final_expense": 20,
+      "home": 0,
+      "warranty_business": 40,
+      "general_other": 823,
+      "total_insurance_creatives": 17005,
+      "share_of_all_insurance_pct": 31.3
+    },
+    {
+      "network": "meta",
+      "label": "Facebook / Meta (Canonical)",
+      "core_pillar": "Facebook / Meta",
+      "auto": 4535,
+      "health_medicare": 2281,
+      "life_final_expense": 2266,
+      "home": 722,
+      "warranty_business": 949,
+      "general_other": 4590,
+      "total_insurance_creatives": 15343,
+      "share_of_all_insurance_pct": 28.2
+    },
+    {
+      "network": "youtube",
+      "label": "Google / YouTube",
+      "core_pillar": "Google / YouTube",
+      "auto": 1928,
+      "health_medicare": 776,
+      "life_final_expense": 386,
+      "home": 207,
+      "warranty_business": 254,
+      "general_other": 4531,
+      "total_insurance_creatives": 8082,
+      "share_of_all_insurance_pct": 14.9
+    },
+    {
+      "network": "taboola",
+      "label": "Taboola",
+      "core_pillar": "Native",
+      "auto": 5532,
+      "health_medicare": 299,
+      "life_final_expense": 209,
+      "home": 71,
+      "warranty_business": 136,
+      "general_other": 387,
+      "total_insurance_creatives": 6634,
+      "share_of_all_insurance_pct": 12.2
+    },
+    {
+      "network": "msn_native",
+      "label": "MSN Native",
+      "core_pillar": "Native",
+      "auto": 555,
+      "health_medicare": 109,
+      "life_final_expense": 65,
+      "home": 71,
+      "warranty_business": 711,
+      "general_other": 253,
+      "total_insurance_creatives": 1764,
+      "share_of_all_insurance_pct": 3.2
+    },
+    {
+      "network": "revcontent",
+      "label": "RevContent",
+      "core_pillar": "Native",
+      "auto": 1479,
+      "health_medicare": 0,
+      "life_final_expense": 1,
+      "home": 16,
+      "warranty_business": 0,
+      "general_other": 14,
+      "total_insurance_creatives": 1510,
+      "share_of_all_insurance_pct": 2.8
+    },
+    {
+      "network": "outbrain",
+      "label": "Outbrain",
+      "core_pillar": "Native",
+      "auto": 926,
+      "health_medicare": 133,
+      "life_final_expense": 44,
+      "home": 11,
+      "warranty_business": 134,
+      "general_other": 222,
+      "total_insurance_creatives": 1470,
+      "share_of_all_insurance_pct": 2.7
+    },
+    {
+      "network": "yahoo_native",
+      "label": "Yahoo Native",
+      "core_pillar": "Native",
+      "auto": 746,
+      "health_medicare": 10,
+      "life_final_expense": 29,
+      "home": 2,
+      "warranty_business": 15,
+      "general_other": 37,
+      "total_insurance_creatives": 839,
+      "share_of_all_insurance_pct": 1.5
+    },
+    {
+      "network": "newsbreak",
+      "label": "NewsBreak",
+      "core_pillar": "NewsBreak",
+      "auto": 378,
+      "health_medicare": 124,
+      "life_final_expense": 70,
+      "home": 67,
+      "warranty_business": 8,
+      "general_other": 130,
+      "total_insurance_creatives": 777,
+      "share_of_all_insurance_pct": 1.4
+    },
+    {
+      "network": "dianomi",
+      "label": "Dianomi",
+      "core_pillar": "Native",
+      "auto": 380,
+      "health_medicare": 65,
+      "life_final_expense": 4,
+      "home": 0,
+      "warranty_business": 0,
+      "general_other": 167,
+      "total_insurance_creatives": 616,
+      "share_of_all_insurance_pct": 1.1
+    },
+    {
+      "network": "rumble",
+      "label": "Rumble",
+      "core_pillar": "Spoken Video / VSL (Rumble)",
+      "auto": 5,
+      "health_medicare": 2,
+      "life_final_expense": 7,
+      "home": 0,
+      "warranty_business": 0,
+      "general_other": 102,
+      "total_insurance_creatives": 116,
+      "share_of_all_insurance_pct": 0.2
+    },
+    {
+      "network": "applovin",
+      "label": "AppLovin / Axon",
+      "core_pillar": "AppLovin / Axon",
+      "auto": 0,
+      "health_medicare": 0,
+      "life_final_expense": 9,
+      "home": 0,
+      "warranty_business": 0,
+      "general_other": 82,
+      "total_insurance_creatives": 91,
+      "share_of_all_insurance_pct": 0.2
+    },
+    {
+      "network": "smartnews",
+      "label": "SmartNews",
+      "core_pillar": "Native",
+      "auto": 50,
+      "health_medicare": 4,
+      "life_final_expense": 3,
+      "home": 6,
+      "warranty_business": 0,
+      "general_other": 3,
+      "total_insurance_creatives": 66,
+      "share_of_all_insurance_pct": 0.1
+    }
+  ],
+  "meta_sighting_level_note": {
+    "auto": 14002,
+    "health_medicare": 7089,
+    "life_final_expense": 12205,
+    "home": 1626,
+    "warranty_business": 2902,
+    "general_other": 11374,
+    "total_meta_sighting_records": 49198,
+    "total_13_network_with_meta_sighting_records": 88168
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "schema_version": "2027.1",
+  "id": "2027-video-transcript-vsl-index",
+  "title": "2027 Video Ad Transcript & VSL Index (YouTube + Rumble)",
+  "publisher": "SwipeHarbor / Media Atlas",
+  "license": "CC-BY-4.0",
+  "snapshot_date": "2026-12-24",
+  "snapshot_utc": "2026-12-24T05:22:00Z",
+  "canonical_url": "https://swipeharbor.com/vsl",
+  "youtube_hub_url": "https://swipeharbor.com/youtube-ads",
+  "related_specs_url": "https://mirvio.ai/specs/youtube-rumble-vsl-16x9",
+  "citation": "Source: SwipeHarbor / Media Atlas 2027 Open Ad Intelligence Benchmarks (https://swipeharbor.com)",
+  "evidence_boundary": "All figures are strictly observed creative counts, sightings, format splits, verified click-through/uncloaked destinations, host-app counts, transcript counts, and response-level eCPM hints from SwipeHarbor's live Neon Postgres database (verified 2026-12-24 UTC). SwipeHarbor never estimates or fabricates advertiser spend, impressions, CTR, CPC, CPL, conversions, or ROAS.",
+  "summary": {
+    "rumble_published_unique_transcripts": 1803,
+    "rumble_transcript_metadata_records": 2226,
+    "rumble_ready_ad_transcript_mappings": 16230,
+    "rumble_mapping_avg_duration_sec": 79.8,
+    "rumble_unique_avg_duration_sec": 48.1,
+    "rumble_unique_median_duration_sec": 29.5,
+    "rumble_unique_avg_words": 111.7,
+    "youtube_catalog_ads": 212591,
+    "youtube_video_creatives": 173025,
+    "youtube_tracked_video_ids": 100484,
+    "youtube_published_spoken_transcripts": 0,
+    "fail_closed_transcript_policy": "Timed English spoken transcripts currently cover Rumble video ads only (1,803 published unique transcripts / 16,230 ready ad-transcript mappings). YouTube (212,591 ads / 173,025 video creatives) provides playable previews, observed metadata, and resolved destination funnels without spoken transcripts."
+  },
+  "network_summary": [
+    {
+      "network": "rumble",
+      "label": "Rumble Video Ads & Spoken VSLs",
+      "catalog_creatives": 4300,
+      "video_creatives": 3621,
+      "published_unique_spoken_transcripts": 1803,
+      "transcript_metadata_records": 2226,
+      "ready_ad_transcript_mappings": 16230,
+      "avg_transcript_duration_sec": 48.1,
+      "median_transcript_duration_sec": 29.5,
+      "avg_transcript_words": 111.7,
+      "spoken_transcript_scope": "Published timed English spoken transcripts + 0-10s hook extraction"
+    },
+    {
+      "network": "youtube",
+      "label": "Google / YouTube Video Ads (Core Pillar #4)",
+      "catalog_creatives": 212591,
+      "video_creatives": 173025,
+      "published_unique_spoken_transcripts": 0,
+      "transcript_metadata_records": 0,
+      "ready_ad_transcript_mappings": 0,
+      "tracked_video_registry_ids": 100484,
+      "avg_transcript_duration_sec": null,
+      "median_transcript_duration_sec": null,
+      "avg_transcript_words": null,
+      "spoken_transcript_scope": "Playable video previews, observed metadata & resolved landing funnels only (0 spoken transcripts; fail-closed scope)"
+    }
+  ],
+  "rumble_duration_buckets": [
+    {
+      "network": "rumble",
+      "bucket_type": "duration",
+      "bucket": "0-15s",
+      "transcripts": 252,
+      "share_pct": 14.0,
+      "avg_words": 11.0,
+      "avg_duration_sec": null
+    },
+    {
+      "network": "rumble",
+      "bucket_type": "duration",
+      "bucket": "15-30s",
+      "transcripts": 684,
+      "share_pct": 37.9,
+      "avg_words": 33.0,
+      "avg_duration_sec": null
+    },
+    {
+      "network": "rumble",
+      "bucket_type": "duration",
+      "bucket": "30-60s",
+      "transcripts": 339,
+      "share_pct": 18.8,
+      "avg_words": 85.7,
+      "avg_duration_sec": null
+    },
+    {
+      "network": "rumble",
+      "bucket_type": "duration",
+      "bucket": "60-120s",
+      "transcripts": 319,
+      "share_pct": 17.7,
+      "avg_words": 208.3,
+      "avg_duration_sec": null
+    },
+    {
+      "network": "rumble",
+      "bucket_type": "duration",
+      "bucket": "2-5m",
+      "transcripts": 209,
+      "share_pct": 11.6,
+      "avg_words": 385.6,
+      "avg_duration_sec": null
+    }
+  ],
+  "rumble_word_length_buckets": [
+    {
+      "network": "rumble",
+      "bucket_type": "word_length",
+      "bucket": "0-24 words",
+      "transcripts": 565,
+      "share_pct": 31.3,
+      "avg_duration_sec": 22.4
+    },
+    {
+      "network": "rumble",
+      "bucket_type": "word_length",
+      "bucket": "25-74 words",
+      "transcripts": 500,
+      "share_pct": 27.7,
+      "avg_duration_sec": 20.4
+    },
+    {
+      "network": "rumble",
+      "bucket_type": "word_length",
+      "bucket": "75-149 words",
+      "transcripts": 262,
+      "share_pct": 14.5,
+      "avg_duration_sec": 44.3
+    },
+    {
+      "network": "rumble",
+      "bucket_type": "word_length",
+      "bucket": "150-299 words",
+      "transcripts": 251,
+      "share_pct": 13.9,
+      "avg_duration_sec": 84.0
+    },
+    {
+      "network": "rumble",
+      "bucket_type": "word_length",
+      "bucket": "300-599 words",
+      "transcripts": 213,
+      "share_pct": 11.8,
+      "avg_duration_sec": 136.4
+    },
+    {
+      "network": "rumble",
+      "bucket_type": "word_length",
+      "bucket": "600+ words",
+      "transcripts": 12,
+      "share_pct": 0.7,
+      "avg_duration_sec": 174.3
+    }
+  ],
+  "rumble_top_verticals": [
+    {
+      "primary_category": "health",
+      "distinct_transcripts": 321,
+      "linked_creatives": 321,
+      "share_pct": 17.8,
+      "avg_duration_sec": 72.4,
+      "avg_words": 196.5
+    },
+    {
+      "primary_category": "uncategorized",
+      "distinct_transcripts": 311,
+      "linked_creatives": 311,
+      "share_pct": 17.2,
+      "avg_duration_sec": 47.3,
+      "avg_words": 99.7
+    },
+    {
+      "primary_category": "ecommerce",
+      "distinct_transcripts": 285,
+      "linked_creatives": 286,
+      "share_pct": 15.8,
+      "avg_duration_sec": 35.7,
+      "avg_words": 68.3
+    },
+    {
+      "primary_category": "other",
+      "distinct_transcripts": 259,
+      "linked_creatives": 260,
+      "share_pct": 14.4,
+      "avg_duration_sec": 35.0,
+      "avg_words": 76.6
+    },
+    {
+      "primary_category": "apps",
+      "distinct_transcripts": 216,
+      "linked_creatives": 218,
+      "share_pct": 12.0,
+      "avg_duration_sec": 42.7,
+      "avg_words": 84.5
+    },
+    {
+      "primary_category": "wealth",
+      "distinct_transcripts": 195,
+      "linked_creatives": 195,
+      "share_pct": 10.8,
+      "avg_duration_sec": 41.8,
+      "avg_words": 93.0
+    },
+    {
+      "primary_category": "relationships",
+      "distinct_transcripts": 88,
+      "linked_creatives": 88,
+      "share_pct": 4.9,
+      "avg_duration_sec": 60.5,
+      "avg_words": 155.8
+    },
+    {
+      "primary_category": "survival",
+      "distinct_transcripts": 36,
+      "linked_creatives": 36,
+      "share_pct": 2.0,
+      "avg_duration_sec": 78.3,
+      "avg_words": 196.3
+    },
+    {
+      "primary_category": "make_money_online",
+      "distinct_transcripts": 27,
+      "linked_creatives": 27,
+      "share_pct": 1.5,
+      "avg_duration_sec": 75.3,
+      "avg_words": 240.0
+    },
+    {
+      "primary_category": "lead_generation",
+      "distinct_transcripts": 27,
+      "linked_creatives": 27,
+      "share_pct": 1.5,
+      "avg_duration_sec": 33.8,
+      "avg_words": 77.5
+    },
+    {
+      "primary_category": "insurance",
+      "distinct_transcripts": 26,
+      "linked_creatives": 26,
+      "share_pct": 1.4,
+      "avg_duration_sec": 22.3,
+      "avg_words": 43.5
+    },
+    {
+      "primary_category": "benefits",
+      "distinct_transcripts": 12,
+      "linked_creatives": 12,
+      "share_pct": 0.7,
+      "avg_duration_sec": 30.1,
+      "avg_words": 86.9
+    }
+  ],
+  "youtube_top_verticals_video_ads": [
+    {
+      "primary_category": "ecommerce",
+      "observed_creatives": 51361,
+      "share_pct": 24.2
+    },
+    {
+      "primary_category": "health",
+      "observed_creatives": 43142,
+      "share_pct": 20.3
+    },
+    {
+      "primary_category": "other",
+      "observed_creatives": 36075,
+      "share_pct": 17.0
+    },
+    {
+      "primary_category": "wealth",
+      "observed_creatives": 25785,
+      "share_pct": 12.1
+    },
+    {
+      "primary_category": "apps",
+      "observed_creatives": 22109,
+      "share_pct": 10.4
+    },
+    {
+      "primary_category": "uncategorized",
+      "observed_creatives": 13885,
+      "share_pct": 6.5
+    },
+    {
+      "primary_category": "insurance",
+      "observed_creatives": 7295,
+      "share_pct": 3.4
+    },
+    {
+      "primary_category": "relationships",
+      "observed_creatives": 5222,
+      "share_pct": 2.5
+    },
+    {
+      "primary_category": "lead_generation",
+      "observed_creatives": 3222,
+      "share_pct": 1.5
+    },
+    {
+      "primary_category": "make_money_online",
+      "observed_creatives": 1551,
+      "share_pct": 0.7
+    },
+    {
+      "primary_category": "benefits",
+      "observed_creatives": 1549,
+      "share_pct": 0.7
+    },
+    {
+      "primary_category": "survival",
+      "observed_creatives": 1436,
+      "share_pct": 0.7
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "schema_version": "2027.1",
+  "id": "2027-cross-network-vertical-distribution",
+  "title": "2027 Cross-Network Ad Library & Vertical Distribution (13 Live Networks, 5 Core Pillars)",
+  "publisher": "SwipeHarbor / Media Atlas",
+  "license": "CC-BY-4.0",
+  "snapshot_date": "2026-12-24",
+  "snapshot_utc": "2026-12-24T05:22:00Z",
+  "canonical_url": "https://swipeharbor.com/benchmarks",
+  "live_api_url": "https://swipeharbor.com/api/public/benchmarks.json",
+  "citation": "Source: SwipeHarbor / Media Atlas 2027 Open Ad Intelligence Benchmarks (https://swipeharbor.com)",
+  "evidence_boundary": "All figures are strictly observed creative counts, sightings, format splits, verified click-through/uncloaked destinations, host-app counts, transcript counts, and response-level eCPM hints from SwipeHarbor's live Neon Postgres database (verified 2026-12-24 UTC). SwipeHarbor never estimates or fabricates advertiser spend, impressions, CTR, CPC, CPL, conversions, or ROAS.",
+  "summary": {
+    "indexed_live_networks": 13,
+    "total_canonical_creatives": 1270977,
+    "total_media_verified_12_network_catalog_api": 1167158,
+    "total_classified_creative_records": 1425100,
+    "total_video_creatives": 343738,
+    "video_share_pct": 27.0,
+    "total_image_creatives": 887556,
+    "image_share_pct": 69.8,
+    "new_creatives_last_7d_all_13": 332831,
+    "notes": "Canonical total (1,270,977) sums 11 non-Meta catalog counters (966,765) + canonical Meta ads (282,285; 200,609 media-verified in benchmarks.json) + live AppLovin/Axon MAX SDK creatives (21,927). Total classified creative records (1,425,100) includes sighting-level Meta category rows (727,697) alongside all other 12 networks. TikTok is not covered by SwipeHarbor."
+  },
+  "five_core_pillars_plus_rumble": [
+    {
+      "core_pillar": "Native",
+      "networks_included": [
+        "taboola",
+        "mgid",
+        "outbrain",
+        "revcontent",
+        "dianomi",
+        "msn_native",
+        "yahoo_native",
+        "smartnews"
+      ],
+      "canonical_creatives": 719286,
+      "canonical_share_pct": 56.6,
+      "classified_records": 427956,
+      "video_creatives": 133,
+      "video_share_pct": 0.0,
+      "new_7d": 71740
+    },
+    {
+      "core_pillar": "Facebook / Meta",
+      "networks_included": [
+        "meta"
+      ],
+      "canonical_creatives": 282285,
+      "canonical_share_pct": 22.2,
+      "classified_records": 727697,
+      "video_creatives": 131517,
+      "video_share_pct": 46.6,
+      "new_7d": 182717
+    },
+    {
+      "core_pillar": "Google / YouTube",
+      "networks_included": [
+        "youtube"
+      ],
+      "canonical_creatives": 212591,
+      "canonical_share_pct": 16.7,
+      "classified_records": 212632,
+      "video_creatives": 173025,
+      "video_share_pct": 81.4,
+      "new_7d": 54422
+    },
+    {
+      "core_pillar": "NewsBreak",
+      "networks_included": [
+        "newsbreak"
+      ],
+      "canonical_creatives": 30588,
+      "canonical_share_pct": 2.4,
+      "classified_records": 30588,
+      "video_creatives": 15652,
+      "video_share_pct": 51.2,
+      "new_7d": 1973
+    },
+    {
+      "core_pillar": "AppLovin / Axon",
+      "networks_included": [
+        "applovin"
+      ],
+      "canonical_creatives": 21927,
+      "canonical_share_pct": 1.7,
+      "classified_records": 21927,
+      "video_creatives": 19790,
+      "video_share_pct": 90.3,
+      "new_7d": 21927
+    },
+    {
+      "core_pillar": "Spoken Video / VSL (Rumble)",
+      "networks_included": [
+        "rumble"
+      ],
+      "canonical_creatives": 4300,
+      "canonical_share_pct": 0.3,
+      "classified_records": 4300,
+      "video_creatives": 3621,
+      "video_share_pct": 84.2,
+      "new_7d": 52
+    }
+  ],
+  "by_network": [
+    {
+      "network": "meta",
+      "label": "Facebook / Meta",
+      "core_pillar": "Facebook / Meta",
+      "channel": "social",
+      "canonical_creatives": 282285,
+      "classified_records": 727697,
+      "video_creatives": 131517,
+      "image_creatives": 150768,
+      "unknown_format": 0,
+      "new_7d": 182717,
+      "top_vertical": "health",
+      "top_vertical_count": 69729,
+      "second_vertical": "ecommerce",
+      "second_vertical_count": 61102,
+      "video_share_pct": 46.6,
+      "canonical_share_pct": 22.2
+    },
+    {
+      "network": "taboola",
+      "label": "Taboola",
+      "core_pillar": "Native",
+      "channel": "native",
+      "canonical_creatives": 264638,
+      "classified_records": 82556,
+      "video_creatives": 133,
+      "image_creatives": 264505,
+      "unknown_format": 0,
+      "new_7d": 21898,
+      "top_vertical": "other",
+      "top_vertical_count": 20204,
+      "second_vertical": "health",
+      "second_vertical_count": 15010,
+      "video_share_pct": 0.1,
+      "canonical_share_pct": 20.8
+    },
+    {
+      "network": "mgid",
+      "label": "MGID",
+      "core_pillar": "Native",
+      "channel": "native",
+      "canonical_creatives": 214267,
+      "classified_records": 208782,
+      "video_creatives": 0,
+      "image_creatives": 214267,
+      "unknown_format": 0,
+      "new_7d": 9110,
+      "top_vertical": "health",
+      "top_vertical_count": 96726,
+      "second_vertical": "other",
+      "second_vertical_count": 44480,
+      "video_share_pct": 0.0,
+      "canonical_share_pct": 16.9
+    },
+    {
+      "network": "youtube",
+      "label": "Google / YouTube",
+      "core_pillar": "Google / YouTube",
+      "channel": "video",
+      "canonical_creatives": 212591,
+      "classified_records": 212632,
+      "video_creatives": 173025,
+      "image_creatives": 0,
+      "unknown_format": 39566,
+      "new_7d": 54422,
+      "top_vertical": "ecommerce",
+      "top_vertical_count": 51361,
+      "second_vertical": "health",
+      "second_vertical_count": 43142,
+      "video_share_pct": 81.4,
+      "canonical_share_pct": 16.7
+    },
+    {
+      "network": "outbrain",
+      "label": "Outbrain",
+      "core_pillar": "Native",
+      "channel": "native",
+      "canonical_creatives": 94575,
+      "classified_records": 64680,
+      "video_creatives": 0,
+      "image_creatives": 94575,
+      "unknown_format": 0,
+      "new_7d": 10138,
+      "top_vertical": "other",
+      "top_vertical_count": 26579,
+      "second_vertical": "health",
+      "second_vertical_count": 11532,
+      "video_share_pct": 0.0,
+      "canonical_share_pct": 7.4
+    },
+    {
+      "network": "revcontent",
+      "label": "RevContent",
+      "core_pillar": "Native",
+      "channel": "native",
+      "canonical_creatives": 62606,
+      "classified_records": 25892,
+      "video_creatives": 0,
+      "image_creatives": 62606,
+      "unknown_format": 0,
+      "new_7d": 6218,
+      "top_vertical": "ecommerce",
+      "top_vertical_count": 7452,
+      "second_vertical": "health",
+      "second_vertical_count": 7243,
+      "video_share_pct": 0.0,
+      "canonical_share_pct": 4.9
+    },
+    {
+      "network": "dianomi",
+      "label": "Dianomi",
+      "core_pillar": "Native",
+      "channel": "native",
+      "canonical_creatives": 37105,
+      "classified_records": 8076,
+      "video_creatives": 0,
+      "image_creatives": 37105,
+      "unknown_format": 0,
+      "new_7d": 750,
+      "top_vertical": "wealth",
+      "top_vertical_count": 4679,
+      "second_vertical": "other",
+      "second_vertical_count": 2133,
+      "video_share_pct": 0.0,
+      "canonical_share_pct": 2.9
+    },
+    {
+      "network": "newsbreak",
+      "label": "NewsBreak",
+      "core_pillar": "NewsBreak",
+      "channel": "newsbreak_local_native",
+      "canonical_creatives": 30588,
+      "classified_records": 30588,
+      "video_creatives": 15652,
+      "image_creatives": 14922,
+      "unknown_format": 14,
+      "new_7d": 1973,
+      "top_vertical": "health",
+      "top_vertical_count": 9092,
+      "second_vertical": "ecommerce",
+      "second_vertical_count": 8091,
+      "video_share_pct": 51.2,
+      "canonical_share_pct": 2.4
+    },
+    {
+      "network": "msn_native",
+      "label": "MSN Native",
+      "core_pillar": "Native",
+      "channel": "native",
+      "canonical_creatives": 27153,
+      "classified_records": 27151,
+      "video_creatives": 0,
+      "image_creatives": 27153,
+      "unknown_format": 0,
+      "new_7d": 16112,
+      "top_vertical": "other",
+      "top_vertical_count": 8600,
+      "second_vertical": "ecommerce",
+      "second_vertical_count": 4872,
+      "video_share_pct": 0.0,
+      "canonical_share_pct": 2.1
+    },
+    {
+      "network": "applovin",
+      "label": "AppLovin / Axon",
+      "core_pillar": "AppLovin / Axon",
+      "channel": "mobile_in_app_sdk",
+      "canonical_creatives": 21927,
+      "classified_records": 21927,
+      "video_creatives": 19790,
+      "image_creatives": 2034,
+      "unknown_format": 103,
+      "new_7d": 21927,
+      "top_vertical": "ecommerce (Web DTC)",
+      "top_vertical_count": 3057,
+      "second_vertical": "health (Web DTC)",
+      "second_vertical_count": 1449,
+      "video_share_pct": 90.3,
+      "canonical_share_pct": 1.7
+    },
+    {
+      "network": "yahoo_native",
+      "label": "Yahoo Native",
+      "core_pillar": "Native",
+      "channel": "native",
+      "canonical_creatives": 9833,
+      "classified_records": 9283,
+      "video_creatives": 0,
+      "image_creatives": 9833,
+      "unknown_format": 0,
+      "new_7d": 6852,
+      "top_vertical": "relationships",
+      "top_vertical_count": 3807,
+      "second_vertical": "health",
+      "second_vertical_count": 1934,
+      "video_share_pct": 0.0,
+      "canonical_share_pct": 0.8
+    },
+    {
+      "network": "smartnews",
+      "label": "SmartNews",
+      "core_pillar": "Native",
+      "channel": "native",
+      "canonical_creatives": 9109,
+      "classified_records": 1536,
+      "video_creatives": 0,
+      "image_creatives": 9109,
+      "unknown_format": 0,
+      "new_7d": 662,
+      "top_vertical": "other",
+      "top_vertical_count": 601,
+      "second_vertical": "health",
+      "second_vertical_count": 388,
+      "video_share_pct": 0.0,
+      "canonical_share_pct": 0.7
+    },
+    {
+      "network": "rumble",
+      "label": "Rumble",
+      "core_pillar": "Spoken Video / VSL (Rumble)",
+      "channel": "video",
+      "canonical_creatives": 4300,
+      "classified_records": 4300,
+      "video_creatives": 3621,
+      "image_creatives": 679,
+      "unknown_format": 0,
+      "new_7d": 52,
+      "top_vertical": "health",
+      "top_vertical_count": 818,
+      "second_vertical": "other",
+      "second_vertical_count": 664,
+      "video_share_pct": 84.2,
+      "canonical_share_pct": 0.3
+    }
+  ],
+  "overall_vertical_distribution": [
+    {
+      "primary_category": "health",
+      "classified_records": 376363,
+      "share_pct": 26.7
+    },
+    {
+      "primary_category": "other",
+      "classified_records": 270333,
+      "share_pct": 19.2
+    },
+    {
+      "primary_category": "ecommerce",
+      "classified_records": 249946,
+      "share_pct": 17.7
+    },
+    {
+      "primary_category": "wealth",
+      "classified_records": 135737,
+      "share_pct": 9.6
+    },
+    {
+      "primary_category": "apps",
+      "classified_records": 104874,
+      "share_pct": 7.4
+    },
+    {
+      "primary_category": "uncategorized",
+      "classified_records": 82278,
+      "share_pct": 5.8
+    },
+    {
+      "primary_category": "insurance",
+      "classified_records": 79141,
+      "share_pct": 5.6
+    },
+    {
+      "primary_category": "relationships",
+      "classified_records": 54902,
+      "share_pct": 3.9
+    },
+    {
+      "primary_category": "benefits",
+      "classified_records": 23989,
+      "share_pct": 1.7
+    },
+    {
+      "primary_category": "make_money_online",
+      "classified_records": 15064,
+      "share_pct": 1.1
+    },
+    {
+      "primary_category": "lead_generation",
+      "classified_records": 11407,
+      "share_pct": 0.8
+    },
+    {
+      "primary_category": "survival",
+      "classified_records": 6485,
+      "share_pct": 0.5
+    }
+  ],
+  "vertical_distribution_by_core_pillar": {
+    "NewsBreak": [
+      {
+        "primary_category": "health",
+        "creatives": 9092
+      },
+      {
+        "primary_category": "ecommerce",
+        "creatives": 8091
+      },
+      {
+        "primary_category": "other",
+        "creatives": 4107
+      },
+      {
+        "primary_category": "wealth",
+        "creatives": 1851
+      },
+      {
+        "primary_category": "apps",
+        "creatives": 1848
+      },
+      {
+        "primary_category": "relationships",
+        "creatives": 890
+      },
+      {
+        "primary_category": "make_money_online",
+        "creatives": 863
+      },
+      {
+        "primary_category": "insurance",
+        "creatives": 657
+      }
+    ],
+    "AppLovin / Axon (Web DTC)": [
+      {
+        "primary_category": "ecommerce",
+        "creatives": 3057
+      },
+      {
+        "primary_category": "health",
+        "creatives": 1449
+      },
+      {
+        "primary_category": "apps",
+        "creatives": 1422
+      },
+      {
+        "primary_category": "other",
+        "creatives": 406
+      },
+      {
+        "primary_category": "relationships",
+        "creatives": 270
+      },
+      {
+        "primary_category": "benefits",
+        "creatives": 103
+      },
+      {
+        "primary_category": "insurance",
+        "creatives": 91
+      },
+      {
+        "primary_category": "wealth",
+        "creatives": 85
+      }
+    ],
+    "Facebook / Meta (Canonical)": [
+      {
+        "primary_category": "health",
+        "creatives": 69729
+      },
+      {
+        "primary_category": "ecommerce",
+        "creatives": 61102
+      },
+      {
+        "primary_category": "other",
+        "creatives": 50668
+      },
+      {
+        "primary_category": "wealth",
+        "creatives": 29337
+      },
+      {
+        "primary_category": "apps",
+        "creatives": 19940
+      },
+      {
+        "primary_category": "insurance",
+        "creatives": 13349
+      },
+      {
+        "primary_category": "relationships",
+        "creatives": 12275
+      },
+      {
+        "primary_category": "make_money_online",
+        "creatives": 3418
+      }
+    ],
+    "Google / YouTube": [
+      {
+        "primary_category": "ecommerce",
+        "creatives": 51361
+      },
+      {
+        "primary_category": "health",
+        "creatives": 43142
+      },
+      {
+        "primary_category": "other",
+        "creatives": 36075
+      },
+      {
+        "primary_category": "wealth",
+        "creatives": 25785
+      },
+      {
+        "primary_category": "apps",
+        "creatives": 22109
+      },
+      {
+        "primary_category": "insurance",
+        "creatives": 7295
+      },
+      {
+        "primary_category": "relationships",
+        "creatives": 5222
+      },
+      {
+        "primary_category": "lead_generation",
+        "creatives": 3222
+      }
+    ],
+    "Native (8 Networks Combined)": [
+      {
+        "primary_category": "health",
+        "creatives": 135684
+      },
+      {
+        "primary_category": "other",
+        "creatives": 107911
+      },
+      {
+        "primary_category": "ecommerce",
+        "creatives": 55346
+      },
+      {
+        "primary_category": "insurance",
+        "creatives": 28382
+      },
+      {
+        "primary_category": "wealth",
+        "creatives": 26415
+      },
+      {
+        "primary_category": "relationships",
+        "creatives": 21470
+      },
+      {
+        "primary_category": "apps",
+        "creatives": 20497
+      },
+      {
+        "primary_category": "benefits",
+        "creatives": 16439
+      }
+    ]
+  }
+}

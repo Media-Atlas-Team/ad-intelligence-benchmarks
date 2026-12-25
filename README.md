@@ -29,14 +29,24 @@ Every dataset is published in both machine-readable **JSON** and flat **CSV** wi
 
 ### Direct Raw URLs (Copy-Paste for Scripts, Notebooks & AI Agents)
 
-- `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.json`
-- `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.csv`
-- `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.json`
-- `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.csv`
-- `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.json`
-- `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.csv`
-- `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.json`
-- `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.csv`
+- **Latest 5-Pillar Live Index (`2026-12-25 UTC` — `34,841` AppLovin / `10,800` Web DTC · `312,736` Meta canonical · `221,474` YouTube · `30,962` NewsBreak · `8` separate Native feeds · `2,448` published spoken video transcripts across `Rumble` `1,816` + `AppLovin` `223` + `NewsBreak` `223` + `YouTube` `186`):**
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.json`
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.csv`
+- **Canonical 2027 Hub & Live JSON API:**
+  - `https://swipeharbor.com/state-of-direct-response-ads-2027`
+  - `https://swipeharbor.com/api/public/benchmarks/2027`
+- **Interactive Zero-Login Brand & Pixel Lookup Tools:**
+  - `https://swipeharbor.com/tools/applovin-axon-checker`
+  - `https://swipeharbor.com/brand-ad-lookup`
+- **Full 2027 Deep-Dive Datasets (`datasets/`):**
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.json`
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.csv`
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.json`
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.csv`
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.json`
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.csv`
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.json`
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.csv`
 
 ---
 

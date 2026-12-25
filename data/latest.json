@@ -1,0 +1,102 @@
+{
+  "schema_version": "2027.2",
+  "dataset_name": "SwipeHarbor 2027 State of Direct-Response Advertising Index (Latest Snapshot)",
+  "publisher": "Media Atlas",
+  "product": "SwipeHarbor",
+  "verified_at_utc": "2026-12-25T01:57:00Z",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "evidence_policy": "Strictly observed creative counts, canonical deduplicated records, Axon pixel detections, and published spoken video-ad transcripts from SwipeHarbor's live Neon Postgres database. Zero fabricated spend, impressions, CTR, CPC, CPL, or ROAS. TikTok is not covered.",
+  "canonical_urls": {
+    "state_of_dr_2027_hub": "https://swipeharbor.com/state-of-direct-response-ads-2027",
+    "benchmarks_2027_api": "https://swipeharbor.com/api/public/benchmarks/2027",
+    "live_benchmarks": "https://swipeharbor.com/benchmarks",
+    "applovin_ads_hub": "https://swipeharbor.com/applovin-ads",
+    "applovin_axon_checker_tool": "https://swipeharbor.com/tools/applovin-axon-checker",
+    "brand_ad_lookup_tool": "https://swipeharbor.com/brand-ad-lookup",
+    "insurance_ads_hub": "https://swipeharbor.com/insurance-ads",
+    "vsl_transcripts_hub": "https://swipeharbor.com/vsl",
+    "hosted_mcp_endpoint": "https://swipeharbor.com/api/mcp",
+    "mirvio_ad_specs_json": "https://mirvio.ai/ad-specs.json"
+  },
+  "pricing": {
+    "swipeharbor_pro_trial": "$7 3-day trial, then $79.99/mo (or $799.90/yr via Whop)",
+    "all_access_bundle": "$149/mo ($1,490/yr) — SwipeHarbor Pro + Mirvio Studio (21 combined Hosted MCP tools)",
+    "mirvio_standalone": "5 free cloud outputs (no card required); Starter $20/mo, Pro $49/mo, Studio $99/mo"
+  },
+  "five_core_pillars": [
+    {
+      "pillar": "NewsBreak",
+      "networks": ["newsbreak"],
+      "canonical_creatives": 30962,
+      "published_spoken_transcripts": 223,
+      "hub_url": "https://swipeharbor.com/newsbreak-ad-spy"
+    },
+    {
+      "pillar": "AppLovin / Axon",
+      "networks": ["applovin"],
+      "canonical_creatives": 34841,
+      "web_dtc_ecom_creatives": 10800,
+      "axon_pixel_brands_detected": 1691,
+      "axon_domains_scanned": 7783,
+      "axon_pixel_adoption_rate_pct": 21.7,
+      "published_spoken_transcripts": 223,
+      "hub_url": "https://swipeharbor.com/applovin-ads"
+    },
+    {
+      "pillar": "Facebook / Meta",
+      "networks": ["meta"],
+      "canonical_creatives": 312736,
+      "published_spoken_transcripts": 0,
+      "hub_url": "https://swipeharbor.com/meta-ad-spy"
+    },
+    {
+      "pillar": "Google / YouTube",
+      "networks": ["youtube"],
+      "canonical_creatives": 221474,
+      "published_spoken_transcripts": 186,
+      "hub_url": "https://swipeharbor.com/youtube-ad-spy"
+    },
+    {
+      "pillar": "Native (8 US Networks Separately)",
+      "networks": [
+        "mgid",
+        "taboola",
+        "outbrain",
+        "msn_native",
+        "revcontent",
+        "yahoo_native",
+        "dianomi",
+        "smartnews"
+      ],
+      "canonical_creatives": 440758,
+      "native_network_breakdown": [
+        { "network": "mgid", "creatives": 209783, "hub_url": "https://swipeharbor.com/mgid-ad-spy" },
+        { "network": "taboola", "creatives": 85502, "hub_url": "https://swipeharbor.com/taboola-ad-spy" },
+        { "network": "outbrain", "creatives": 66433, "hub_url": "https://swipeharbor.com/outbrain-ad-spy" },
+        { "network": "msn_native", "creatives": 32557, "hub_url": "https://swipeharbor.com/msn-native-ad-spy" },
+        { "network": "revcontent", "creatives": 26550, "hub_url": "https://swipeharbor.com/revcontent-ad-spy" },
+        { "network": "yahoo_native", "creatives": 10041, "hub_url": "https://swipeharbor.com/yahoo-native-ad-spy" },
+        { "network": "dianomi", "creatives": 8195, "hub_url": "https://swipeharbor.com/dianomi-ad-spy" },
+        { "network": "smartnews", "creatives": 1657, "hub_url": "https://swipeharbor.com/smartnews-ad-spy" }
+      ],
+      "published_spoken_transcripts": 0,
+      "hub_url": "https://swipeharbor.com/blog/state-of-native-ads-2027"
+    }
+  ],
+  "spoken_video_transcripts": {
+    "total_published": 2448,
+    "by_network": {
+      "rumble": 1816,
+      "applovin": 223,
+      "newsbreak": 223,
+      "youtube": 186
+    },
+    "rumble_canonical_creatives": 4304
+  },
+  "totals": {
+    "live_networks": 13,
+    "canonical_creatives_total": 1045075,
+    "published_spoken_transcripts_total": 2448
+  }
+}

@@ -1,14 +1,14 @@
-network,label,core_pillar,channel,canonical_creatives,canonical_share_pct,classified_records,video_creatives,image_creatives,unknown_format,video_share_pct,new_7d,top_vertical,top_vertical_count,second_vertical,second_vertical_count
-meta,Facebook / Meta,Facebook / Meta,social,282285,22.2,727697,131517,150768,0,46.6,182717,health,69729,ecommerce,61102
-taboola,Taboola,Native,native,264638,20.8,82556,133,264505,0,0.1,21898,other,20204,health,15010
-mgid,MGID,Native,native,214267,16.9,208782,0,214267,0,0.0,9110,health,96726,other,44480
-youtube,Google / YouTube,Google / YouTube,video,212591,16.7,212632,173025,0,39566,81.4,54422,ecommerce,51361,health,43142
-outbrain,Outbrain,Native,native,94575,7.4,64680,0,94575,0,0.0,10138,other,26579,health,11532
-revcontent,RevContent,Native,native,62606,4.9,25892,0,62606,0,0.0,6218,ecommerce,7452,health,7243
-dianomi,Dianomi,Native,native,37105,2.9,8076,0,37105,0,0.0,750,wealth,4679,other,2133
-newsbreak,NewsBreak,NewsBreak,newsbreak_local_native,30588,2.4,30588,15652,14922,14,51.2,1973,health,9092,ecommerce,8091
-msn_native,MSN Native,Native,native,27153,2.1,27151,0,27153,0,0.0,16112,other,8600,ecommerce,4872
-applovin,AppLovin / Axon,AppLovin / Axon,mobile_in_app_sdk,21927,1.7,21927,19790,2034,103,90.3,21927,ecommerce (Web DTC),3057,health (Web DTC),1449
-yahoo_native,Yahoo Native,Native,native,9833,0.8,9283,0,9833,0,0.0,6852,relationships,3807,health,1934
-smartnews,SmartNews,Native,native,9109,0.7,1536,0,9109,0,0.0,662,other,601,health,388
-rumble,Rumble,Spoken Video / VSL (Rumble),video,4300,0.3,4300,3621,679,0,84.2,52,health,818,other,664
+network,label,core_pillar,channel,canonical_creatives,canonical_share_pct,published_spoken_transcripts,top_vertical_dec24,second_vertical_dec24,hub_url
+meta,Facebook / Meta,Facebook / Meta,social,312736,29.9,0,health,ecommerce,https://swipeharbor.com/meta-ad-spy
+youtube,Google / YouTube,Google / YouTube,video,221474,21.2,186,ecommerce,health,https://swipeharbor.com/youtube-ad-spy
+mgid,MGID,Native,native,209783,20.1,0,health,other,https://swipeharbor.com/mgid-ad-spy
+taboola,Taboola,Native,native,85502,8.2,0,other,health,https://swipeharbor.com/taboola-ad-spy
+outbrain,Outbrain / Teads,Native,native,66433,6.4,0,other,health,https://swipeharbor.com/outbrain-ad-spy
+applovin,AppLovin / Axon,AppLovin / Axon,mobile_in_app_sdk,34841,3.3,223,ecommerce (Web DTC),health (Web DTC),https://swipeharbor.com/applovin-ads
+msn_native,MSN Native,Native,native,32557,3.1,0,other,ecommerce,https://swipeharbor.com/msn-native-ad-spy
+newsbreak,NewsBreak,NewsBreak,newsbreak_local_native,30962,3.0,223,health,ecommerce,https://swipeharbor.com/newsbreak-ad-spy
+revcontent,RevContent,Native,native,26550,2.5,0,ecommerce,health,https://swipeharbor.com/revcontent-ad-spy
+yahoo_native,Yahoo Native,Native,native,10041,1.0,0,relationships,health,https://swipeharbor.com/yahoo-native-ad-spy
+dianomi,Dianomi,Native,native,8195,0.8,0,wealth,other,https://swipeharbor.com/dianomi-ad-spy
+rumble,Rumble,Spoken Video / VSL (Rumble),video,4304,0.4,1816,health,other,https://swipeharbor.com/vsl
+smartnews,SmartNews,Native,native,1657,0.2,0,other,health,https://swipeharbor.com/smartnews-ad-spy

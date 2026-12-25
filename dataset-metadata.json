@@ -16,6 +16,7 @@
     "axon-ads",
     "facebook-ads",
     "meta-ads",
+    "youtube-ads",
     "native-ads",
     "newsbreak-ads",
     "teads-ads",
@@ -27,6 +28,6 @@
     "benchmarks",
     "ad-specs"
   ],
-  "subtitle": "2027 Insurance Ads Benchmark (32,490 ads, 11 networks), 2027 AppLovin Axon DTC Benchmark (17,418 creatives, 582 store domains), 13-network ad catalog snapshots, and Mirvio 12-network ad specs by Media Atlas",
-  "description": "Public, PII-free empirical ad-intelligence benchmark datasets maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Includes the 2027 Insurance Ads Benchmark (32,490 observed auto, Medicare, life/final expense, and home insurance ads across 11 networks & 877 landing domains), the 2027 AppLovin Axon DTC Ads Benchmark (17,418 observed US mobile app creatives, 6,380 Web DTC creatives on 582 store domains, format splits, and 463 observed eCPM response hints), 13-network catalog snapshots, and Mirvio's 12-network /ad-specs.json reference. All counts are observed creatives, sightings, domains, formats, and run days; no spend or ROAS claims.\n\nCanonical live reports & hubs: https://swipeharbor.com/reports/insurance-ads-benchmark-2027 · https://swipeharbor.com/reports/applovin-axon-dtc-ads-2027 · https://swipeharbor.com/insurance-ads · https://swipeharbor.com/applovin-ads · https://swipeharbor.com/tools/funnel-audit · https://mirvio.ai/ad-specs.json"
+  "subtitle": "1,045,075+ canonical ads across 13 live networks (34,841+ AppLovin/Axon, 312,736+ Meta, 221,474+ YouTube, 30,962+ NewsBreak, 8 separate Native feeds) & 2,448+ 4-network spoken video transcripts (Dec 25, 2026)",
+  "description": "Public, PII-free empirical ad-intelligence benchmark datasets maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Verified Dec 25, 2026 live Neon snapshot covering 1,045,075+ canonical ads across 13 live networks and all 5 core direct-response pillars: AppLovin/Axon (34,841+ creatives, 10,800+ Web DTC, 21.7% Axon pixel adoption across 7,783 scanned domains), Facebook/Meta (312,736+ canonical creatives), Google/YouTube (221,474+ creatives, 98.53% funnel coverage), NewsBreak (30,962+ creatives), 8 separate US Native feeds (MGID, Taboola, Outbrain/Teads, MSN Native, RevContent, Yahoo Native, Dianomi, SmartNews), and 2,448+ published spoken video transcripts across 4 networks (Rumble 1,816, AppLovin 223, NewsBreak 223, YouTube 186). All counts are strictly observed; no fabricated spend or ROAS claims.\n\nCanonical hubs & free tools: https://swipeharbor.com/state-of-direct-response-ads-2027 · https://swipeharbor.com/tools/applovin-axon-checker · https://swipeharbor.com/brand-ad-lookup · https://swipeharbor.com/applovin-ads · https://swipeharbor.com/insurance-ads · https://swipeharbor.com/vsl · https://mirvio.ai/ad-specs.json"
 }

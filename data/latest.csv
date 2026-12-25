@@ -1,14 +1,14 @@
 verified_at_utc,pillar,network,canonical_creatives,published_spoken_transcripts,notes,hub_url
-2026-12-25T01:57:00Z,NewsBreak,newsbreak,30962,223,Deduplicated NewsBreak creative index with spoken video transcripts,https://swipeharbor.com/newsbreak-ad-spy
-2026-12-25T01:57:00Z,AppLovin / Axon,applovin,34841,223,10800 Web DTC creatives; 1691 Axon pixel brands detected across 7783 scanned domains (21.7%),https://swipeharbor.com/applovin-ads
-2026-12-25T01:57:00Z,Facebook / Meta,meta,312736,0,Canonical deduplicated Meta creatives,https://swipeharbor.com/meta-ad-spy
-2026-12-25T01:57:00Z,Google / YouTube,youtube,221474,186,YouTube creatives with 98.53% funnel coverage and spoken video transcripts,https://swipeharbor.com/youtube-ad-spy
-2026-12-25T01:57:00Z,Native,mgid,209783,0,MGID native creative index,https://swipeharbor.com/mgid-ad-spy
-2026-12-25T01:57:00Z,Native,taboola,85502,0,Taboola native creative index,https://swipeharbor.com/taboola-ad-spy
-2026-12-25T01:57:00Z,Native,outbrain,66433,0,Outbrain / Teads native creative index,https://swipeharbor.com/outbrain-ad-spy
-2026-12-25T01:57:00Z,Native,msn_native,32557,0,MSN Native creative index,https://swipeharbor.com/msn-native-ad-spy
-2026-12-25T01:57:00Z,Native,revcontent,26550,0,RevContent native creative index,https://swipeharbor.com/revcontent-ad-spy
-2026-12-25T01:57:00Z,Native,yahoo_native,10041,0,Yahoo Native creative index,https://swipeharbor.com/yahoo-native-ad-spy
-2026-12-25T01:57:00Z,Native,dianomi,8195,0,Dianomi native creative index,https://swipeharbor.com/dianomi-ad-spy
-2026-12-25T01:57:00Z,Native,smartnews,1657,0,SmartNews native creative index,https://swipeharbor.com/smartnews-ad-spy
-2026-12-25T01:57:00Z,Spoken Video / VSL,rumble,4304,1816,Rumble video ads with timed English spoken transcripts,https://swipeharbor.com/vsl
+2026-12-25T14:00:00Z,NewsBreak,newsbreak,31096,223,1511132 observations; 70.1% e-commerce video share,https://swipeharbor.com/newsbreak-ad-spy
+2026-12-25T14:00:00Z,AppLovin / Axon,applovin,42294,223,1091445 sightings; 13869 Web DTC creatives across 1050 domains; 1693 Axon pixel brands across 7789 scanned domains (21.7%),https://swipeharbor.com/applovin-ads
+2026-12-25T14:00:00Z,Facebook / Meta,meta,312736,0,Canonical deduplicated Meta creatives (789484 live active sightings),https://swipeharbor.com/meta-ad-spy
+2026-12-25T14:00:00Z,Google / YouTube,youtube,225727,186,185960 playable YouTube video ads with full-funnel CTA walking,https://swipeharbor.com/youtube-ad-spy
+2026-12-25T14:00:00Z,Native,mgid,210132,0,MGID native creative index (215629 catalog executions),https://swipeharbor.com/mgid-ad-spy
+2026-12-25T14:00:00Z,Native,taboola,87898,0,Taboola native creative index (271788 catalog executions across 3125 seeds),https://swipeharbor.com/taboola-ad-spy
+2026-12-25T14:00:00Z,Native,outbrain,67089,0,Outbrain / Teads native creative index (97227 catalog executions across 2207 seeds),https://swipeharbor.com/outbrain-ad-spy
+2026-12-25T14:00:00Z,Native,msn_native,35644,0,MSN Native creative index (35710 catalog executions),https://swipeharbor.com/msn-native-ad-spy
+2026-12-25T14:00:00Z,Native,revcontent,27013,0,RevContent native creative index (63848 catalog executions),https://swipeharbor.com/revcontent-ad-spy
+2026-12-25T14:00:00Z,Native,yahoo_native,10466,0,Yahoo Native creative index (11237 catalog executions across 323 seeds),https://swipeharbor.com/yahoo-native-ad-spy
+2026-12-25T14:00:00Z,Native,dianomi,8228,0,Dianomi native creative index (37263 catalog executions),https://swipeharbor.com/dianomi-ad-spy
+2026-12-25T14:00:00Z,Native,smartnews,1701,0,SmartNews native creative index (9281 catalog executions),https://swipeharbor.com/smartnews-ad-spy
+2026-12-25T14:00:00Z,Spoken Video / VSL,rumble,4308,1821,Rumble video ads with timed English spoken transcripts (16449 ready executions),https://swipeharbor.com/vsl

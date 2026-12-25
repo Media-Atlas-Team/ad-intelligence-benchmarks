@@ -3,15 +3,17 @@
   "dataset_name": "SwipeHarbor 2027 State of Direct-Response Advertising Index (Latest Snapshot)",
   "publisher": "Media Atlas",
   "product": "SwipeHarbor",
-  "verified_at_utc": "2026-12-25T01:57:00Z",
+  "verified_at_utc": "2026-12-25T14:00:00Z",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "evidence_policy": "Strictly observed creative counts, canonical deduplicated records, Axon pixel detections, and published spoken video-ad transcripts from SwipeHarbor's live Neon Postgres database. Zero fabricated spend, impressions, CTR, CPC, CPL, or ROAS. TikTok is not covered.",
+  "evidence_policy": "Strictly observed creative counts, canonical deduplicated records, Axon pixel detections, and published spoken video-ad transcripts from SwipeHarbor's live Neon Postgres database. Zero fabricated spend, impressions, CTR, CPC, CPL, or ROAS. TikTok is upcoming and not yet live.",
   "canonical_urls": {
     "state_of_dr_2027_hub": "https://swipeharbor.com/state-of-direct-response-ads-2027",
     "benchmarks_2027_api": "https://swipeharbor.com/api/public/benchmarks/2027",
     "live_benchmarks": "https://swipeharbor.com/benchmarks",
     "applovin_ads_hub": "https://swipeharbor.com/applovin-ads",
+    "applovin_vs_meta_2027": "https://swipeharbor.com/blog/applovin-axon-vs-meta-ads-2027",
+    "newsbreak_vs_native_2027": "https://swipeharbor.com/blog/newsbreak-vs-taboola-outbrain-mgid-2027",
     "applovin_axon_checker_tool": "https://swipeharbor.com/tools/applovin-axon-checker",
     "brand_ad_lookup_tool": "https://swipeharbor.com/brand-ad-lookup",
     "insurance_ads_hub": "https://swipeharbor.com/insurance-ads",
@@ -21,39 +23,54 @@
   },
   "pricing": {
     "swipeharbor_pro_trial": "$7 3-day trial, then $79.99/mo (or $799.90/yr via Whop)",
-    "all_access_bundle": "$149/mo ($1,490/yr) — SwipeHarbor Pro + Mirvio Studio (21 combined Hosted MCP tools)",
+    "all_access_bundle": "$149/mo ($1,490/yr) \u2014 SwipeHarbor Pro + Mirvio Studio (21 combined Hosted MCP tools)",
     "mirvio_standalone": "5 free cloud outputs (no card required); Starter $20/mo, Pro $49/mo, Studio $99/mo"
   },
   "five_core_pillars": [
     {
       "pillar": "NewsBreak",
-      "networks": ["newsbreak"],
-      "canonical_creatives": 30962,
+      "networks": [
+        "newsbreak"
+      ],
+      "canonical_creatives": 31096,
+      "total_observations": 1511132,
+      "ecommerce_video_share_pct": 70.1,
       "published_spoken_transcripts": 223,
       "hub_url": "https://swipeharbor.com/newsbreak-ad-spy"
     },
     {
       "pillar": "AppLovin / Axon",
-      "networks": ["applovin"],
-      "canonical_creatives": 34841,
-      "web_dtc_ecom_creatives": 10800,
-      "axon_pixel_brands_detected": 1691,
-      "axon_domains_scanned": 7783,
+      "networks": [
+        "applovin"
+      ],
+      "canonical_creatives": 42294,
+      "total_sightings": 1091445,
+      "host_apps_observed": 2497,
+      "web_dtc_ecom_creatives": 13869,
+      "web_dtc_domains": 1050,
+      "axon_pixel_brands_detected": 1693,
+      "axon_domains_scanned": 7789,
       "axon_pixel_adoption_rate_pct": 21.7,
       "published_spoken_transcripts": 223,
       "hub_url": "https://swipeharbor.com/applovin-ads"
     },
     {
       "pillar": "Facebook / Meta",
-      "networks": ["meta"],
+      "networks": [
+        "meta"
+      ],
       "canonical_creatives": 312736,
+      "live_active_sightings": 789484,
       "published_spoken_transcripts": 0,
       "hub_url": "https://swipeharbor.com/meta-ad-spy"
     },
     {
       "pillar": "Google / YouTube",
-      "networks": ["youtube"],
-      "canonical_creatives": 221474,
+      "networks": [
+        "youtube"
+      ],
+      "canonical_creatives": 225727,
+      "playable_video_ads": 185960,
       "published_spoken_transcripts": 186,
       "hub_url": "https://swipeharbor.com/youtube-ad-spy"
     },
@@ -69,34 +86,77 @@
         "dianomi",
         "smartnews"
       ],
-      "canonical_creatives": 440758,
+      "canonical_creatives": 448171,
+      "catalog_executions_total": 741983,
       "native_network_breakdown": [
-        { "network": "mgid", "creatives": 209783, "hub_url": "https://swipeharbor.com/mgid-ad-spy" },
-        { "network": "taboola", "creatives": 85502, "hub_url": "https://swipeharbor.com/taboola-ad-spy" },
-        { "network": "outbrain", "creatives": 66433, "hub_url": "https://swipeharbor.com/outbrain-ad-spy" },
-        { "network": "msn_native", "creatives": 32557, "hub_url": "https://swipeharbor.com/msn-native-ad-spy" },
-        { "network": "revcontent", "creatives": 26550, "hub_url": "https://swipeharbor.com/revcontent-ad-spy" },
-        { "network": "yahoo_native", "creatives": 10041, "hub_url": "https://swipeharbor.com/yahoo-native-ad-spy" },
-        { "network": "dianomi", "creatives": 8195, "hub_url": "https://swipeharbor.com/dianomi-ad-spy" },
-        { "network": "smartnews", "creatives": 1657, "hub_url": "https://swipeharbor.com/smartnews-ad-spy" }
+        {
+          "network": "mgid",
+          "creatives": 210132,
+          "catalog_executions": 215629,
+          "hub_url": "https://swipeharbor.com/mgid-ad-spy"
+        },
+        {
+          "network": "taboola",
+          "creatives": 87898,
+          "catalog_executions": 271788,
+          "hub_url": "https://swipeharbor.com/taboola-ad-spy"
+        },
+        {
+          "network": "outbrain",
+          "creatives": 67089,
+          "catalog_executions": 97227,
+          "hub_url": "https://swipeharbor.com/outbrain-ad-spy"
+        },
+        {
+          "network": "msn_native",
+          "creatives": 35644,
+          "catalog_executions": 35710,
+          "hub_url": "https://swipeharbor.com/msn-native-ad-spy"
+        },
+        {
+          "network": "revcontent",
+          "creatives": 27013,
+          "catalog_executions": 63848,
+          "hub_url": "https://swipeharbor.com/revcontent-ad-spy"
+        },
+        {
+          "network": "yahoo_native",
+          "creatives": 10466,
+          "catalog_executions": 11237,
+          "hub_url": "https://swipeharbor.com/yahoo-native-ad-spy"
+        },
+        {
+          "network": "dianomi",
+          "creatives": 8228,
+          "catalog_executions": 37263,
+          "hub_url": "https://swipeharbor.com/dianomi-ad-spy"
+        },
+        {
+          "network": "smartnews",
+          "creatives": 1701,
+          "catalog_executions": 9281,
+          "hub_url": "https://swipeharbor.com/smartnews-ad-spy"
+        }
       ],
       "published_spoken_transcripts": 0,
-      "hub_url": "https://swipeharbor.com/blog/state-of-native-ads-2027"
+      "hub_url": "https://swipeharbor.com/blog/newsbreak-vs-taboola-outbrain-mgid-2027"
     }
   ],
   "spoken_video_transcripts": {
-    "total_published": 2448,
+    "total_published": 2453,
     "by_network": {
-      "rumble": 1816,
+      "rumble": 1821,
       "applovin": 223,
       "newsbreak": 223,
       "youtube": 186
     },
-    "rumble_canonical_creatives": 4304
+    "rumble_canonical_creatives": 4308,
+    "rumble_ready_transcript_executions": 16449
   },
   "totals": {
     "live_networks": 13,
-    "canonical_creatives_total": 1045075,
-    "published_spoken_transcripts_total": 2448
+    "canonical_creatives_total": 1064332,
+    "observed_ad_records_label": "1.50M+",
+    "published_spoken_transcripts_total": 2453
   }
 }

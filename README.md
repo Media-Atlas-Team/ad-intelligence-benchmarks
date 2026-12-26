@@ -1,6 +1,6 @@
 # 2027 Open Ad Intelligence & Market Benchmarks (SwipeHarbor / Media Atlas)
 
-Aggregated, PII-free empirical **ad intelligence benchmarks, cross-network vertical distributions, full-funnel AppLovin / Axon DTC rankings, US insurance sub-vertical breakdowns, and multi-network spoken video-ad transcript indexes** across **13 live ad networks** (**`1,045,075`** canonical observed creatives — **`1,004,633+`** live indexed ads — and **`2,448+`** published spoken video transcripts across **4 networks**, verified `2026-12-25T01:57:00Z`) measured directly from [SwipeHarbor](https://swipeharbor.com)'s live Neon Postgres database and paired with [Mirvio](https://mirvio.ai)'s canonical paid video & native ad specs ([`/ad-specs.json`](https://mirvio.ai/ad-specs.json) · [`/specs/applovin-axon-video`](https://mirvio.ai/specs/applovin-axon-video)).
+Aggregated, PII-free empirical **ad intelligence benchmarks, cross-network vertical distributions, full-funnel AppLovin / Axon DTC rankings, US insurance sub-vertical breakdowns, and multi-network spoken video-ad transcript indexes** across **13 live ad networks** (**`1,139,091`** canonical observed creatives — **`1.75M+`** observed ad records across `1.00M+` live active Meta sightings, `1.66M+` AppLovin sightings, `1.52M+` NewsBreak observations, and `756.5K+` Native catalog executions — and **`3,348`** published spoken video transcripts across **4 networks**, verified `2026-12-26T15:37:00Z`) measured directly from [SwipeHarbor](https://swipeharbor.com)'s live Neon Postgres database and paired with [Mirvio](https://mirvio.ai)'s canonical paid video & native ad specs ([`/ad-specs.json`](https://mirvio.ai/ad-specs.json) · [`/specs/applovin-axon-video`](https://mirvio.ai/specs/applovin-axon-video)).
 
 > **Evidence Boundary (Fail-Closed Observation Policy):** Every number in this repository is a strictly observed count of creatives, sightings, format splits, verified click-through/uncloaked destinations, host apps, Axon pixel detections, spoken transcripts, or response-level eCPM hints from SwipeHarbor's live Neon Postgres database. SwipeHarbor never estimates or fabricates advertiser spend, impressions, CTR, CPC, CPL, conversions, or ROAS. TikTok is not covered by SwipeHarbor.
 
@@ -16,21 +16,21 @@ Source: SwipeHarbor / Media Atlas 2027 Open Ad Intelligence Benchmarks (https://
 
 ---
 
-## 2027 Open Benchmark Datasets (`datasets/` & `data/` — Verified `2026-12-25`)
+## 2027 Open Benchmark Datasets (`datasets/` & `data/` — Latest Live Index Verified `2026-12-26`)
 
 Every dataset is published in both machine-readable **JSON** and flat **CSV** with direct raw GitHub URLs:
 
-| Dataset | Scope (`2026-12-25` Live Neon Snapshot) | Raw JSON URL | Raw CSV URL | Live Hub / Tool |
+| Dataset | Scope (`2026-12-26` Live Neon Snapshot / Deep-Dive Snapshots) | Raw JSON URL | Raw CSV URL | Live Hub / Tool |
 |---|---|---|---|---|
-| **0. Latest 5-Pillar Live Index** | `1,045,075` canonical ads across `13` live networks (`34,841+` AppLovin / `10,800+` Web DTC · `312,736+` Meta canonical · `221,474+` YouTube · `30,962+` NewsBreak · `8` separate Native feeds · `2,448+` spoken video transcripts across `4` networks) | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.csv) | [`/state-of-direct-response-ads-2027`](https://swipeharbor.com/state-of-direct-response-ads-2027) |
-| **1. 2027 AppLovin / Axon DTC Index** | `34,841+` live MAX SDK creatives · `10,800+` Web DTC creatives (`31.0%`) · `1,691` Axon pixel brands detected across `7,783` scanned domains (`21.7%` adoption) · `223` published Web DTC spoken transcripts · Top 30 Web DTC domains + all 15 Wave 10 brand dossiers | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.csv) | [`/tools/applovin-axon-checker`](https://swipeharbor.com/tools/applovin-axon-checker) · [`/applovin-ads`](https://swipeharbor.com/applovin-ads) |
-| **2. 2027 US Insurance Ad Index** | `54,313` canonical insurance creatives (`88,168` sighting-level records) across all `13` live networks & `5` core pillars: Auto (`32,608`), Health/Medicare (`3,831`), Life/Final Expense (`3,108`), Warranty/Business (`2,247`), Home (`1,175`), General/Multi-Line (`11,344`) | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.csv) | [`/insurance-ads`](https://swipeharbor.com/insurance-ads) |
-| **3. 2027 Cross-Network & Vertical Distribution** | All `13` live networks broken out across all **5 Core Pillars** separately (`NewsBreak`, `AppLovin / Axon`, `Facebook / Meta`, `Google / YouTube`, and `8` separate `Native` feeds) + `Rumble` across `1,045,075` canonical creatives (`1,004,633+` indexed ads) | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.csv) | [`/brand-ad-lookup`](https://swipeharbor.com/brand-ad-lookup) · [`/benchmarks`](https://swipeharbor.com/benchmarks) |
-| **4. 2027 Multi-Network Video Transcript & VSL Index** | **`2,448+` published timed English spoken video transcripts across 4 networks**: `Rumble` (`1,816`), `AppLovin Web DTC` (`223`), `NewsBreak` (`223`), and `YouTube` (`186` from archived R2 video creatives; `221,474+` total YT ads w/ `98.53%` funnel coverage) + verified opening spoken hooks | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.csv) | [`/vsl`](https://swipeharbor.com/vsl) · [`/youtube-ad-spy`](https://swipeharbor.com/youtube-ad-spy) |
+| **0. Latest 5-Pillar Live Index** | `1,139,091` canonical ads across `13` live networks (`52,196` AppLovin / `17,044` Web DTC · `357,581` Meta canonical / `1,001,350` live active sightings · `232,105` YouTube · `31,389` NewsBreak · `461,512` across `8` separate Native feeds · `3,348` spoken video transcripts across `4` networks) | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.csv) | [`/state-of-direct-response-ads-2027`](https://swipeharbor.com/state-of-direct-response-ads-2027) |
+| **1. 2027 AppLovin / Axon DTC Index** | `52,196` live MAX SDK creatives (`2026-12-26`) · `17,044` Web DTC creatives (`32.7%`) across `1,246` domains · `1,709` Axon pixel brands detected across `7,852` scanned domains (`21.8%` adoption) · `647` published Web DTC spoken transcripts · Top 30 Web DTC domains + all 15 Wave 10 brand dossiers (Dec 25 deep-dive file) | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-applovin-axon-dtc-index.csv) | [`/tools/applovin-axon-checker`](https://swipeharbor.com/tools/applovin-axon-checker) · [`/applovin-ads`](https://swipeharbor.com/applovin-ads) |
+| **2. 2027 US Insurance Ad Index** | `54,313` canonical insurance creatives (`88,168` sighting-level records, Dec 25 deep-dive) across all `13` live networks & `5` core pillars: Auto (`32,608`), Health/Medicare (`3,831`), Life/Final Expense (`3,108`), Warranty/Business (`2,247`), Home (`1,175`), General/Multi-Line (`11,344`) | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-us-insurance-ad-index.csv) | [`/insurance-ads`](https://swipeharbor.com/insurance-ads) |
+| **3. 2027 Cross-Network & Vertical Distribution** | All `13` live networks broken out across all **5 Core Pillars** separately (`NewsBreak`, `AppLovin / Axon`, `Facebook / Meta`, `Google / YouTube`, and `8` separate `Native` feeds) + `Rumble` (`1,139,091` live canonical creatives as of `2026-12-26`; Dec 25 vertical breakdown file) | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-cross-network-vertical-distribution.csv) | [`/brand-ad-lookup`](https://swipeharbor.com/brand-ad-lookup) · [`/benchmarks`](https://swipeharbor.com/benchmarks) |
+| **4. 2027 Multi-Network Video Transcript & VSL Index** | **`3,348` published timed English spoken video transcripts across 4 networks (`2026-12-26`)**: `Rumble` (`1,866`), `NewsBreak` (`649`), `AppLovin Web DTC` (`647`), and `YouTube` (`186` from archived R2 video creatives; `232,105` total YT ads w/ `192,199` playable video ads) + verified opening spoken hooks | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-video-transcript-vsl-index.csv) | [`/vsl`](https://swipeharbor.com/vsl) · [`/youtube-ad-spy`](https://swipeharbor.com/youtube-ad-spy) |
 
 ### Direct Raw URLs (Copy-Paste for Scripts, Notebooks & AI Agents)
 
-- **Latest 5-Pillar Live Index (`2026-12-25T01:57:00Z`):**
+- **Latest 5-Pillar Live Index (`2026-12-26T15:37:00Z`):**
   - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.json`
   - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.csv`
 - **Free Zero-Login Brand & Pixel Lookup Tools:**
@@ -51,33 +51,33 @@ Every dataset is published in both machine-readable **JSON** and flat **CSV** wi
 
 ---
 
-## Five Core Ad Intelligence Pillars (Broken Out Separately — `2026-12-25`)
+## Five Core Ad Intelligence Pillars (Broken Out Separately — `2026-12-26`)
 
-SwipeHarbor tracks all **5 core direct-response pillars** separately alongside Rumble spoken VSLs (`13` live searchable ad networks total; **`1,045,075`** canonical creatives — `1,004,633+` indexed ads — and **`2,448`** published spoken video transcripts across `4` networks):
+SwipeHarbor tracks all **5 core direct-response pillars** separately alongside Rumble spoken VSLs (`13` live searchable ad networks total; **`1,139,091`** canonical creatives and **`3,348`** published spoken video transcripts across `4` networks, verified `2026-12-26T15:37:00Z`):
 
-| # | Core Pillar | Included Live Networks | Canonical Creatives (`2026-12-25`) | Share | Published Spoken Transcripts | Live Hub |
+| # | Core Pillar | Included Live Networks | Canonical Creatives (`2026-12-26`) | Share | Published Spoken Transcripts | Live Hub |
 |---:|---|---|---:|---:|---:|---|
-| 1 | **NewsBreak** | `newsbreak` | **30,962** | 3.0% | **223** | [`/newsbreak-ad-spy`](https://swipeharbor.com/newsbreak-ad-spy) |
-| 2 | **AppLovin / Axon** | `applovin` *(MAX SDK + Axon Pixel Radar; `10,800` Web DTC)* | **34,841** | 3.3% | **223** | [`/applovin-ads`](https://swipeharbor.com/applovin-ads) |
-| 3 | **Facebook / Meta** | `meta` *(Facebook & Instagram Canonical)* | **312,736** | 29.9% | 0 | [`/meta-ad-spy`](https://swipeharbor.com/meta-ad-spy) |
-| 4 | **Google / YouTube** | `youtube` *(YouTube In-Stream & Shorts; `98.53%` funnel coverage)* | **221,474** | 21.2% | **186** | [`/youtube-ad-spy`](https://swipeharbor.com/youtube-ad-spy) |
-| 5 | **Native (8 Separate US Feeds)** | `mgid`, `taboola`, `outbrain`, `msn_native`, `revcontent`, `yahoo_native`, `dianomi`, `smartnews` | **440,758** | 42.2% | 0 | [`/blog/state-of-native-ads-2027`](https://swipeharbor.com/blog/state-of-native-ads-2027) |
-| — | **Spoken Video / VSL** | `rumble` *(Timed English Spoken Transcripts)* | **4,304** | 0.4% | **1,816** | [`/vsl`](https://swipeharbor.com/vsl) |
-| | **Total (13 Live Networks)** | **All 13 Live Networks** | **1,045,075** | **100.0%** | **2,448** | [`/state-of-direct-response-ads-2027`](https://swipeharbor.com/state-of-direct-response-ads-2027) |
+| 1 | **NewsBreak** | `newsbreak` *(1,522,010 observations; 68.2% e-commerce video share)* | **31,389** | 2.8% | **649** | [`/newsbreak-ad-spy`](https://swipeharbor.com/newsbreak-ad-spy) |
+| 2 | **AppLovin / Axon** | `applovin` *(MAX SDK + Axon Pixel Radar; `17,044` Web DTC across `1,246` domains; `1,663,502` sightings)* | **52,196** | 4.6% | **647** | [`/applovin-ads`](https://swipeharbor.com/applovin-ads) |
+| 3 | **Facebook / Meta** | `meta` *(Facebook & Instagram Canonical; `1,001,350` live active sightings)* | **357,581** | 31.4% | 0 | [`/meta-ad-spy`](https://swipeharbor.com/meta-ad-spy) |
+| 4 | **Google / YouTube** | `youtube` *(YouTube In-Stream & Shorts; `192,199` playable video ads)* | **232,105** | 20.4% | **186** | [`/youtube-ad-spy`](https://swipeharbor.com/youtube-ad-spy) |
+| 5 | **Native (8 Separate US Feeds)** | `mgid`, `taboola`, `outbrain`, `msn_native`, `revcontent`, `yahoo_native`, `dianomi`, `smartnews` *(`756,537` catalog executions)* | **461,512** | 40.5% | 0 | [`/blog/newsbreak-vs-taboola-outbrain-mgid-2027`](https://swipeharbor.com/blog/newsbreak-vs-taboola-outbrain-mgid-2027) |
+| — | **Spoken Video / VSL** | `rumble` *(Timed English Spoken Transcripts; `16,904` ready executions)* | **4,308** | 0.4% | **1,866** | [`/vsl`](https://swipeharbor.com/vsl) |
+| | **Total (13 Live Networks)** | **All 13 Live Networks** | **1,139,091** | **100.0%** | **3,348** | [`/state-of-direct-response-ads-2027`](https://swipeharbor.com/state-of-direct-response-ads-2027) |
 
-### Native Pillar Network-by-Network Breakdown (8 Separate Live US Native Feeds — `2026-12-25`)
+### Native Pillar Network-by-Network Breakdown (8 Separate Live US Native Feeds — `2026-12-26`)
 
-| Native Network | Canonical Creatives (`2026-12-25`) | Share of Total | Top Observed Verticals (Dec 24 Audit) | Live Hub |
-|---|---:|---:|---|---|
-| **MGID** | 209,783 | 20.1% | Health · Ecommerce · Insurance | [`/mgid-ad-spy`](https://swipeharbor.com/mgid-ad-spy) |
-| **Taboola** | 85,502 | 8.2% | Health · Ecommerce · Lead Gen | [`/taboola-ad-spy`](https://swipeharbor.com/taboola-ad-spy) |
-| **Outbrain / Teads** | 66,433 | 6.4% | Health · Ecommerce · Wealth | [`/outbrain-ad-spy`](https://swipeharbor.com/outbrain-ad-spy) |
-| **MSN Native** | 32,557 | 3.1% | Ecommerce · Wealth · Insurance | [`/msn-native-ad-spy`](https://swipeharbor.com/msn-native-ad-spy) |
-| **RevContent** | 26,550 | 2.5% | Ecommerce · Health · Benefits | [`/revcontent-ad-spy`](https://swipeharbor.com/revcontent-ad-spy) |
-| **Yahoo Native** | 10,041 | 1.0% | Relationships · Health · Insurance | [`/yahoo-native-ad-spy`](https://swipeharbor.com/yahoo-native-ad-spy) |
-| **Dianomi** | 8,195 | 0.8% | Wealth · Finance · Insurance | [`/dianomi-ad-spy`](https://swipeharbor.com/dianomi-ad-spy) |
-| **SmartNews** | 1,657 | 0.2% | Health · Ecommerce · Lead Gen | [`/smartnews-ad-spy`](https://swipeharbor.com/smartnews-ad-spy) |
-| **Native Subtotal (8 Feeds)** | **440,758** | **42.2%** | — | [`/blog/state-of-native-ads-2027`](https://swipeharbor.com/blog/state-of-native-ads-2027) |
+| Native Network | Canonical Creatives (`2026-12-26`) | Catalog Executions (`2026-12-26`) | Share of Total | Top Observed Verticals (Dec 24 Audit) | Live Hub |
+|---|---:|---:|---:|---|---|
+| **MGID** | 210,868 | 216,364 | 18.5% | Health · Ecommerce · Insurance | [`/mgid-ad-spy`](https://swipeharbor.com/mgid-ad-spy) |
+| **Taboola** | 90,188 | 275,027 | 7.9% | Health · Ecommerce · Lead Gen | [`/taboola-ad-spy`](https://swipeharbor.com/taboola-ad-spy) |
+| **Outbrain / Teads** | 69,279 | 99,531 | 6.1% | Health · Ecommerce · Wealth | [`/outbrain-ad-spy`](https://swipeharbor.com/outbrain-ad-spy) |
+| **MSN Native** | 41,963 | 41,897 | 3.7% | Ecommerce · Wealth · Insurance | [`/msn-native-ad-spy`](https://swipeharbor.com/msn-native-ad-spy) |
+| **RevContent** | 27,710 | 64,556 | 2.4% | Ecommerce · Health · Benefits | [`/revcontent-ad-spy`](https://swipeharbor.com/revcontent-ad-spy) |
+| **Yahoo Native** | 11,341 | 12,380 | 1.0% | Relationships · Health · Insurance | [`/yahoo-native-ad-spy`](https://swipeharbor.com/yahoo-native-ad-spy) |
+| **Dianomi** | 8,354 | 37,387 | 0.7% | Wealth · Finance · Insurance | [`/dianomi-ad-spy`](https://swipeharbor.com/dianomi-ad-spy) |
+| **SmartNews** | 1,809 | 9,395 | 0.2% | Health · Ecommerce · Lead Gen | [`/smartnews-ad-spy`](https://swipeharbor.com/smartnews-ad-spy) |
+| **Native Subtotal (8 Feeds)** | **461,512** | **756,537** | **40.5%** | — | [`/blog/newsbreak-vs-taboola-outbrain-mgid-2027`](https://swipeharbor.com/blog/newsbreak-vs-taboola-outbrain-mgid-2027) |
 
 ---
 
@@ -105,23 +105,23 @@ Every dossier below pairs verified 5-pillar creative counts with Axon pixel dete
 
 ---
 
-## Snapshot Highlights (`2026-12-25`)
+## Snapshot Highlights (`2026-12-26`)
 
-### 1. AppLovin / Axon DTC Index (`34,841+` Live Creatives · `10,800+` Web DTC)
-- **Live Scale (`2026-12-25T01:57:00Z`):** `34,841` observed MAX SDK creatives (`10,800` Web DTC & e-commerce creatives — `31.0%`), **`1,691` verified Axon pixel brands across `7,783` scanned domains (`21.7%` adoption)**, and **`223` published Web DTC spoken video-ad transcripts**.
+### 1. AppLovin / Axon DTC Index (`52,196` Live Creatives · `17,044` Web DTC)
+- **Live Scale (`2026-12-26T15:37:00Z`):** `52,196` observed MAX SDK creatives (`1,663,502` total sightings across `2,542` host apps; `17,044` Web DTC & e-commerce creatives — `32.7%` across `1,246` domains), **`1,709` verified Axon pixel brands across `7,852` scanned domains (`21.8%` adoption)**, and **`647` published Web DTC spoken video-ad transcripts**.
 - **Full-Funnel Capture on Web DTC (Dec 24 Deep-Dive Sample, `7,539` creatives):** `100.0%` click-through URL capture, `99.6%` (`7,510/7,539`) uncloaked final destination URL, and `84.1%` (`6,339/7,539`) captured landing page titles.
 - **Zero-Login Checker:** Check any brand domain instantly at [`swipeharbor.com/tools/applovin-axon-checker`](https://swipeharbor.com/tools/applovin-axon-checker).
 
-### 2. US Insurance Ad Index (`54,313` Canonical · `88,168` Sighting-Level Across 13 Networks)
+### 2. US Insurance Ad Index (`54,313` Canonical · `88,168` Sighting-Level Across 13 Networks — Dec 25 Deep-Dive)
 - **Sub-Vertical Split (Canonical):** Auto Insurance `32,608` (`60.0%`) · Health & Medicare `3,831` (`7.1%`) · Life & Final Expense `3,108` (`5.7%`) · Auto Warranty & Commercial/Business `2,247` (`4.1%`) · Home Insurance `1,175` (`2.2%`) · General/Multi-Line & Travel `11,344` (`20.9%`).
 - **Core Pillar Split (Canonical):** Native (8 networks) `29,886` (`55.0%`) · Facebook/Meta `15,343` (`28.2%`; `49,198` sighting-level records) · Google/YouTube `8,082` (`14.9%`) · NewsBreak `777` (`1.4%`) · Rumble `116` (`0.2%`) · AppLovin/Axon Web DTC `109` (`0.2%`).
 
-### 3. Multi-Network Video Transcript & VSL Index (`2,448+` Published Spoken Transcripts Across 4 Networks)
-- **Live 4-Network Coverage (`2026-12-25T01:57:00Z`):** Timed English spoken video-ad transcripts with PostgreSQL GIN full-text search are live across **4 networks**:
-  - **Rumble:** `1,816` published transcripts (`4,304` canonical ads; avg `48.0s`, median `29.5s`, avg `111.7` words)
-  - **AppLovin Web DTC:** `223` published transcripts (`34,841` total / `10,800` Web DTC ads; avg `37.1s`) — covering flagship scaling DTC brands including Thuma, Nectar Sleep, Musely, Factor75, Guardio, HelloFresh, Quince, HexClad, Jones Road Beauty, and AirDoctor
-  - **NewsBreak:** `223` published transcripts (`30,962` canonical ads; avg `119.6s`) — covering top-observation direct-response video ads including BugMD Vamoose and RelieveX
-  - **Google / YouTube:** `186` published transcripts from archived R2 video creatives (`221,474` total YouTube ads with `98.53%` resolved funnel coverage; avg `18.6s`)
+### 3. Multi-Network Video Transcript & VSL Index (`3,348` Published Spoken Transcripts Across 4 Networks)
+- **Live 4-Network Coverage (`2026-12-26T15:37:00Z`):** Timed English spoken video-ad transcripts with PostgreSQL GIN full-text search are live across **4 networks**:
+  - **Rumble:** `1,866` published transcripts (`4,308` canonical ads; `16,904` ready transcript executions)
+  - **NewsBreak:** `649` published transcripts (`31,389` canonical ads; `1,522,010` observations) — covering top-observation direct-response video ads including BugMD Vamoose and RelieveX
+  - **AppLovin Web DTC:** `647` published transcripts (`52,196` total / `17,044` Web DTC ads) — covering flagship scaling DTC brands including Thuma, Nectar Sleep, Musely, Factor75, Guardio, HelloFresh, Quince, HexClad, Jones Road Beauty, and AirDoctor
+  - **Google / YouTube:** `186` published transcripts from archived R2 video creatives (`232,105` total YouTube ads with `192,199` playable video ads)
 
 ---
 

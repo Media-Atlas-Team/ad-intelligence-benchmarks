@@ -156,3 +156,12 @@ Every dossier below pairs verified 5-pillar creative counts with Axon pixel dete
 Historical daily snapshots and deep-dive reports remain preserved in the root directory, [`benchmarks/`](./benchmarks/), [`data/`](./data/), and [`studies/`](./studies/) for longitudinal trend comparisons.
 
 - **Contact:** `contact@mediaatl.as` · Partnerships: `partners@swipeharbor.com`
+
+
+## Latest Vertical Datasets
+
+- **[2027 Window Replacement & Home Services Benchmarks (12 Networks, 89,246+ Creatives)](./home-services-2027-benchmarks.md)**
+
+## Affiliate Partner Program
+
+Earn **35% lifetime recurring commissions** via Whop: [SwipeHarbor Affiliates](https://swipeharbor.com/affiliates) · [Mirvio Affiliates](https://mirvio.ai/affiliates)

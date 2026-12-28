@@ -157,14 +157,13 @@ Historical daily snapshots and deep-dive reports remain preserved in the root di
 
 - **Contact:** `contact@mediaatl.as` · Partnerships: `partners@swipeharbor.com`
 
+## Latest 2027 Vertical Reports & Mirvio Meta Bulk Uploader Specs (`2026-12-28`)
 
-## Latest Vertical Datasets
+- **[2027 Window Replacement & Home Services Ad Benchmarks (12 Networks, 89,246+ Creatives)](./home-services-2027-benchmarks.md)** — Live Report: [`swipeharbor.com/reports/home-services-window-replacement-ads-2027`](https://swipeharbor.com/reports/home-services-window-replacement-ads-2027)
+- **[2027 GLP-1, Weight Loss & Supplements Ad Benchmarks (9 Networks, 24,479 Creatives)](./glp1-weight-loss-2027-benchmarks.md)** — [`CSV`](./datasets/2027-glp1-weight-loss-ad-index.csv) · [`JSON`](./datasets/2027-glp1-weight-loss-ad-index.json) · Live Report: [`swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027`](https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027)
+- **[Mirvio Meta Marketing API v25.0 Bulk Uploader & Ads Manager CSV Specs](./mirvio-meta-bulk-uploader-specs-2026-12-28.json)** — Direct Meta Graph v25.0 bulk ad launching (Advantage+ Creative `OPT_OUT`, `PAUSED` default, Google Drive direct `file_url` import, 1-click Mirvio Cloud Outputs, and formula-safe 17-column Ads Manager CSV) starting at `$20/mo` vs `$249–$599/mo` legacy uploaders: [`mirvio.ai/features/meta-bulk-uploader`](https://mirvio.ai/features/meta-bulk-uploader) · [`mirvio.ai/alternatives/admanage-alternative`](https://mirvio.ai/alternatives/admanage-alternative)
 
-- **[2027 Window Replacement & Home Services Benchmarks (12 Networks, 89,246+ Creatives)](./home-services-2027-benchmarks.md)**
+## Affiliate & Creator Program (35% Lifetime Recurring + `CREATOR20`)
 
-## Affiliate Partner Program
-
-Earn **35% lifetime recurring commissions** via Whop: [SwipeHarbor Affiliates](https://swipeharbor.com/affiliates) · [Mirvio Affiliates](https://mirvio.ai/affiliates)
-
-### Latest 2027 Vertical Dataset
-- **2027 GLP-1, Weight Loss & Supplements Benchmark (24,479 creatives across 9 networks):** [`glp1-weight-loss-2027-benchmarks.md`](./glp1-weight-loss-2027-benchmarks.md) · [`datasets/2027-glp1-weight-loss-ad-index.csv`](./datasets/2027-glp1-weight-loss-ad-index.csv) · [`datasets/2027-glp1-weight-loss-ad-index.json`](./datasets/2027-glp1-weight-loss-ad-index.json) · [Full Report](https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027)
+- **35% lifetime recurring commissions** on both SaaS products via Whop: [SwipeHarbor Affiliates](https://swipeharbor.com/affiliates) (`$79.99/mo` Pro / `$149/mo` Bundle / `$299/mo` Agency) · [Mirvio Affiliates](https://mirvio.ai/affiliates) (`$20/$49/$99/mo` + `$149/mo` Bundle)
+- **Live Creator Promo Code:** Use **`CREATOR20`** at Whop checkout on SwipeHarbor or Mirvio for **20% off every recurring payment**.

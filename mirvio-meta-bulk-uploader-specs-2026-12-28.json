@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "2026-12-28.v1",
+  "updatedAt": "2026-12-28",
+  "source": "Mirvio by Media Atlas",
+  "canonicalUrl": "https://mirvio.ai/features/meta-bulk-uploader",
+  "citation": "Source: Mirvio Meta Marketing API v25.0 Bulk Uploader & Ads Manager CSV Reference by Media Atlas (https://mirvio.ai/features/meta-bulk-uploader, verified 2026-12-28).",
+  "metaBulkUploader": {
+    "apiVersion": "v25.0",
+    "launchModes": [
+      "Direct Meta Marketing API v25.0 (System User Token day-1 or Facebook Login OAuth)",
+      "Formula-safe RFC-4180 17-column Meta Ads Manager Bulk CSV Export"
+    ],
+    "defaultAdStatus": "PAUSED",
+    "advantagePlusCreativeDefault": "OPT_OUT (standard_enhancements disabled by default)",
+    "supportedInputSources": [
+      "Local batch uploads (MP4/MOV/JPG/PNG/WebP with local 4:5, 9:16, 1:1, 16:9 & odd H.264 dimension validator)",
+      "1-click Load Recent Mirvio Cloud Outputs (Creative Mesh / Video Masher / Reframe / Metadata Replacer)",
+      "Google Drive share-link direct file_url import into POST /act_{id}/advideos"
+    ],
+    "copyMatrix": "Up to 5 Primary Texts x 5 Headlines x 3 Descriptions with dynamic UTM parameters & Ad Naming Manifest",
+    "pricingComparisonUsdMonthly": {
+      "mirvioStarter": 20,
+      "mirvioPro": 49,
+      "mirvioStudio": 99,
+      "allAccessBundleWithSwipeHarborPro": 149,
+      "admanageAiStarter": 249,
+      "admanageAiPro": 499,
+      "admanageAiAgency": 599
+    },
+    "creatorPromoCode": {
+      "code": "CREATOR20",
+      "discount": "20% off every payment (Whop checkout)",
+      "appliesTo": [
+        "Mirvio",
+        "SwipeHarbor"
+      ]
+    },
+    "affiliateProgram": {
+      "commission": "35% lifetime recurring via Whop",
+      "mirvioPortal": "https://mirvio.ai/affiliates",
+      "swipeharborPortal": "https://swipeharbor.com/affiliates"
+    }
+  },
+  "ecosystemLinks": {
+    "mirvioBulkUploader": "https://mirvio.ai/features/meta-bulk-uploader",
+    "mirvioAdSpecsJson": "https://mirvio.ai/ad-specs.json",
+    "mirvioMcp": "https://mirvio.ai/mcp",
+    "mirvioBundle": "https://mirvio.ai/bundle",
+    "swipeharborBundle": "https://swipeharbor.com/bundle",
+    "swipeharborBrandLookup": "https://swipeharbor.com/brand-ad-lookup",
+    "swipeharborHomeServicesReport": "https://swipeharbor.com/reports/home-services-window-replacement-ads-2027",
+    "swipeharborGlp1Report": "https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027",
+    "swipeharborMcp": "https://swipeharbor.com/mcp"
+  }
+}

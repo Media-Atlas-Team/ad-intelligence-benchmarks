@@ -165,3 +165,6 @@ Historical daily snapshots and deep-dive reports remain preserved in the root di
 ## Affiliate Partner Program
 
 Earn **35% lifetime recurring commissions** via Whop: [SwipeHarbor Affiliates](https://swipeharbor.com/affiliates) · [Mirvio Affiliates](https://mirvio.ai/affiliates)
+
+### Latest 2027 Vertical Dataset
+- **2027 GLP-1, Weight Loss & Supplements Benchmark (24,479 creatives across 9 networks):** [`glp1-weight-loss-2027-benchmarks.md`](./glp1-weight-loss-2027-benchmarks.md) · [`datasets/2027-glp1-weight-loss-ad-index.csv`](./datasets/2027-glp1-weight-loss-ad-index.csv) · [`datasets/2027-glp1-weight-loss-ad-index.json`](./datasets/2027-glp1-weight-loss-ad-index.json) · [Full Report](https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027)

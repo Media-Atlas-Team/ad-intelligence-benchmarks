@@ -1,0 +1,352 @@
+{
+  "dataset": "2027 GLP-1, Weight Loss & Metabolic Supplements Cross-Network Ad Index",
+  "observed_at": "2026-12-28",
+  "source": "SwipeHarbor Live Ad Intelligence Index (https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027)",
+  "license": "CC-BY-4.0",
+  "total_indexed_creatives": 24479,
+  "networks_observed": 9,
+  "network_distribution": [
+    {
+      "network": "meta",
+      "total_ads": 20547,
+      "unique_advertisers": 935,
+      "video_ads": 8081,
+      "static_or_native_ads": 12466
+    },
+    {
+      "network": "youtube",
+      "total_ads": 1494,
+      "unique_advertisers": 137,
+      "video_ads": 1210,
+      "static_or_native_ads": 284
+    },
+    {
+      "network": "mgid",
+      "total_ads": 688,
+      "unique_advertisers": 14,
+      "video_ads": 0,
+      "static_or_native_ads": 688
+    },
+    {
+      "network": "taboola",
+      "total_ads": 551,
+      "unique_advertisers": 39,
+      "video_ads": 0,
+      "static_or_native_ads": 551
+    },
+    {
+      "network": "msn_native",
+      "total_ads": 488,
+      "unique_advertisers": 29,
+      "video_ads": 0,
+      "static_or_native_ads": 488
+    },
+    {
+      "network": "outbrain",
+      "total_ads": 395,
+      "unique_advertisers": 34,
+      "video_ads": 0,
+      "static_or_native_ads": 395
+    },
+    {
+      "network": "revcontent",
+      "total_ads": 222,
+      "unique_advertisers": 16,
+      "video_ads": 0,
+      "static_or_native_ads": 222
+    },
+    {
+      "network": "yahoo_native",
+      "total_ads": 66,
+      "unique_advertisers": 5,
+      "video_ads": 0,
+      "static_or_native_ads": 66
+    },
+    {
+      "network": "smartnews",
+      "total_ads": 28,
+      "unique_advertisers": 5,
+      "video_ads": 0,
+      "static_or_native_ads": 28
+    }
+  ],
+  "top_advertisers": [
+    {
+      "advertiser": "Blood Sugar Balance Community",
+      "ads": 806,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Looxe",
+      "ads": 688,
+      "networks": [
+        "youtube"
+      ]
+    },
+    {
+      "advertiser": "Ledisa",
+      "ads": 479,
+      "networks": [
+        "meta",
+        "mgid"
+      ]
+    },
+    {
+      "advertiser": "Effortless Weight Loss",
+      "ads": 382,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Noom",
+      "ads": 374,
+      "networks": [
+        "meta",
+        "taboola"
+      ]
+    },
+    {
+      "advertiser": "Bioma.Health",
+      "ads": 349,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Hers",
+      "ads": 342,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Metabolae",
+      "ads": 339,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Jcked",
+      "ads": 329,
+      "networks": [
+        "taboola",
+        "yahoo_native"
+      ]
+    },
+    {
+      "advertiser": "ARMRA",
+      "ads": 303,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Tradesman Nutrition",
+      "ads": 270,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "ColonBroom",
+      "ads": 239,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Join Embody",
+      "ads": 215,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Everself",
+      "ads": 208,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Gundry MD",
+      "ads": 203,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "hims",
+      "ads": 197,
+      "networks": [
+        "meta",
+        "msn_native",
+        "youtube"
+      ]
+    },
+    {
+      "advertiser": "True Sea Moss Health",
+      "ads": 195,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "advertiser": "Wellmedr",
+      "ads": 191,
+      "networks": [
+        "meta",
+        "youtube"
+      ]
+    },
+    {
+      "advertiser": "Provitalize Probiotics by BB Company",
+      "ads": 186,
+      "networks": [
+        "meta"
+      ]
+    }
+  ],
+  "top_offer_domains": [
+    {
+      "domain": "metabolae.com",
+      "ads": 2105,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "domain": "lymphoria.co",
+      "ads": 688,
+      "networks": [
+        "youtube"
+      ]
+    },
+    {
+      "domain": "resilia.shop",
+      "ads": 687,
+      "networks": [
+        "meta",
+        "youtube"
+      ]
+    },
+    {
+      "domain": "ploynest.com",
+      "ads": 661,
+      "networks": [
+        "mgid"
+      ]
+    },
+    {
+      "domain": "himsandhershealth.com",
+      "ads": 639,
+      "networks": [
+        "meta",
+        "youtube"
+      ]
+    },
+    {
+      "domain": "bioma.health",
+      "ads": 478,
+      "networks": [
+        "meta",
+        "youtube"
+      ]
+    },
+    {
+      "domain": "digistore24.com",
+      "ads": 388,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "domain": "glovbeauty.com",
+      "ads": 383,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "domain": "colonbroom.com",
+      "ads": 367,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "domain": "thebbco.com",
+      "ads": 335,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "domain": "armra.com",
+      "ads": 316,
+      "networks": [
+        "meta"
+      ]
+    },
+    {
+      "domain": "mensfieldreport.com",
+      "ads": 276,
+      "networks": [
+        "taboola"
+      ]
+    },
+    {
+      "domain": "tradesmannutrition.ca",
+      "ads": 275,
+      "networks": [
+        "meta",
+        "youtube"
+      ]
+    },
+    {
+      "domain": "trueseamoss.com",
+      "ads": 256,
+      "networks": [
+        "meta"
+      ]
+    }
+  ],
+  "cta_distribution": [
+    {
+      "cta": "Learn more",
+      "ads": 8096
+    },
+    {
+      "cta": "(none / editorial native)",
+      "ads": 7526
+    },
+    {
+      "cta": "Shop now",
+      "ads": 6926
+    },
+    {
+      "cta": "See details",
+      "ads": 672
+    },
+    {
+      "cta": "Get offer",
+      "ads": 218
+    },
+    {
+      "cta": "Order now",
+      "ads": 174
+    },
+    {
+      "cta": "Sign up",
+      "ads": 166
+    },
+    {
+      "cta": "Contact us",
+      "ads": 106
+    }
+  ]
+}

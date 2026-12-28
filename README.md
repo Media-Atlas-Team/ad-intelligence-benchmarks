@@ -159,7 +159,7 @@ Historical daily snapshots and deep-dive reports remain preserved in the root di
 
 ## Latest 2027 Vertical Reports & Mirvio Meta Bulk Uploader Specs (`2026-12-28`)
 
-- **[2027 Window Replacement & Home Services Ad Benchmarks (12 Networks, 89,246+ Creatives)](./home-services-2027-benchmarks.md)** — Live Report: [`swipeharbor.com/reports/home-services-window-replacement-ads-2027`](https://swipeharbor.com/reports/home-services-window-replacement-ads-2027)
+- **[2027 Window Replacement & Home Services Ad Benchmarks (12 Networks, 89,246+ Creatives)](./home-services-2027-benchmarks.md)** — Live Report: [`swipeharbor.com/reports/window-replacement-home-services-ads-2027`](https://swipeharbor.com/reports/window-replacement-home-services-ads-2027)
 - **[2027 GLP-1, Weight Loss & Supplements Ad Benchmarks (9 Networks, 24,479 Creatives)](./glp1-weight-loss-2027-benchmarks.md)** — [`CSV`](./datasets/2027-glp1-weight-loss-ad-index.csv) · [`JSON`](./datasets/2027-glp1-weight-loss-ad-index.json) · Live Report: [`swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027`](https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027)
 - **[Mirvio Meta Marketing API v25.0 Bulk Uploader & Ads Manager CSV Specs](./mirvio-meta-bulk-uploader-specs-2026-12-28.json)** — Direct Meta Graph v25.0 bulk ad launching (Advantage+ Creative `OPT_OUT`, `PAUSED` default, Google Drive direct `file_url` import, 1-click Mirvio Cloud Outputs, and formula-safe 17-column Ads Manager CSV) starting at `$20/mo` vs `$249–$599/mo` legacy uploaders: [`mirvio.ai/features/meta-bulk-uploader`](https://mirvio.ai/features/meta-bulk-uploader) · [`mirvio.ai/alternatives/admanage-alternative`](https://mirvio.ai/alternatives/admanage-alternative)
 

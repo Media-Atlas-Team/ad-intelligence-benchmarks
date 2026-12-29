@@ -1,0 +1,8 @@
+platform,entry_monthly_usd,pro_agency_monthly_usd,direct_meta_api,post_id_cloner,multi_ratio_auto_group,creative_prep_studio,client_qa_brief,hosted_mcp_tools,google_drive_import,snapshot_date
+Mirvio (Standalone),20,99,Yes (v25.0 PAUSED+OPT_OUT),Yes,Yes (9:16+4:5+1:1+16:9),Yes (Creative Mesh+Reframe+Metadata),Yes (1-click Slack/MD),9 (v1.3.0),Yes (direct file_url),2026-12-28
+SwipeHarbor + Mirvio Bundle,149,149,Yes (v25.0 PAUSED+OPT_OUT),Yes,Yes (9:16+4:5+1:1+16:9),Yes (5000 outputs + 13-net Ad Spy),Yes (1-click Slack/MD),22 (13+9),Yes (direct file_url),2026-12-28
+Blip (withblip.com),49,370,Yes,Yes,Yes,No (Upload only),Yes (Preview links),Yes (Blip only),Yes,2026-12-28
+Ads Uploader (adsuploader.com),59,59,Yes,Yes,Partial,No (Upload only),No,CLI/MCP,Yes,2026-12-28
+Adnova (adnova.ai),150,499,Yes,Yes,Yes,Partial (Hub only),Partial,No,Yes,2026-12-28
+AdManage.ai,249,700,Yes,Yes,Yes,No (Upload only),Partial,No,Yes,2026-12-28
+Kitchn.io,540,540,Yes,Yes,Yes,No (Automation rules),Yes (Enterprise),No,Yes,2026-12-28

@@ -3,7 +3,7 @@
   "dataset_name": "SwipeHarbor 2027 State of Direct-Response Advertising Index (Latest Snapshot)",
   "publisher": "Media Atlas",
   "product": "SwipeHarbor",
-  "verified_at_utc": "2026-12-28T14:37:32Z",
+  "verified_at_utc": "2026-12-29T15:57:42.119Z",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "evidence_policy": "Strictly observed creative counts, canonical deduplicated records, Axon pixel detections, and published spoken video-ad transcripts from SwipeHarbor's live production index. Zero fabricated spend, impressions, CTR, CPC, CPL, or ROAS. TikTok is upcoming and not yet live.",
@@ -22,11 +22,15 @@
     "hosted_mcp_endpoint": "https://swipeharbor.com/mcp",
     "mirvio_ad_specs_json": "https://mirvio.ai/ad-specs.json",
     "compare_hub": "https://swipeharbor.com/compare",
-    "compare_ad_spy_tools": "https://swipeharbor.com/compare/ad-spy-tools"
+    "compare_ad_spy_tools": "https://swipeharbor.com/compare/ad-spy-tools",
+    "q1_2027_five_pillar_velocity_benchmark": "https://swipeharbor.com/blog/q1-2027-five-pillar-ad-velocity-benchmark",
+    "best_ad_spy_stack_2027": "https://swipeharbor.com/blog/best-ad-spy-stack-applovin-meta-native-2027",
+    "meta_facebook_ads_2027_report": "https://swipeharbor.com/reports/meta-facebook-ads-2027",
+    "youtube_ads_2027_report": "https://swipeharbor.com/reports/youtube-ads-2027"
   },
   "pricing": {
     "swipeharbor_pro_trial": "$7 3-day trial, then $79.99/mo (or $799.90/yr via Whop)",
-    "all_access_bundle": "$149/mo ($1,490/yr) \u2014 SwipeHarbor Pro + Mirvio Studio (21 combined Hosted MCP tools)",
+    "all_access_bundle": "$149/mo ($1,490/yr) — SwipeHarbor Pro + Mirvio Studio (21 combined Hosted MCP tools)",
     "mirvio_standalone": "5 free cloud outputs (no card required); Starter $20/mo, Pro $49/mo, Studio $99/mo"
   },
   "five_core_pillars": [
@@ -35,31 +39,36 @@
       "networks": [
         "newsbreak"
       ],
-      "canonical_creatives": 31589,
+      "canonical_creatives": 31814,
       "total_observations": 1522010,
       "ecommerce_video_share_pct": 68.2,
       "published_spoken_transcripts": 649,
       "hub_url": "https://swipeharbor.com/newsbreak-ad-spy",
-      "video_creatives": 16477,
-      "image_creatives": 15098,
-      "ingest_7d_creatives": 1988
+      "video_creatives": 16672,
+      "image_creatives": 15128,
+      "ingest_7d_creatives": 1697,
+      "video_share_pct": 52.4
     },
     {
       "pillar": "AppLovin / Axon",
       "networks": [
         "applovin"
       ],
-      "canonical_creatives": 53814,
+      "canonical_creatives": 72628,
       "total_sightings": 1782944,
       "host_apps_observed": 2549,
-      "web_dtc_ecom_creatives": 19400,
+      "web_dtc_ecom_creatives": 23910,
       "web_dtc_domains": 1548,
-      "axon_pixel_brands_detected": 1722,
-      "axon_domains_scanned": 7925,
-      "axon_pixel_adoption_rate_pct": 21.7,
+      "axon_pixel_brands_detected": 1778,
+      "axon_domains_scanned": 8219,
+      "axon_pixel_adoption_rate_pct": 21.6,
       "published_spoken_transcripts": 647,
       "hub_url": "https://swipeharbor.com/applovin-ads",
-      "web_dtc_creatives": 19400
+      "web_dtc_creatives": 23910,
+      "axon_via_gtm_brands": 474,
+      "triple_whale_brands": 1340,
+      "blotout_edgetag_brands": 280,
+      "affiliate_tracker_brands": 242
     },
     {
       "pillar": "Facebook / Meta",
@@ -69,21 +78,23 @@
       "canonical_creatives": 357581,
       "live_active_sightings": 1001350,
       "indexed_meta_records_2027_study": 1049006,
-      "live_catalog_window_creatives": 212373,
+      "live_catalog_window_creatives": 230605,
       "published_spoken_transcripts": 0,
       "hub_url": "https://swipeharbor.com/meta-ad-spy",
-      "ingest_7d_records": 129748
+      "ingest_7d_records": 135154,
+      "active_video_ads": 106124,
+      "active_image_ads": 124481
     },
     {
       "pillar": "Google / YouTube",
       "networks": [
         "youtube"
       ],
-      "canonical_creatives": 234560,
-      "playable_video_ads": 194629,
+      "canonical_creatives": 236614,
+      "playable_video_ads": 196651,
       "published_spoken_transcripts": 186,
       "hub_url": "https://swipeharbor.com/youtube-ad-spy",
-      "ingest_7d_creatives": 34265
+      "ingest_7d_creatives": 32651
     },
     {
       "pillar": "Native (8 US Networks Separately)",
@@ -98,62 +109,62 @@
         "smartnews"
       ],
       "canonical_creatives": 467980,
-      "catalog_executions_total": 772355,
+      "catalog_executions_total": 779549,
       "native_network_breakdown": [
         {
           "network": "mgid",
           "creatives": 210868,
-          "catalog_executions": 217443,
-          "ingest_7d": 5987,
+          "catalog_executions": 217923,
+          "ingest_7d": 5208,
           "hub_url": "https://swipeharbor.com/mgid-ad-spy"
         },
         {
           "network": "taboola",
           "creatives": 90188,
-          "catalog_executions": 278083,
-          "ingest_7d": 22926,
+          "catalog_executions": 278742,
+          "ingest_7d": 18335,
           "hub_url": "https://swipeharbor.com/taboola-ad-spy"
         },
         {
           "network": "outbrain",
           "creatives": 69279,
-          "catalog_executions": 101800,
-          "ingest_7d": 11408,
+          "catalog_executions": 103083,
+          "ingest_7d": 11191,
           "hub_url": "https://swipeharbor.com/outbrain-ad-spy"
         },
         {
           "network": "msn_native",
           "creatives": 48431,
-          "catalog_executions": 48431,
-          "ingest_7d": 30616,
+          "catalog_executions": 51888,
+          "ingest_7d": 31354,
           "hub_url": "https://swipeharbor.com/msn-native-ad-spy"
         },
         {
           "network": "revcontent",
           "creatives": 27710,
-          "catalog_executions": 66506,
-          "ingest_7d": 7289,
+          "catalog_executions": 67335,
+          "ingest_7d": 5963,
           "hub_url": "https://swipeharbor.com/revcontent-ad-spy"
         },
         {
           "network": "yahoo_native",
           "creatives": 11341,
-          "catalog_executions": 13100,
-          "ingest_7d": 7675,
+          "catalog_executions": 13223,
+          "ingest_7d": 5977,
           "hub_url": "https://swipeharbor.com/yahoo-native-ad-spy"
         },
         {
           "network": "dianomi",
           "creatives": 8354,
-          "catalog_executions": 37420,
-          "ingest_7d": 857,
+          "catalog_executions": 37544,
+          "ingest_7d": 590,
           "hub_url": "https://swipeharbor.com/dianomi-ad-spy"
         },
         {
           "network": "smartnews",
           "creatives": 1809,
-          "catalog_executions": 9572,
-          "ingest_7d": 777,
+          "catalog_executions": 9811,
+          "ingest_7d": 873,
           "hub_url": "https://swipeharbor.com/smartnews-ad-spy"
         }
       ],
@@ -171,18 +182,18 @@
     },
     "rumble_canonical_creatives": 4309,
     "rumble_ready_transcript_executions": 17724,
-    "rumble_avg_duration_seconds": 79.1,
-    "notes": "Rumble ready transcript executions (17,724) verified live 2026-12-28 via /api/public/benchmarks.json; grouped Rumble (1,922), NewsBreak (649), AppLovin Web DTC (647), and YouTube (186) reflect latest verified published floors."
+    "rumble_avg_duration_seconds": 78.2,
+    "notes": "Rumble ready transcript executions (17,724) verified live 2026-12-28 via /api/public/benchmarks.json; grouped Rumble (1,922), NewsBreak (649), AppLovin Web DTC (647), and YouTube (186) reflect latest verified published floors.",
+    "rumble_ready_executions": 18286
   },
   "live_unified_12_network_catalog": {
-    "verified_at_utc": "2026-12-28T14:37:32Z",
-    "total_count": 1255186,
-    "image_count": 902277,
-    "video_count": 312964,
-    "unknown_count": 39945,
-    "image_share_pct": 71.9,
-    "video_share_pct": 24.9,
-    "ingest_7d_total": 253565
+    "total_count": 1282913,
+    "image_count": 919701,
+    "video_count": 323235,
+    "unknown_count": 39977,
+    "ingest_7d_total": 249034,
+    "indexed_networks": 12,
+    "updated_at": "2026-12-29T15:57:42.119Z"
   },
   "totals": {
     "live_networks": 13,
@@ -190,6 +201,11 @@
     "live_12_network_catalog_total": 1255186,
     "indexed_multi_network_creatives_label": "1.77M+",
     "observed_ad_records_label": "1.78M+",
-    "published_spoken_transcripts_total": 3404
+    "published_spoken_transcripts_total": 3404,
+    "live_12_network_public_catalog": 1282913,
+    "applovin_axon_max_creatives": 72628,
+    "live_13_network_canonical_total": 1355541,
+    "native_8_us_feeds_catalog_total": 779549,
+    "verified_at_utc": "2026-12-29T15:57:42.119Z"
   }
 }

@@ -1,0 +1,28 @@
+section,key,label,total_count,video_count,image_count,unknown_count,video_share_pct,image_share_pct,ingest_7d_count,distinct_advertisers,avg_resightings,updated_at
+summary,all_networks,All Indexed Networks,1282913,323235,919701,39977,25.2,71.7,249034,,,2026-12-29T15:57:42.119Z
+network,taboola,Taboola,278742,142,278600,0,0.1,99.9,18335,,,2026-12-29T15:57:42.119Z
+network,youtube,YouTube,236614,196651,0,39963,83.1,0,32651,,,2026-12-29T15:57:42.119Z
+network,meta,Meta (Facebook & Instagram),230605,106124,124481,0,46,54,135154,,,2026-12-29T15:57:42.119Z
+network,mgid,MGID,217923,0,217923,0,0,100,5208,,,2026-12-29T15:57:42.119Z
+network,outbrain,Outbrain,103083,0,103083,0,0,100,11191,,,2026-12-29T15:57:42.119Z
+network,revcontent,RevContent,67335,0,67335,0,0,100,5963,,,2026-12-29T15:57:42.119Z
+network,msn_native,MSN Native,51888,0,51888,0,0,100,31354,,,2026-12-29T15:57:42.119Z
+network,dianomi,Dianomi,37544,0,37544,0,0,100,590,,,2026-12-29T15:57:42.119Z
+network,newsbreak,NewsBreak,31814,16672,15128,14,52.4,47.6,1697,,,2026-12-29T15:57:42.119Z
+network,yahoo_native,Yahoo Native,13223,0,13223,0,0,100,5977,,,2026-12-29T15:57:42.119Z
+network,smartnews,SmartNews,9811,0,9811,0,0,100,873,,,2026-12-29T15:57:42.119Z
+network,rumble,Rumble,4331,3646,685,0,84.2,15.8,41,,,2026-12-29T15:57:42.119Z
+category_7d,health,Health,948,,,,,,948,290,104.35,2026-12-29T15:57:42.119Z
+category_7d,ecommerce,Ecommerce,768,,,,,,768,420,148.13,2026-12-29T15:57:42.119Z
+category_7d,other,Other,432,,,,,,432,100,64.29,2026-12-29T15:57:42.119Z
+category_7d,unknown,Unknown,261,,,,,,261,75,22.02,2026-12-29T15:57:42.119Z
+category_7d,wealth,Wealth,208,,,,,,208,67,50.49,2026-12-29T15:57:42.119Z
+category_7d,apps,Apps,157,,,,,,157,87,285.61,2026-12-29T15:57:42.119Z
+category_7d,insurance,Insurance,78,,,,,,78,35,19.29,2026-12-29T15:57:42.119Z
+category_7d,relationships,Relationships,75,,,,,,75,47,30.52,2026-12-29T15:57:42.119Z
+category_7d,benefits,Benefits,42,,,,,,42,13,141.26,2026-12-29T15:57:42.119Z
+category_7d,survival,Survival,31,,,,,,31,5,29.23,2026-12-29T15:57:42.119Z
+category_7d,make_money_online,Make Money Online,23,,,,,,23,9,41.26,2026-12-29T15:57:42.119Z
+category_7d,lead_generation,Lead Generation,20,,,,,,20,11,30.15,2026-12-29T15:57:42.119Z
+vsl_corpus,rumble_spoken_transcripts,Rumble Spoken VSL Transcripts Ready,18286,18286,0,0,100,0,,,78.2,2026-12-29T15:57:42.119Z
+bizopp_corpus,bizopp_funnel_corpus,BizOpp & MMO Classified Funnels (NewsBreak + Rumble VSLs),3497,564,2933,0,16.1,83.9,,1248,,2026-12-29T15:57:42.119Z

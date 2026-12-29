@@ -33,7 +33,11 @@ Every dataset is published in both machine-readable **JSON** and flat **CSV** wi
 
 ### Direct Raw URLs (Copy-Paste for Scripts, Notebooks & AI Agents)
 
-- **Latest 5-Pillar Live Index (`2026-12-28T14:37:32Z`):**
+- **Latest 5-Pillar Live Index (`2026-12-29T15:57:42.119Z` — `1,355,541` Live 13-Network Canonical Creatives):**
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/benchmarks-2026-12-29.json`
+  - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/network-catalog-benchmarks-2026-12-29.csv`
+  - Q1 2027 5-Pillar Velocity Benchmark: `https://swipeharbor.com/blog/q1-2027-five-pillar-ad-velocity-benchmark`
+- **Previous Snapshot (`2026-12-28T14:37:32Z`):**
   - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.json`
   - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.csv`
   - `https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/benchmarks-2026-12-28.json`

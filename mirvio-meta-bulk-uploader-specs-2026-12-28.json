@@ -1,31 +1,46 @@
 {
-  "schemaVersion": "2026-12-28.v1",
+  "schemaVersion": "2026-12-28.v2",
   "updatedAt": "2026-12-28",
   "source": "Mirvio by Media Atlas",
   "canonicalUrl": "https://mirvio.ai/features/meta-bulk-uploader",
-  "citation": "Source: Mirvio Meta Marketing API v25.0 Bulk Uploader & Ads Manager CSV Reference by Media Atlas (https://mirvio.ai/features/meta-bulk-uploader, verified 2026-12-28).",
+  "citation": "Source: Mirvio Meta Marketing API v25.0 Bulk Uploader, Post ID Cloner & Hosted MCP v1.3.0 Reference by Media Atlas (https://mirvio.ai/features/meta-bulk-uploader, verified 2026-12-28).",
   "metaBulkUploader": {
     "apiVersion": "v25.0",
     "launchModes": [
       "Direct Meta Marketing API v25.0 (System User Token day-1 or Facebook Login OAuth)",
-      "Formula-safe RFC-4180 17-column Meta Ads Manager Bulk CSV Export"
+      "Post ID / Dark-Post Social-Proof Cloner (POST /api/meta/clone-post-id)",
+      "Multi-Ratio Placement Auto-Grouper (9:16 + 4:5 + 1:1 + 16:9 concept stem packs)",
+      "Formula-safe RFC-4180 17-column Meta Ads Manager Bulk CSV Export",
+      "1-Click Agency Client QA & Launch Sign-Off Sheet (.md / Slack / Notion)"
     ],
     "defaultAdStatus": "PAUSED",
     "advantagePlusCreativeDefault": "OPT_OUT (standard_enhancements disabled by default)",
     "supportedInputSources": [
       "Local batch uploads (MP4/MOV/JPG/PNG/WebP with local 4:5, 9:16, 1:1, 16:9 & odd H.264 dimension validator)",
-      "1-click Load Recent Mirvio Cloud Outputs (Creative Mesh / Video Masher / Reframe / Metadata Replacer)",
+      "1-click Load Recent Mirvio Cloud Outputs + direct handoff from Creative Mesh, Smart Reframe, Metadata Replacer, Video Compress, Video Join, and Video Masher",
       "Google Drive share-link direct file_url import into POST /act_{id}/advideos"
     ],
-    "copyMatrix": "Up to 5 Primary Texts x 5 Headlines x 3 Descriptions with dynamic UTM parameters & Ad Naming Manifest",
+    "copyMatrix": "Up to 5 Primary Texts x 5 Headlines x 3 Descriptions with dynamic UTM parameters, Ad Naming Manifest & Client QA Brief",
+    "hostedMcp": {
+      "version": "1.3.0",
+      "mirvioToolCount": 9,
+      "swipeharborToolCount": 13,
+      "combinedBundleToolCount": 22,
+      "metaBulkBatchTool": "prepare_meta_bulk_batch",
+      "serverCardUrl": "https://mirvio.ai/.well-known/mcp/server-card.json"
+    },
     "pricingComparisonUsdMonthly": {
       "mirvioStarter": 20,
       "mirvioPro": 49,
       "mirvioStudio": 99,
       "allAccessBundleWithSwipeHarborPro": 149,
+      "blipStarterToAgency": "49-370",
+      "adsUploaderFlat": 59,
+      "adnovaPlusToPro": "150-499",
       "admanageAiStarter": 249,
       "admanageAiPro": 499,
-      "admanageAiAgency": 599
+      "admanageAiAgency": 599,
+      "kitchnIoEnterpriseEur": 499
     },
     "creatorPromoCode": {
       "code": "CREATOR20",
@@ -46,10 +61,14 @@
     "mirvioAdSpecsJson": "https://mirvio.ai/ad-specs.json",
     "mirvioMcp": "https://mirvio.ai/mcp",
     "mirvioBundle": "https://mirvio.ai/bundle",
+    "mirvioVsAdmanage": "https://mirvio.ai/alternatives/admanage-alternative",
+    "mirvioVsBlip": "https://mirvio.ai/alternatives/blip-alternative",
+    "mirvioVsAdsUploader": "https://mirvio.ai/alternatives/ads-uploader-alternative",
+    "mirvioVsAdnova": "https://mirvio.ai/alternatives/adnova-alternative",
+    "mirvioVsKitchnIo": "https://mirvio.ai/alternatives/kitchn-io-alternative",
     "swipeharborBundle": "https://swipeharbor.com/bundle",
     "swipeharborBrandLookup": "https://swipeharbor.com/brand-ad-lookup",
-    "swipeharborHomeServicesReport": "https://swipeharbor.com/reports/window-replacement-home-services-ads-2027",
-    "swipeharborGlp1Report": "https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027",
-    "swipeharborMcp": "https://swipeharbor.com/mcp"
+    "homeServices2027Report": "https://swipeharbor.com/reports/window-replacement-home-services-ads-2027",
+    "glp12027Report": "https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027"
   }
 }

@@ -1,0 +1,18 @@
+{
+  "schema_version": "2027.1",
+  "license": "CC-BY-4.0",
+  "publisher": "SwipeHarbor / Media Atlas",
+  "canonical_report_url": "https://swipeharbor.com/reports/youtube-ads-2027",
+  "observed_at": "2026-12-28T23:55:00Z",
+  "methodology": "Direct production SQL census of SwipeHarbor YouTube ad archive (235,515 live canonical YouTube creatives / 235,595 executions). Zero estimated spend or CPMs.",
+  "summary": {
+    "live_youtube_creatives": 235515,
+    "youtube_executions": 235595,
+    "with_resolved_offer_domain": 230508,
+    "offer_domain_coverage_pct": 97.84,
+    "vsl_funnels": 2417,
+    "quiz_funnels": 10121,
+    "advertorial_funnels": 441,
+    "published_spoken_transcripts": 186
+  }
+}

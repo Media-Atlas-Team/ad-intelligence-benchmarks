@@ -1,0 +1,249 @@
+{
+  "schema_version": "2027.1",
+  "license": "CC-BY-4.0",
+  "publisher": "SwipeHarbor / Media Atlas",
+  "canonical_report_url": "https://swipeharbor.com/reports/affiliate-funnels-2027",
+  "companion_production_suite_url": "https://mirvio.ai/features/video-editor",
+  "observed_at": "2026-12-29T05:31:00Z",
+  "methodology": "Direct production SQL census over SwipeHarbor adspy_executions across 11 multi-network feeds (plus NewsBreak 31,744 creative index records and AppLovin/Axon across all 13 live networks). Zero estimated spend, impressions, or fabricated ROAS.",
+  "summary": {
+    "total_executions_11_networks": 2207785,
+    "newsbreak_creative_index_records": 31744,
+    "unique_offer_domains": 44619,
+    "unique_lander_bridge_domains": 6402,
+    "rows_with_resolved_lander_bridge": 147164,
+    "explicit_affiliate_hop_ads": 68713,
+    "advertorial_funnels": 104559,
+    "quiz_funnels": 60006,
+    "vsl_funnels": 13777,
+    "ecommerce_funnels": 255917,
+    "lead_form_funnels": 70551,
+    "tracked_affiliate_ecosystems": [
+      "ClickBank",
+      "BuyGoods",
+      "MaxWeb",
+      "Digistore24",
+      "CartPanda",
+      "Hotmart",
+      "Kiwify",
+      "Everflow",
+      "RedTrack/Voluum/ClickFlare/BeMob/Binom/Skro",
+      "MaxBounty/ClickDealer/Perform[cb]/A4D/Offer18 & Pay-Per-Call (Ringba/Invoca)"
+    ]
+  },
+  "by_network": [
+    {
+      "network": "meta",
+      "total_executions": 1156705,
+      "with_offer_domain": 1056560,
+      "affiliate_hop_ads": 22851,
+      "affiliate_hop_pct": 1.98,
+      "advertorials": 7525,
+      "vsls": 5896,
+      "quizzes": 33033
+    },
+    {
+      "network": "taboola",
+      "total_executions": 278523,
+      "with_offer_domain": 278202,
+      "affiliate_hop_ads": 6967,
+      "affiliate_hop_pct": 2.5,
+      "advertorials": 41817,
+      "vsls": 3904,
+      "quizzes": 7554
+    },
+    {
+      "network": "youtube",
+      "total_executions": 235595,
+      "with_offer_domain": 230508,
+      "affiliate_hop_ads": 141,
+      "affiliate_hop_pct": 0.06,
+      "advertorials": 441,
+      "vsls": 2417,
+      "quizzes": 10121
+    },
+    {
+      "network": "mgid",
+      "total_executions": 217790,
+      "with_offer_domain": 215683,
+      "affiliate_hop_ads": 2349,
+      "affiliate_hop_pct": 1.08,
+      "advertorials": 21347,
+      "vsls": 2,
+      "quizzes": 1770
+    },
+    {
+      "network": "outbrain",
+      "total_executions": 102362,
+      "with_offer_domain": 100946,
+      "affiliate_hop_ads": 7507,
+      "affiliate_hop_pct": 7.33,
+      "advertorials": 7031,
+      "vsls": 137,
+      "quizzes": 1571
+    },
+    {
+      "network": "revcontent",
+      "total_executions": 67024,
+      "with_offer_domain": 67024,
+      "affiliate_hop_ads": 13892,
+      "affiliate_hop_pct": 20.73,
+      "advertorials": 3739,
+      "vsls": 323,
+      "quizzes": 950
+    },
+    {
+      "network": "msn_native",
+      "total_executions": 50332,
+      "with_offer_domain": 50183,
+      "affiliate_hop_ads": 649,
+      "affiliate_hop_pct": 1.29,
+      "advertorials": 10582,
+      "vsls": 152,
+      "quizzes": 1566
+    },
+    {
+      "network": "rumble",
+      "total_executions": 37599,
+      "with_offer_domain": 36492,
+      "affiliate_hop_ads": 8141,
+      "affiliate_hop_pct": 21.65,
+      "advertorials": 6550,
+      "vsls": 490,
+      "quizzes": 649
+    },
+    {
+      "network": "dianomi",
+      "total_executions": 37544,
+      "with_offer_domain": 36610,
+      "affiliate_hop_ads": 0,
+      "affiliate_hop_pct": 0,
+      "advertorials": 2677,
+      "vsls": 0,
+      "quizzes": 916
+    },
+    {
+      "network": "yahoo_native",
+      "total_executions": 13179,
+      "with_offer_domain": 13137,
+      "affiliate_hop_ads": 4921,
+      "affiliate_hop_pct": 37.34,
+      "advertorials": 2084,
+      "vsls": 279,
+      "quizzes": 1141
+    },
+    {
+      "network": "smartnews",
+      "total_executions": 9724,
+      "with_offer_domain": 9724,
+      "affiliate_hop_ads": 1295,
+      "affiliate_hop_pct": 13.32,
+      "advertorials": 671,
+      "vsls": 14,
+      "quizzes": 185
+    }
+  ],
+  "top_cross_network_lander_bridges": [
+    {
+      "lander_domain": "ploynest.com",
+      "ads": 8720,
+      "networks": [
+        "dianomi",
+        "mgid",
+        "msn_native",
+        "outbrain",
+        "revcontent",
+        "smartnews",
+        "taboola",
+        "yahoo_native"
+      ]
+    },
+    {
+      "lander_domain": "wellnessgaze.com",
+      "ads": 3483,
+      "networks": [
+        "revcontent"
+      ]
+    },
+    {
+      "lander_domain": "comparisons.org",
+      "ads": 3276,
+      "networks": [
+        "mgid",
+        "msn_native",
+        "outbrain",
+        "revcontent",
+        "smartnews",
+        "taboola",
+        "yahoo_native"
+      ]
+    },
+    {
+      "lander_domain": "asiavibe.com",
+      "ads": 2508,
+      "networks": [
+        "outbrain",
+        "taboola",
+        "yahoo_native"
+      ]
+    },
+    {
+      "lander_domain": "blavity.com",
+      "ads": 2161,
+      "networks": [
+        "msn_native",
+        "outbrain",
+        "taboola",
+        "yahoo_native"
+      ]
+    },
+    {
+      "lander_domain": "silverpenny.co",
+      "ads": 1925,
+      "networks": [
+        "mgid",
+        "msn_native",
+        "outbrain",
+        "revcontent",
+        "smartnews",
+        "taboola",
+        "yahoo_native"
+      ]
+    },
+    {
+      "lander_domain": "toptrendinggadgetsdaily.com",
+      "ads": 1839,
+      "networks": [
+        "outbrain",
+        "revcontent",
+        "taboola",
+        "yahoo_native"
+      ]
+    },
+    {
+      "lander_domain": "profitablenews.com",
+      "ads": 1808,
+      "networks": [
+        "dianomi"
+      ]
+    },
+    {
+      "lander_domain": "buygoods.com",
+      "ads": 1473,
+      "networks": [
+        "rumble"
+      ]
+    },
+    {
+      "lander_domain": "top101lifehacks.com",
+      "ads": 1390,
+      "networks": [
+        "mgid",
+        "outbrain",
+        "revcontent",
+        "taboola",
+        "yahoo_native"
+      ]
+    }
+  ]
+}

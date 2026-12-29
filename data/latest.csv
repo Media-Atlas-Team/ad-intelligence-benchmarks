@@ -1,14 +1,14 @@
-verified_at_utc,pillar,network,canonical_creatives,published_spoken_transcripts,notes,hub_url
-2026-12-29T15:57:42.119Z,NewsBreak,newsbreak,31814,649,16672 video (52.4%) / 15128 image (+1697 7d),https://swipeharbor.com/newsbreak-ad-spy
-2026-12-29T15:57:42.119Z,AppLovin / Axon,applovin,72628,647,23910 Web DTC creatives; 1778 Axon pixel brands across 8219 scanned domains (21.7%; 474 via GTM),https://swipeharbor.com/applovin-ads
-2026-12-29T15:57:42.119Z,Facebook / Meta,meta,230605,0,Active canonical Meta creatives (106124 video / 124481 image; +135154 7d),https://swipeharbor.com/meta-ad-spy
-2026-12-29T15:57:42.119Z,Google / YouTube,youtube,236614,186,196651 playable YouTube video ads (83.1%; +32651 7d),https://swipeharbor.com/youtube-ad-spy
-2026-12-29T15:57:42.119Z,Native,taboola,278742,0,Taboola US native catalog (+18335 7d),https://swipeharbor.com/taboola-ad-spy
-2026-12-29T15:57:42.119Z,Native,mgid,217923,0,MGID US native catalog (+5208 7d),https://swipeharbor.com/mgid-ad-spy
-2026-12-29T15:57:42.119Z,Native,outbrain,103083,0,Outbrain / Teads US native catalog (+11191 7d),https://swipeharbor.com/outbrain-ad-spy
-2026-12-29T15:57:42.119Z,Native,revcontent,67335,0,RevContent US native catalog (+5963 7d),https://swipeharbor.com/revcontent-ad-spy
-2026-12-29T15:57:42.119Z,Native,msn_native,51888,0,MSN Native US catalog (+31354 7d),https://swipeharbor.com/msn-native-ad-spy
-2026-12-29T15:57:42.119Z,Native,dianomi,37544,0,Dianomi US finance native catalog (+590 7d),https://swipeharbor.com/dianomi-ad-spy
-2026-12-29T15:57:42.119Z,Native,yahoo_native,13223,0,Yahoo Native US catalog (+5977 7d),https://swipeharbor.com/yahoo-native-ad-spy
-2026-12-29T15:57:42.119Z,Native,smartnews,9811,0,SmartNews US mobile native catalog (+873 7d),https://swipeharbor.com/smartnews-ad-spy
-2026-12-29T15:57:42.119Z,Spoken Video / VSL,rumble,4331,18286,Rumble video ads only (18286 ready spoken transcripts; 78.2s avg),https://swipeharbor.com/vsl
+verified_at_utc,pillar,network,indexed_ads,share_pct,notes,hub_url
+2026-12-29T22:52:00Z,Native,taboola,278837,20.52,142 video / 278695 image,https://swipeharbor.com/taboola-ad-spy
+2026-12-29T22:52:00Z,Google / YouTube,youtube,237151,17.45,197176 video,https://swipeharbor.com/youtube-ad-spy
+2026-12-29T22:52:00Z,Facebook / Meta,meta,230330,16.95,+18404 new in 24h,https://swipeharbor.com/meta-ad-spy
+2026-12-29T22:52:00Z,Native,mgid,217961,16.04,MGID US native catalog,https://swipeharbor.com/mgid-ad-spy
+2026-12-29T22:52:00Z,Native,outbrain,103421,7.61,Outbrain / Teads US native catalog,https://swipeharbor.com/outbrain-ad-spy
+2026-12-29T22:52:00Z,AppLovin / Axon,applovin,74060,5.45,+5805 new in 24h,https://swipeharbor.com/applovin-ads
+2026-12-29T22:52:00Z,Native,revcontent,67403,4.96,RevContent US native catalog,https://swipeharbor.com/revcontent-ad-spy
+2026-12-29T22:52:00Z,Native,msn_native,52947,3.90,+3282 new today,https://swipeharbor.com/msn-native-ad-spy
+2026-12-29T22:52:00Z,Native,dianomi,37544,2.76,Dianomi US finance native catalog,https://swipeharbor.com/dianomi-ad-spy
+2026-12-29T22:52:00Z,NewsBreak,newsbreak,31942,2.35,16746 video / 15182 image,https://swipeharbor.com/newsbreak-ad-spy
+2026-12-29T22:52:00Z,Native,yahoo_native,13271,0.98,Yahoo Native US catalog,https://swipeharbor.com/yahoo-native-ad-spy
+2026-12-29T22:52:00Z,Native,smartnews,9876,0.73,SmartNews US mobile native catalog,https://swipeharbor.com/smartnews-ad-spy
+2026-12-29T22:52:00Z,Spoken Video / VSL,rumble,4331,0.32,3646 video / 685 image; spoken VSL transcripts,https://swipeharbor.com/vsl

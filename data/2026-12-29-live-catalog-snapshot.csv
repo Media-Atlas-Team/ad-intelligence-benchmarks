@@ -1,0 +1,14 @@
+observed_at_utc,rank,network,label,channel,indexed_ads,share_pct,video_ads,image_ads,new_24h,notes,license,hub_url
+2026-12-29T22:52:00Z,1,taboola,Taboola,native,278837,20.52,142,278695,,142 video / 278695 image,CC-BY-4.0,https://swipeharbor.com/taboola-ad-spy
+2026-12-29T22:52:00Z,2,youtube,YouTube,video,237151,17.45,197176,,,197176 video,CC-BY-4.0,https://swipeharbor.com/youtube-ad-spy
+2026-12-29T22:52:00Z,3,meta,Meta (Facebook & Instagram),social,230330,16.95,,,18404,+18404 new in 24h,CC-BY-4.0,https://swipeharbor.com/meta-ad-spy
+2026-12-29T22:52:00Z,4,mgid,MGID,native,217961,16.04,,,,US native feed,CC-BY-4.0,https://swipeharbor.com/mgid-ad-spy
+2026-12-29T22:52:00Z,5,outbrain,Outbrain / Teads,native,103421,7.61,,,,US native feed,CC-BY-4.0,https://swipeharbor.com/outbrain-ad-spy
+2026-12-29T22:52:00Z,6,applovin,AppLovin / Axon,in_app_mobile,74060,5.45,,,5805,+5805 new in 24h,CC-BY-4.0,https://swipeharbor.com/applovin-ads
+2026-12-29T22:52:00Z,7,revcontent,RevContent,native,67403,4.96,,,,US native feed,CC-BY-4.0,https://swipeharbor.com/revcontent-ad-spy
+2026-12-29T22:52:00Z,8,msn_native,MSN Native,native,52947,3.90,,,3282,+3282 new today,CC-BY-4.0,https://swipeharbor.com/msn-native-ad-spy
+2026-12-29T22:52:00Z,9,dianomi,Dianomi,native,37544,2.76,,,,US finance native feed,CC-BY-4.0,https://swipeharbor.com/dianomi-ad-spy
+2026-12-29T22:52:00Z,10,newsbreak,NewsBreak,native,31942,2.35,16746,15182,,16746 video / 15182 image,CC-BY-4.0,https://swipeharbor.com/newsbreak-ad-spy
+2026-12-29T22:52:00Z,11,yahoo_native,Yahoo Native,native,13271,0.98,,,,US native feed,CC-BY-4.0,https://swipeharbor.com/yahoo-native-ad-spy
+2026-12-29T22:52:00Z,12,smartnews,SmartNews,native,9876,0.73,,,,US mobile native feed,CC-BY-4.0,https://swipeharbor.com/smartnews-ad-spy
+2026-12-29T22:52:00Z,13,rumble,Rumble,video,4331,0.32,3646,685,,3646 video / 685 image; spoken VSL transcripts,CC-BY-4.0,https://swipeharbor.com/vsl

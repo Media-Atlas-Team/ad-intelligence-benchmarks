@@ -16,18 +16,19 @@
     "axon-ads",
     "facebook-ads",
     "meta-ads",
+    "meta-bulk-uploader",
     "youtube-ads",
     "native-ads",
     "newsbreak-ads",
     "teads-ads",
     "video-ads",
     "vsl",
-    "shopify-spy",
+    "debt-relief-ads",
     "competitive-intelligence",
     "market-trends",
     "benchmarks",
     "ad-specs"
   ],
-  "subtitle": "1,139,091+ canonical ads across 13 live networks (52,196+ AppLovin/Axon, 357,581+ Meta, 232,105+ YouTube, 31,389+ NewsBreak, 461,512+ across 8 separate Native feeds) & 3,348+ 4-network spoken video transcripts (Dec 26, 2026)",
-  "description": "Public, PII-free empirical ad-intelligence benchmark datasets maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Verified Dec 26, 2026 live Neon snapshot covering 1,139,091 canonical ads across 13 live networks and all 5 core direct-response pillars: AppLovin/Axon (52,196 creatives, 17,044 Web DTC across 1,246 domains, 21.8% Axon pixel adoption across 7,852 scanned domains), Facebook/Meta (357,581 canonical creatives, 1,001,350 live active sightings), Google/YouTube (232,105 creatives, 192,199 playable video ads), NewsBreak (31,389 creatives, 1,522,010 observations), 8 separate US Native feeds (461,512 canonical creatives / 756,537 catalog executions across MGID, Taboola, Outbrain/Teads, MSN Native, RevContent, Yahoo Native, Dianomi, SmartNews), and 3,348 published spoken video transcripts across 4 networks (Rumble 1,866, NewsBreak 649, AppLovin 647, YouTube 186). All counts are strictly observed; no fabricated spend or ROAS claims.\n\nCanonical hubs & free tools: https://swipeharbor.com/state-of-direct-response-ads-2027 · https://swipeharbor.com/tools/applovin-axon-checker · https://swipeharbor.com/brand-ad-lookup · https://swipeharbor.com/applovin-ads · https://swipeharbor.com/insurance-ads · https://swipeharbor.com/vsl · https://mirvio.ai/ad-specs.json"
+  "subtitle": "1,180,000+ canonical ads (1.77M+ indexed) across 13 live networks incl. 388,846 Meta creatives (burner pages & Andromeda variants), 186,507 Finance/Debt/Tax ads, 53,814 AppLovin/Axon & 3,404 spoken transcripts (Dec 28, 2026)",
+  "description": "Public, PII-free empirical ad-intelligence benchmark datasets maintained by Media Atlas (SwipeHarbor + Mirvio, contact@mediaatl.as). Verified Dec 28, 2026 live Neon snapshot covering 13 live networks and all 5 core direct-response pillars: Facebook/Meta (388,846 live visible canonical creatives, 1,142,154 raw sightings, 45,652 distinct pages, 49.0% exact ad-set dupes, 8.9% cross-page burner networks, 38.1x visual-over-copy Andromeda multiplication), Debt/Tax/Finance (186,507 ads across 12 networks), AppLovin/Axon (53,814 creatives, 19,400 Web DTC across 1,548 domains), Google/YouTube (234,560 creatives), NewsBreak (31,589 creatives, 1,522,010+ observations), 8 separate US Native feeds (467,980 canonical creatives / 772,355 catalog executions), 3,404 published spoken video transcripts across 4 networks, plus Mirvio 2027 Meta Bulk Uploader & 13-placement video ad specs. All counts are strictly observed; no fabricated spend or ROAS claims.\n\nCanonical hubs & open JSON APIs: https://swipeharbor.com/reports/meta-facebook-ads-2027 · https://swipeharbor.com/reports/debt-relief-tax-relief-finance-ads-2027 · https://swipeharbor.com/api/public/benchmarks/2027 · https://swipeharbor.com/ai-facts.json · https://mirvio.ai/ai-facts.json · https://mirvio.ai/meta-bulk-uploader-benchmark-2027.json · https://mirvio.ai/ad-specs.json"
 }

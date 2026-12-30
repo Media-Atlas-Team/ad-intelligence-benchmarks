@@ -2,39 +2,40 @@
 
 Aggregated, PII-free empirical **ad intelligence benchmarks across 13 live ad networks** published under **CC-BY-4.0** from [SwipeHarbor](https://swipeharbor.com/)'s live production index.
 
-- **Verified Live Catalog Total:** **`1,359,074` indexed ads** across **13 active networks** (~**`32,396`** net-new ads in the last 24h)
-- **Observed Production DB Snapshot Timestamp:** `2026-12-29T22:52:00Z`
+- **Verified Live Catalog Total:** **`1,395,208` indexed ads** across **13 active networks** (**`+36,134`** net-new creatives vs. Dec 29)
+- **Observed Production DB Snapshot Timestamp:** `2026-12-30T12:35:26Z`
 - **License:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) (free to cite, chart, quote, or ingest into research & AI pipelines with attribution)
 
-> **Evidence Boundary (Fail-Closed Observation Policy):** Every count in this repository is strictly observed directly from SwipeHarbor's live production database. SwipeHarbor never estimates or fabricates advertiser spend, impressions, CTR, CPC, CPL, conversions, or ROAS.
+> **Evidence Boundary (Fail-Closed Observation Policy):** Every count in this repository is strictly observed directly from SwipeHarbor's live production database. SwipeHarbor never estimates or fabricates advertiser spend, impressions, CTR, CPC, CPL, conversions, or ROAS. Spoken VSL transcripts (`19,373` ready executions, `78.5s` avg) apply to **Rumble video ads only**.
 
 ---
 
-## Live 13-Network Catalog Snapshot (`2026-12-29T22:52:00Z`)
+## Live 13-Network Catalog Snapshot (`2026-12-30T12:35:26Z`)
 
-Direct machine-readable downloads for the Dec 29, 2026 snapshot:
-- **JSON:** [`data/2026-12-29-live-catalog-snapshot.json`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/2026-12-29-live-catalog-snapshot.json)
-- **CSV:** [`data/2026-12-29-live-catalog-snapshot.csv`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/2026-12-29-live-catalog-snapshot.csv)
+Direct machine-readable downloads for the Dec 30, 2026 snapshot:
+- **JSON:** [`data/2026-12-30-live-catalog-snapshot.json`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/2026-12-30-live-catalog-snapshot.json) · [`benchmarks-2026-12-30.json`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/benchmarks-2026-12-30.json)
+- **CSV:** [`data/2026-12-30-live-catalog-snapshot.csv`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/2026-12-30-live-catalog-snapshot.csv) · [`network-catalog-benchmarks-2026-12-30.csv`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/network-catalog-benchmarks-2026-12-30.csv)
 - **Latest Aliases:** [`data/latest.json`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.json) · [`data/latest.csv`](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/data/latest.csv)
+- **Dec 30 Companion Analysis:** [Jan 2027 Ad Creative Reset: 5-Pillar Live Data (`1.39M+` Ads)](https://swipeharbor.com/blog/january-2027-ad-creative-reset-5-pillar-benchmark) · [Meta Ad Library vs Google Transparency vs Ad Spy (2027)](https://swipeharbor.com/blog/meta-ad-library-vs-google-transparency-vs-ad-spy-2027)
 
-| Rank | Network | Channel | Indexed Ads (`2026-12-29`) | Share | Format Split / 24h Velocity Notes | Live Hub |
+| Rank | Network | Channel | Indexed Ads (`2026-12-30`) | Share | Format Split / 7d Velocity Notes | Live Hub |
 |---:|---|---|---:|---:|---|---|
-| 1 | **Taboola** | Native | **278,837** | 20.52% | `142` video / `278,695` image | [`/taboola-ad-spy`](https://swipeharbor.com/taboola-ad-spy) |
-| 2 | **YouTube** | Video | **237,151** | 17.45% | `197,176` video | [`/youtube-ad-spy`](https://swipeharbor.com/youtube-ad-spy) |
-| 3 | **Meta (Facebook & Instagram)** | Social | **230,330** | 16.95% | `+18,404` new in 24h | [`/meta-ad-spy`](https://swipeharbor.com/meta-ad-spy) |
-| 4 | **MGID** | Native | **217,961** | 16.04% | US native feed | [`/mgid-ad-spy`](https://swipeharbor.com/mgid-ad-spy) |
-| 5 | **Outbrain / Teads** | Native | **103,421** | 7.61% | US native feed | [`/outbrain-ad-spy`](https://swipeharbor.com/outbrain-ad-spy) |
-| 6 | **AppLovin / Axon** | In-App Mobile | **74,060** | 5.45% | `+5,805` new in 24h | [`/applovin-ads`](https://swipeharbor.com/applovin-ads) |
-| 7 | **RevContent** | Native | **67,403** | 4.96% | US native feed | [`/revcontent-ad-spy`](https://swipeharbor.com/revcontent-ad-spy) |
-| 8 | **MSN Native** | Native | **52,947** | 3.90% | `+3,282` new today | [`/msn-native-ad-spy`](https://swipeharbor.com/msn-native-ad-spy) |
-| 9 | **Dianomi** | Native | **37,544** | 2.76% | US finance native feed | [`/dianomi-ad-spy`](https://swipeharbor.com/dianomi-ad-spy) |
-| 10 | **NewsBreak** | Native | **31,942** | 2.35% | `16,746` video / `15,182` image | [`/newsbreak-ad-spy`](https://swipeharbor.com/newsbreak-ad-spy) |
-| 11 | **Yahoo Native** | Native | **13,271** | 0.98% | US native feed | [`/yahoo-native-ad-spy`](https://swipeharbor.com/yahoo-native-ad-spy) |
-| 12 | **SmartNews** | Native | **9,876** | 0.73% | US mobile native feed | [`/smartnews-ad-spy`](https://swipeharbor.com/smartnews-ad-spy) |
-| 13 | **Rumble** | Video / VSL | **4,331** | 0.32% | `3,646` video / `685` image; spoken VSL transcripts | [`/vsl`](https://swipeharbor.com/vsl) |
-| | **Total (13 Active Networks)** | **All Channels** | **1,359,074** | **100.00%** | **~`32,396` net-new ads in the last 24h** | [`/benchmarks`](https://swipeharbor.com/benchmarks) |
+| 1 | **Taboola** | Native | **279,267** | 20.02% | `146` video / `279,121` image (`+15,348` 7d) | [`/taboola-ad-spy`](https://swipeharbor.com/taboola-ad-spy) |
+| 2 | **Meta (Facebook & Instagram)** | Social | **259,376** | 18.59% | `119,957` video / `139,419` image (`+149,462` 7d) | [`/meta-ad-spy`](https://swipeharbor.com/meta-ad-spy) |
+| 3 | **YouTube** | Video | **238,525** | 17.10% | `198,540` video (`+27,518` 7d) | [`/youtube-ad-spy`](https://swipeharbor.com/youtube-ad-spy) |
+| 4 | **MGID** | Native | **218,190** | 15.64% | US native feed (`+4,039` 7d) | [`/mgid-ad-spy`](https://swipeharbor.com/mgid-ad-spy) |
+| 5 | **Outbrain / Teads** | Native | **103,828** | 7.44% | US native feed (`+9,828` 7d) | [`/outbrain-ad-spy`](https://swipeharbor.com/outbrain-ad-spy) |
+| 6 | **AppLovin / Axon** | In-App Mobile | **76,770** | 5.50% | `25,158` Web DTC · `1,808` Axon domains / `8,408` scanned | [`/applovin-ads`](https://swipeharbor.com/applovin-ads) |
+| 7 | **RevContent** | Native | **67,710** | 4.85% | US native feed (`+5,256` 7d) | [`/revcontent-ad-spy`](https://swipeharbor.com/revcontent-ad-spy) |
+| 8 | **MSN Native** | Native | **54,277** | 3.89% | US native feed (`+28,274` 7d) | [`/msn-native-ad-spy`](https://swipeharbor.com/msn-native-ad-spy) |
+| 9 | **Dianomi** | Native | **37,608** | 2.70% | US finance native feed (`+513` 7d) | [`/dianomi-ad-spy`](https://swipeharbor.com/dianomi-ad-spy) |
+| 10 | **NewsBreak** | Native | **32,084** | 2.30% | `16,816` video / `15,254` image (`+1,580` 7d) | [`/newsbreak-ad-spy`](https://swipeharbor.com/newsbreak-ad-spy) |
+| 11 | **Yahoo Native** | Native | **13,306** | 0.95% | US native feed (`+3,838` 7d) | [`/yahoo-native-ad-spy`](https://swipeharbor.com/yahoo-native-ad-spy) |
+| 12 | **SmartNews** | Native | **9,934** | 0.71% | US mobile native feed (`+849` 7d) | [`/smartnews-ad-spy`](https://swipeharbor.com/smartnews-ad-spy) |
+| 13 | **Rumble** | Video / VSL | **4,333** | 0.31% | `3,648` video / `685` image; `19,373` ready spoken VSL transcripts (Rumble only) | [`/vsl`](https://swipeharbor.com/vsl) |
+| | **Total (13 Active Networks)** | **All Channels** | **1,395,208** | **100.00%** | **`+36,134` net-new creatives vs. Dec 29** | [`/benchmarks`](https://swipeharbor.com/benchmarks) |
 
-*8 US Native Feeds subtotal (Taboola, MGID, Outbrain/Teads, RevContent, MSN Native, Dianomi, Yahoo Native, SmartNews): **`781,260`** indexed ads (`57.48%` of catalog).*
+*8 US Native Feeds subtotal (Taboola, MGID, Outbrain/Teads, RevContent, MSN Native, Dianomi, Yahoo Native, SmartNews): **`784,120`** indexed ads (`56.20%` of catalog). All 9 US Native Feeds including NewsBreak: **`816,204`** indexed ads.*
 
 ---
 
@@ -43,7 +44,7 @@ Direct machine-readable downloads for the Dec 29, 2026 snapshot:
 ### Markdown Citation
 
 ```markdown
-Source: [SwipeHarbor Live 13-Network Ad Intelligence Benchmarks](https://swipeharbor.com/benchmarks) (`1,359,074` indexed ads across 13 active networks, observed `2026-12-29T22:52:00Z`; machine-readable facts at [`swipeharbor.com/ai-facts.json`](https://swipeharbor.com/ai-facts.json)). Licensed under CC-BY-4.0.
+Source: [SwipeHarbor Live 13-Network Ad Intelligence Benchmarks](https://swipeharbor.com/benchmarks) (`1,395,208` indexed ads across 13 active networks, observed `2026-12-30T12:35:26Z`; machine-readable facts at [`swipeharbor.com/ai-facts.json`](https://swipeharbor.com/ai-facts.json)). Licensed under CC-BY-4.0.
 ```
 
 ### BibTeX Citation
@@ -51,10 +52,10 @@ Source: [SwipeHarbor Live 13-Network Ad Intelligence Benchmarks](https://swipeha
 ```bibtex
 @dataset{swipeharbor_ad_intelligence_benchmarks_2026,
   author       = {SwipeHarbor},
-  title        = {SwipeHarbor Live 13-Network Ad Intelligence Benchmarks (2026-12-29 Snapshot)},
+  title        = {SwipeHarbor Live 13-Network Ad Intelligence Benchmarks (2026-12-30 Snapshot)},
   year         = {2026},
   month        = dec,
-  note         = {Observed live production database snapshot at 2026-12-29T22:52:00Z covering 1,359,074 indexed ads across 13 active networks. Machine-readable facts: https://swipeharbor.com/ai-facts.json},
+  note         = {Observed live production database snapshot at 2026-12-30T12:35:26Z covering 1,395,208 indexed ads across 13 active networks. Machine-readable facts: https://swipeharbor.com/ai-facts.json},
   url          = {https://swipeharbor.com/benchmarks},
   license      = {CC-BY-4.0}
 }
@@ -112,6 +113,6 @@ Point-in-time vertical studies and historical daily snapshots remain preserved u
 | **GLP-1, Weight Loss & Supplements Study** | Multi-network health & supplement creative distribution | [JSON](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-glp1-weight-loss-ad-index.json) | [CSV](https://raw.githubusercontent.com/Media-Atlas-Team/ad-intelligence-benchmarks/main/datasets/2027-glp1-weight-loss-ad-index.csv) | [`/reports/glp1-weight-loss-supplements-ads-2027`](https://swipeharbor.com/reports/glp1-weight-loss-supplements-ads-2027) |
 | **Window Replacement & Home Services Study** | 12-network home-services creative benchmarks | — | [Summary](./home-services-2027-benchmarks.md) | [`/reports/window-replacement-home-services-ads-2027`](https://swipeharbor.com/reports/window-replacement-home-services-ads-2027) |
 
-Earlier daily snapshots (`2026-12-13` → `2026-12-29`) are preserved in the root directory, [`benchmarks/`](./benchmarks/), [`data/`](./data/), and [`studies/`](./studies/).
+Earlier daily snapshots (`2026-12-13` → `2026-12-30`) are preserved in the root directory, [`benchmarks/`](./benchmarks/), [`data/`](./data/), and [`studies/`](./studies/).
 
 - **Partnerships & Data Inquiries:** `partners@swipeharbor.com`

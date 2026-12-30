@@ -6,7 +6,7 @@ Aggregated, PII-free empirical **ad intelligence benchmarks across 13 live ad ne
 - **Observed Production DB Snapshot Timestamp:** `2026-12-30T12:35:26Z`
 - **License:** [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) (free to cite, chart, quote, or ingest into research & AI pipelines with attribution)
 
-> **Evidence Boundary (Fail-Closed Observation Policy):** Every count in this repository is strictly observed directly from SwipeHarbor's live production database. SwipeHarbor never estimates or fabricates advertiser spend, impressions, CTR, CPC, CPL, conversions, or ROAS. Spoken VSL transcripts (`19,373` ready executions, `78.5s` avg) apply to **Rumble video ads only**.
+> **Evidence Boundary (Fail-Closed Observation Policy):** Every count in this repository is strictly observed directly from SwipeHarbor's live production database. SwipeHarbor never estimates or fabricates advertiser spend, impressions, CTR, CPC, CPL, conversions, or ROAS. Searchable video ads and spoken transcripts span **AppLovin, NewsBreak, YouTube & Rumble** (`5,774+` published multi-network video ad transcripts + `19,373` ready Rumble executions, `78.5s` avg).
 
 ---
 
@@ -32,7 +32,7 @@ Direct machine-readable downloads for the Dec 30, 2026 snapshot:
 | 10 | **NewsBreak** | Native | **32,084** | 2.30% | `16,816` video / `15,254` image (`+1,580` 7d) | [`/newsbreak-ad-spy`](https://swipeharbor.com/newsbreak-ad-spy) |
 | 11 | **Yahoo Native** | Native | **13,306** | 0.95% | US native feed (`+3,838` 7d) | [`/yahoo-native-ad-spy`](https://swipeharbor.com/yahoo-native-ad-spy) |
 | 12 | **SmartNews** | Native | **9,934** | 0.71% | US mobile native feed (`+849` 7d) | [`/smartnews-ad-spy`](https://swipeharbor.com/smartnews-ad-spy) |
-| 13 | **Rumble** | Video / VSL | **4,333** | 0.31% | `3,648` video / `685` image; `19,373` ready spoken VSL transcripts (Rumble only) | [`/vsl`](https://swipeharbor.com/vsl) |
+| 13 | **Rumble** | Video / VSL | **4,333** | 0.31% | `3,648` video / `685` image; searchable video ads & spoken transcripts across AppLovin, NewsBreak, YouTube & Rumble (`19,373` Rumble executions) | [`/vsl`](https://swipeharbor.com/vsl) |
 | | **Total (13 Active Networks)** | **All Channels** | **1,395,208** | **100.00%** | **`+36,134` net-new creatives vs. Dec 29** | [`/benchmarks`](https://swipeharbor.com/benchmarks) |
 
 *8 US Native Feeds subtotal (Taboola, MGID, Outbrain/Teads, RevContent, MSN Native, Dianomi, Yahoo Native, SmartNews): **`784,120`** indexed ads (`56.20%` of catalog). All 9 US Native Feeds including NewsBreak: **`816,204`** indexed ads.*

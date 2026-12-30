@@ -167,7 +167,7 @@
       "video_ads": 3648,
       "image_ads": 685,
       "ready_spoken_vsl_transcripts": 19373,
-      "notes": "Timed English spoken VSL transcripts (Rumble video ads only)",
+      "notes": "Timed English spoken video ad transcripts (part of searchable video ads and spoken transcripts across AppLovin, NewsBreak, YouTube & Rumble)",
       "hub_url": "https://swipeharbor.com/vsl"
     }
   ]

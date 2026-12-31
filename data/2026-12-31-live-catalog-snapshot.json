@@ -1,0 +1,180 @@
+{
+  "schema_version": "2027.3",
+  "dataset_name": "SwipeHarbor Live 13-Network Ad Intelligence Index (Latest Snapshot)",
+  "publisher": "SwipeHarbor",
+  "product": "SwipeHarbor",
+  "verified_at_utc": "2026-12-31T16:27:59.156Z",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "evidence_policy": "Strictly observed live production database counts across 13 active ad networks. Zero fabricated spend, impressions, CTR, CPC, CPL, conversions, or ROAS.",
+  "canonical_urls": {
+    "home": "https://swipeharbor.com/",
+    "benchmarks": "https://swipeharbor.com/benchmarks",
+    "ai_facts": "https://swipeharbor.com/ai-facts.json",
+    "for_agents": "https://swipeharbor.com/for-agents",
+    "agent_card": "https://swipeharbor.com/.well-known/agent-card.json",
+    "mcp_server_card": "https://swipeharbor.com/.well-known/mcp/server-card.json",
+    "affiliate_marketing_spy_tools": "https://swipeharbor.com/affiliate-marketing-spy-tools",
+    "clickbank_ad_spy": "https://swipeharbor.com/clickbank-ad-spy",
+    "buygoods_ad_spy": "https://swipeharbor.com/buygoods-ad-spy",
+    "digistore24_ad_spy": "https://swipeharbor.com/digistore24-ad-spy",
+    "plans": "https://swipeharbor.com/plans",
+    "state_of_dr_2027_hub": "https://swipeharbor.com/state-of-direct-response-ads-2027",
+    "benchmarks_2027_api": "https://swipeharbor.com/api/public/benchmarks/2027",
+    "2027_five_pillar_baseline_benchmark": "https://swipeharbor.com/blog/2027-ad-creative-benchmarks-1-45m-ads-5-pillar-baseline",
+    "video_transcript_spy_tools_compared": "https://swipeharbor.com/blog/video-ad-transcript-search-tools-compared-2027",
+    "jan_2027_creative_reset_benchmark": "https://swipeharbor.com/blog/january-2027-ad-creative-reset-5-pillar-benchmark",
+    "applovin_axon_checker_tool": "https://swipeharbor.com/tools/applovin-axon-checker",
+    "brand_ad_lookup_tool": "https://swipeharbor.com/brand-ad-lookup"
+  },
+  "pricing": {
+    "checkout_provider": "Whop",
+    "swipeharbor_pro": "$7 3-day trial ($7 for 3 days, then $79.99/mo or $799.90/yr via Whop — cancel in 1 click)",
+    "all_access_bundle": "$149/mo All-Access Bundle (SwipeHarbor Pro + Mirvio Studio + Meta Bulk Uploader via Whop)",
+    "mirvio_standalone": "Limited Free Test Access (8 monthly cloud outputs, 15 min AI captions, 5 scans, 2 breakdowns; zero credit card); Starter $20/mo, Pro $49/mo, Studio $99/mo"
+  },
+  "totals": {
+    "live_networks": 13,
+    "total_indexed_ads": 1454013,
+    "public_12_network_catalog_total": 1372052,
+    "net_new_24h_approx": 58805,
+    "native_8_us_feeds_total": 789329,
+    "rumble_ready_spoken_vsl_transcripts": 20756,
+    "verified_at_utc": "2026-12-31T16:27:59.156Z"
+  },
+  "networks": [
+    {
+      "network": "meta",
+      "label": "Meta (Facebook & Instagram)",
+      "pillar": "Facebook / Meta",
+      "indexed_ads": 303054,
+      "share_pct": 20.84,
+      "video_ads": 143068,
+      "image_ads": 159986,
+      "net_new_vs_dec30": 43678,
+      "hub_url": "https://swipeharbor.com/meta-ad-spy"
+    },
+    {
+      "network": "taboola",
+      "label": "Taboola",
+      "pillar": "Native",
+      "indexed_ads": 279756,
+      "share_pct": 19.24,
+      "video_ads": 148,
+      "image_ads": 279608,
+      "new_7d": 12041,
+      "hub_url": "https://swipeharbor.com/taboola-ad-spy"
+    },
+    {
+      "network": "youtube",
+      "label": "YouTube",
+      "pillar": "Google / YouTube",
+      "indexed_ads": 242876,
+      "share_pct": 16.7,
+      "video_ads": 202860,
+      "new_7d": 22017,
+      "hub_url": "https://swipeharbor.com/youtube-ad-spy"
+    },
+    {
+      "network": "mgid",
+      "label": "MGID",
+      "pillar": "Native",
+      "indexed_ads": 218575,
+      "share_pct": 15.03,
+      "new_7d": 3345,
+      "hub_url": "https://swipeharbor.com/mgid-ad-spy"
+    },
+    {
+      "network": "outbrain",
+      "label": "Outbrain / Teads",
+      "pillar": "Native",
+      "indexed_ads": 104568,
+      "share_pct": 7.19,
+      "new_7d": 8277,
+      "hub_url": "https://swipeharbor.com/outbrain-ad-spy"
+    },
+    {
+      "network": "applovin",
+      "label": "AppLovin / Axon",
+      "pillar": "AppLovin / Axon",
+      "indexed_ads": 81961,
+      "share_pct": 5.64,
+      "video_ads": 77276,
+      "image_ads": 4685,
+      "web_dtc_creatives": 28768,
+      "verified_axon_domains": 1828,
+      "scanned_domains": 8465,
+      "hub_url": "https://swipeharbor.com/applovin-ads"
+    },
+    {
+      "network": "revcontent",
+      "label": "RevContent",
+      "pillar": "Native",
+      "indexed_ads": 68139,
+      "share_pct": 4.69,
+      "new_7d": 4904,
+      "hub_url": "https://swipeharbor.com/revcontent-ad-spy"
+    },
+    {
+      "network": "msn_native",
+      "label": "MSN Native",
+      "pillar": "Native",
+      "indexed_ads": 57135,
+      "share_pct": 3.93,
+      "new_7d": 25021,
+      "hub_url": "https://swipeharbor.com/msn-native-ad-spy"
+    },
+    {
+      "network": "dianomi",
+      "label": "Dianomi",
+      "pillar": "Native",
+      "indexed_ads": 37648,
+      "share_pct": 2.59,
+      "new_7d": 424,
+      "hub_url": "https://swipeharbor.com/dianomi-ad-spy"
+    },
+    {
+      "network": "newsbreak",
+      "label": "NewsBreak",
+      "pillar": "NewsBreak",
+      "indexed_ads": 32451,
+      "share_pct": 2.23,
+      "video_ads": 17069,
+      "image_ads": 15368,
+      "new_7d": 1530,
+      "hub_url": "https://swipeharbor.com/newsbreak-ad-spy"
+    },
+    {
+      "network": "yahoo_native",
+      "label": "Yahoo Native",
+      "pillar": "Native",
+      "indexed_ads": 13409,
+      "share_pct": 0.92,
+      "new_7d": 2794,
+      "hub_url": "https://swipeharbor.com/yahoo-native-ad-spy"
+    },
+    {
+      "network": "smartnews",
+      "label": "SmartNews",
+      "pillar": "Native",
+      "indexed_ads": 10099,
+      "share_pct": 0.69,
+      "new_7d": 865,
+      "hub_url": "https://swipeharbor.com/smartnews-ad-spy"
+    },
+    {
+      "network": "rumble",
+      "label": "Rumble",
+      "pillar": "Spoken Video / VSL",
+      "indexed_ads": 4342,
+      "share_pct": 0.3,
+      "video_ads": 3655,
+      "image_ads": 687,
+      "new_7d": 40,
+      "ready_spoken_vsl_transcripts": 20756,
+      "avg_vsl_duration_seconds": 80.2,
+      "notes": "Timed English spoken video ad transcripts (part of searchable video ads and spoken transcripts across AppLovin, NewsBreak, YouTube & Rumble)",
+      "hub_url": "https://swipeharbor.com/vsl"
+    }
+  ]
+}
